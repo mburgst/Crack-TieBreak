@@ -1,0 +1,32 @@
+{
+  "snapshot": "C:\\C64\\Source\\Crack_Tie_Break\\analysis\\gameplay\\native-joystick-03\\after-inputs.vsf",
+  "snapshot_sha256": "d1e59003bb127e0087adbda3fe6998d7099ab28e90e81f5fdd357711b6912e27",
+  "method": "Continue own release native menu snapshot; real port-pin joystick input; computer-vs-computer singles. Options changed only in private test RAM before original match initialization. Natural rallies and original scoring call boundaries.",
+  "points": [],
+  "match_entry": {
+    "PC": 44256,
+    "A": 0,
+    "X": 0,
+    "Y": 0,
+    "SP": 231,
+    "00": 47,
+    "01": 53,
+    "FL": 35,
+    "LIN": 24,
+    "CYC": 31
+  },
+  "gameplay_input_device": "Normal joystick device1, neutral; CPU controls both players.",
+  "sets_to_win": 1,
+  "error": "TimeoutError(\"Checkpoints $B1B4 timed out; live registers {'PC': 40807, 'A': 0, 'X': 8, 'Y': 1, 'SP': 75, '00': 47, '01': 53, 'FL': 35, 'LIN': 0, 'CYC': 1}\")",
+  "closure": {
+    "owned_pid": 2996,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  },
+  "snapshot_unchanged": true,
+  "passed": false,
+  "qualification": "Incomplete attempt, not counted as gameplay pass. See ../FINDINGS.md for input corrections and successful natural doubles evidence."
+}

@@ -1,0 +1,13 @@
+{
+  "snapshot": "C:\\C64\\Source\\Crack_Tie_Break\\analysis\\native\\our-v01-pal8-02\\game-menu.vsf",
+  "protocol_primary": "https://raw.githubusercontent.com/VICE-Team/svn-mirror/main/vice/src/monitor/monitor_binary.c",
+  "steps": [],
+  "closure": {
+    "owned_pid": 3396,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  }
+}

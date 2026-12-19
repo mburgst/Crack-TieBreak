@@ -1,0 +1,75 @@
+{
+  "scope": "Continue the naturally scored doubles state, without game-code/register/score edits; two-second PAL progress sample.",
+  "snapshot_sha256": "363c9490f59935ac19d65638187d29e94288a1b91fc98d4302d89ed16cf63172",
+  "before": {
+    "registers": {
+      "PC": 45653,
+      "A": 21,
+      "X": 1,
+      "Y": 1,
+      "SP": 229,
+      "00": 47,
+      "01": 53,
+      "FL": 48,
+      "LIN": 39,
+      "CYC": 54
+    },
+    "animation_frame": "b100",
+    "ball": "0100973bce070db004eaff",
+    "player1": "0101006f00974100000000006f00970001006f007d0100",
+    "player2": "01011d4336364d000000001d4336360000004100470011",
+    "player3": "01010041007d41000000000041007d0001004100710104",
+    "player4": "0101006f00474d00000000006f00470000006f00530100",
+    "points": "0001"
+  },
+  "after": {
+    "registers": {
+      "PC": 39356,
+      "A": 0,
+      "X": 254,
+      "Y": 14,
+      "SP": 28,
+      "00": 47,
+      "01": 53,
+      "FL": 39,
+      "LIN": 0,
+      "CYC": 16
+    },
+    "animation_frame": "1400",
+    "ball": "0000973bce070db004eaff",
+    "player1": "01010046009541000000000046009500010041007d0000",
+    "player2": "0101004100474d00000000004100470000004100530011",
+    "player3": "0101006f007d4100000000006f007d0001006f00710004",
+    "player4": "01010069002f4d000000000069002f0000006f00470000",
+    "points": "0001"
+  },
+  "hits": {
+    "0x99bc": {
+      "id": 1,
+      "start": 39356,
+      "end": 39356,
+      "hits": 99
+    },
+    "0x9a74": {
+      "id": 2,
+      "start": 39540,
+      "end": 39540,
+      "hits": 100
+    },
+    "0xb1b4": {
+      "id": 3,
+      "start": 45492,
+      "end": 45492,
+      "hits": 0
+    }
+  },
+  "passed": true,
+  "closure": {
+    "owned_pid": 22708,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  }
+}

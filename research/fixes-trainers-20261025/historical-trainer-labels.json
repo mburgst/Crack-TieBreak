@@ -1,0 +1,110 @@
+{
+  "date": "2026-10-25",
+  "primary_release": "https://csdb.dk/release/?id=31291",
+  "reference_archive_url": "http://csdb.dk/getinternalfile.php/20201/TieBreak+3-Paramount&AlphaFlight.ZIP",
+  "archive": {
+    "bytes": 48053,
+    "sha256": "fc042423cd031f19f1e5cf5e692e12f767535e3d97a7030847501f5443dc6721",
+    "http_status": 200
+  },
+  "image": {
+    "file": "scene-reference-31291/extracted/TIEBREAK.D64",
+    "bytes": 174848,
+    "sha256": "6d47c23e30db4d1e7d6b61a6592bb950e1d55e6de93208857c75e09e903c4440",
+    "role": "research only; never selected as base or release payload"
+  },
+  "input_program": {
+    "file": "scene-reference-31291/extracted-prgs/reference-00.prg",
+    "sha256": "8b858538b8abcbf0074bb8738aef416ad99c9f905f4c11f8b4f4f4e68177b4b9"
+  },
+  "method": "Own D64 sector-chain extractor -> installed UNP64 v2.41, four decompression passes -> screen-code label transcription only. No trainer implementation bytes transferred to game code.",
+  "unpack_passes": [
+    {
+      "input": "reference-00.prg",
+      "output": "reference-00-unpacked.prg",
+      "identified_packer": "Zigag Packer",
+      "entry": "080d",
+      "return": "3500",
+      "flags": [
+        "-a"
+      ]
+    },
+    {
+      "input": "reference-00-unpacked.prg",
+      "output": "reference-00-pass2.prg",
+      "identified_packer": "Zigag Packer",
+      "entry": "3500",
+      "return": "080d",
+      "flags": [
+        "-a",
+        "-e$3500"
+      ]
+    },
+    {
+      "input": "reference-00-pass2.prg",
+      "output": "reference-00-pass3.prg",
+      "identified_packer": "Time Cruncher v4.2 / header",
+      "entry": "080d",
+      "return": "080b",
+      "flags": [
+        "-a",
+        "-e$080d"
+      ]
+    },
+    {
+      "input": "reference-00-pass3.prg",
+      "output": "reference-00-pass4.prg",
+      "identified_packer": "Time Cruncher v4.2",
+      "entry": "080b",
+      "return": "1000",
+      "flags": [
+        "-a",
+        "-e$080b"
+      ]
+    }
+  ],
+  "labels": [
+    {
+      "option": 1,
+      "address": "1b14",
+      "screen_code_text": "WANNA NEVER LOSE A POINT ? [Y/N]",
+      "followup_address": "1b34",
+      "followup": "NEVER LOSE A POINT PLAYER 1 OR 2 ? [1/2]",
+      "functional_interpretation": "Prevent chosen side from losing points, according to menu wording; actual patch behavior not verified."
+    },
+    {
+      "option": 2,
+      "address": "1b5d",
+      "screen_code_text": "I WANNA WIN EVERY SET ? [Y/N]",
+      "followup_address": "1b7a",
+      "followup": "WIN EVERY SET PLAYER 1 OR 2 ? [1/2]",
+      "functional_interpretation": "Chosen side wins each set, according to menu wording; precise scoring trigger not verified."
+    },
+    {
+      "option": 3,
+      "address": "1b9d",
+      "screen_code_text": "WANNA PLAY 6 SET'S ? [Y/N]",
+      "followup_address": "1bb7",
+      "followup": "CHOOSE PLAY SET'S  [1-6]",
+      "functional_interpretation": "Historical label permits 1-6; do not assume whether it counts games within a set or sets within a match until independently traced/tested."
+    }
+  ],
+  "not_found_as_labels": [
+    "Infinite energy",
+    "Infinite stamina",
+    "Weaken opponent",
+    "Maximum power",
+    "Maximum player speed"
+  ],
+  "runtime_capture": {
+    "success": false,
+    "result": "Both bounded no-code-patch reference boots stayed in CCG scrolling intro. Keyboard-buffer and joyport-1 FIRE inputs did not reach the trainer. Captures remain diagnostic; they do not validate visible trainer rendering or option behavior.",
+    "folders": [
+      "scene-reference-31291/native-menu",
+      "scene-reference-31291/native-trainer-menu"
+    ],
+    "source_unchanged": true,
+    "owned_vice_closed": true
+  },
+  "independence": "Only menu labels and intended functions shared with evidence_review. New patches must be derived independently from the accepted PAL original core."
+}

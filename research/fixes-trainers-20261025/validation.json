@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-25",
+  "json_parse": "pass",
+  "archive_hash_matches": true,
+  "disk_hash_matches": true,
+  "trainer_options": 3,
+  "trainer_behavior_runtime_verified": false,
+  "native_capture_result": "intro only",
+  "captures": [
+    {
+      "folder": "native-menu",
+      "reference_unchanged": true,
+      "closure": {
+        "owned_pid": 11916,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    },
+    {
+      "folder": "native-trainer-menu",
+      "reference_unchanged": true,
+      "closure": {
+        "owned_pid": 16872,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      }
+    }
+  ],
+  "code_transplanted": false,
+  "original_inputs_modified": false,
+  "root_status_modified": false
+}

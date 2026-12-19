@@ -1,0 +1,1795 @@
+8000 0980     ORA #$80
+8002 b3       ???
+8003 80       ???
+8004 c3       ???
+8005 c2       ???
+8006 cd3830   CMP $3038
+8009 78       SEI
+800a a934     LDA #$34
+800c 8501     STA $01
+800e a900     LDA #$00
+8010 a200     LDX #$00
+8012 9d0081   STA $8100,X
+8015 ca       DEX
+8016 d0fa     BNE $8012
+8018 ee1480   INC $8014
+801b 4c1280   JMP $8012
+801e 78       SEI
+801f a200     LDX #$00
+8021 a900     LDA #$00
+8023 9d0001   STA $0100,X
+8026 ca       DEX
+8027 d0fa     BNE $8023
+8029 a2ff     LDX #$ff
+802b 9a       TXS
+802c a936     LDA #$36
+802e 8501     STA $01
+8030 2031c5   JSR $c531
+8033 a900     LDA #$00
+8035 8d20d0   STA $d020
+8038 20e7ff   JSR $ffe7
+803b 2084ff   JSR $ff84
+803e 208aff   JSR $ff8a
+8041 78       SEI
+8042 a936     LDA #$36
+8044 8501     STA $01
+8046 a91f     LDA #$1f
+8048 8d0ddc   STA $dc0d
+804b ad0ddc   LDA $dc0d
+804e a91f     LDA #$1f
+8050 8d0ddd   STA $dd0d
+8053 ad0ddd   LDA $dd0d
+8056 a900     LDA #$00
+8058 859d     STA $9d
+805a a200     LDX #$00
+805c bd0040   LDA $4000,X
+805f 9d0004   STA $0400,X
+8062 bd0041   LDA $4100,X
+8065 9d0005   STA $0500,X
+8068 bd0042   LDA $4200,X
+806b 9d0006   STA $0600,X
+806e e8       INX
+806f d0eb     BNE $805c
+8071 a9b3     LDA #$b3
+8073 8dfaff   STA $fffa
+8076 a980     LDA #$80
+8078 8dfbff   STA $fffb
+807b a935     LDA #$35
+807d 8501     STA $01
+807f 200697   JSR $9706
+8082 20e496   JSR $96e4
+8085 a970     LDA #$70
+8087 85cc     STA $cc
+8089 a98e     LDA #$8e
+808b 85cd     STA $cd
+808d 208e26   JSR $268e
+8090 a9c0     LDA #$c0
+8092 85cc     STA $cc
+8094 a98e     LDA #$8e
+8096 85cd     STA $cd
+8098 203a27   JSR $273a
+809b d006     BNE $80a3
+809d 20b580   JSR $80b5
+80a0 4c8280   JMP $8082
+80a3 c901     CMP #$01
+80a5 d006     BNE $80ad
+80a7 20f885   JSR $85f8
+80aa 4c8280   JMP $8082
+80ad 20458d   JSR $8d45
+80b0 4c8280   JMP $8082
+80b3 40       RTI
+80b4 00       BRK
+80b5 a5ba     LDA $ba
+80b7 c908     CMP #$08
+80b9 901e     BCC $80d9
+80bb a96d     LDA #$6d
+80bd 85cc     STA $cc
+80bf a991     LDA #$91
+80c1 85cd     STA $cd
+80c3 208e26   JSR $268e
+80c6 a98d     LDA #$8d
+80c8 85cc     STA $cc
+80ca a991     LDA #$91
+80cc 85cd     STA $cd
+80ce 203a27   JSR $273a
+80d1 d006     BNE $80d9
+80d3 205785   JSR $8557
+80d6 4ce381   JMP $81e3
+80d9 a996     LDA #$96
+80db 85cc     STA $cc
+80dd a991     LDA #$91
+80df 85cd     STA $cd
+80e1 208e26   JSR $268e
+80e4 a9b6     LDA #$b6
+80e6 85cc     STA $cc
+80e8 a991     LDA #$91
+80ea 85cd     STA $cd
+80ec 203a27   JSR $273a
+80ef aa       TAX
+80f0 bd2484   LDA $8424,X
+80f3 8d421e   STA $1e42
+80f6 a900     LDA #$00
+80f8 8d6e84   STA $846e
+80fb ad6e84   LDA $846e
+80fe 0a       ASL A
+80ff 0a       ASL A
+8100 0a       ASL A
+8101 0a       ASL A
+8102 18       CLC
+8103 6943     ADC #$43
+8105 85d4     STA $d4
+8107 a91e     LDA #$1e
+8109 6900     ADC #$00
+810b 85d5     STA $d5
+810d a920     LDA #$20
+810f a20c     LDX #$0c
+8111 9dcc91   STA $91cc,X
+8114 ca       DEX
+8115 10fa     BPL $8111
+8117 a002     LDY #$02
+8119 b1d4     LDA ($d4),Y
+811b f006     BEQ $8123
+811d 99ca91   STA $91ca,Y
+8120 c8       INY
+8121 d0f6     BNE $8119
+8123 a9c3     LDA #$c3
+8125 85cc     STA $cc
+8127 a991     LDA #$91
+8129 85cd     STA $cd
+812b 208e26   JSR $268e
+812e a9f5     LDA #$f5
+8130 85cc     STA $cc
+8132 a991     LDA #$91
+8134 85cd     STA $cd
+8136 203a27   JSR $273a
+8139 f07c     BEQ $81b7
+813b c901     CMP #$01
+813d d05a     BNE $8199
+813f a900     LDA #$00
+8141 85cc     STA $cc
+8143 a992     LDA #$92
+8145 85cd     STA $cd
+8147 208e26   JSR $268e
+814a a90d     LDA #$0d
+814c 85cc     STA $cc
+814e a90f     LDA #$0f
+8150 85cd     STA $cd
+8152 a965     LDA #$65
+8154 85ce     STA $ce
+8156 a9e2     LDA #$e2
+8158 85cf     STA $cf
+815a a965     LDA #$65
+815c 85d0     STA $d0
+815e a9da     LDA #$da
+8160 85d1     STA $d1
+8162 18       CLC
+8163 a5d4     LDA $d4
+8165 6902     ADC #$02
+8167 85d2     STA $d2
+8169 a5d5     LDA $d5
+816b 6900     ADC #$00
+816d 85d3     STA $d3
+816f a907     LDA #$07
+8171 a00d     LDY #$0d
+8173 201428   JSR $2814
+8176 a983     LDA #$83
+8178 85cc     STA $cc
+817a a98f     LDA #$8f
+817c 85cd     STA $cd
+817e 208e26   JSR $268e
+8181 a9e7     LDA #$e7
+8183 85cc     STA $cc
+8185 a98f     LDA #$8f
+8187 85cd     STA $cd
+8189 203a27   JSR $273a
+818c a001     LDY #$01
+818e 91d4     STA ($d4),Y
+8190 a000     LDY #$00
+8192 a900     LDA #$00
+8194 91d4     STA ($d4),Y
+8196 4cb781   JMP $81b7
+8199 a5d4     LDA $d4
+819b 85d2     STA $d2
+819d a5d5     LDA $d5
+819f 85d3     STA $d3
+81a1 38       SEC
+81a2 a5d2     LDA $d2
+81a4 e913     SBC #$13
+81a6 85d2     STA $d2
+81a8 a5d3     LDA $d3
+81aa e901     SBC #$01
+81ac 85d3     STA $d3
+81ae a00f     LDY #$0f
+81b0 b1d2     LDA ($d2),Y
+81b2 91d4     STA ($d4),Y
+81b4 88       DEY
+81b5 10f9     BPL $81b0
+81b7 ee6e84   INC $846e
+81ba ad6e84   LDA $846e
+81bd cd421e   CMP $1e42
+81c0 f003     BEQ $81c5
+81c2 4cfb80   JMP $80fb
+81c5 a916     LDA #$16
+81c7 85cc     STA $cc
+81c9 a992     LDA #$92
+81cb 85cd     STA $cd
+81cd 208e26   JSR $268e
+81d0 a932     LDA #$32
+81d2 85cc     STA $cc
+81d4 a992     LDA #$92
+81d6 85cd     STA $cd
+81d8 203a27   JSR $273a
+81db f003     BEQ $81e0
+81dd 4cb580   JMP $80b5
+81e0 20a085   JSR $85a0
+81e3 a93b     LDA #$3b
+81e5 85cc     STA $cc
+81e7 a992     LDA #$92
+81e9 85cd     STA $cd
+81eb 208e26   JSR $268e
+81ee a9e1     LDA #$e1
+81f0 85cc     STA $cc
+81f2 a992     LDA #$92
+81f4 85cd     STA $cd
+81f6 203a27   JSR $273a
+81f9 c906     CMP #$06
+81fb 9003     BCC $8200
+81fd 4c2384   JMP $8423
+8200 aa       TAX
+8201 bd2884   LDA $8428,X
+8204 20468e   JSR $8e46
+8207 a200     LDX #$00
+8209 8a       TXA
+820a 9d301e   STA $1e30,X
+820d e8       INX
+820e ec421e   CPX $1e42
+8211 d0f6     BNE $8209
+8213 a900     LDA #$00
+8215 8d401e   STA $1e40
+8218 ad421e   LDA $1e42
+821b 8d411e   STA $1e41
+821e a902     LDA #$02
+8220 8541     STA $41
+8222 854b     STA $4b
+8224 a900     LDA #$00
+8226 8d6e84   STA $846e
+8229 a9f4     LDA #$f4
+822b 85cc     STA $cc
+822d a992     LDA #$92
+822f 85cd     STA $cd
+8231 208e26   JSR $268e
+8234 a200     LDX #$00
+8236 bd2484   LDA $8424,X
+8239 cd411e   CMP $1e41
+823c f003     BEQ $8241
+823e e8       INX
+823f d0f5     BNE $8236
+8241 8a       TXA
+8242 0a       ASL A
+8243 0a       ASL A
+8244 0a       ASL A
+8245 0a       ASL A
+8246 18       CLC
+8247 692e     ADC #$2e
+8249 85d0     STA $d0
+824b a984     LDA #$84
+824d 85d1     STA $d1
+824f a94d     LDA #$4d
+8251 85cc     STA $cc
+8253 a9e1     LDA #$e1
+8255 85cd     STA $cd
+8257 a94d     LDA #$4d
+8259 85ce     STA $ce
+825b a9d9     LDA #$d9
+825d 85cf     STA $cf
+825f a907     LDA #$07
+8261 20fdc5   JSR $c5fd
+8264 ae401e   LDX $1e40
+8267 bd301e   LDA $1e30,X
+826a 8542     STA $42
+826c 0a       ASL A
+826d 0a       ASL A
+826e 0a       ASL A
+826f 0a       ASL A
+8270 18       CLC
+8271 6943     ADC #$43
+8273 85d4     STA $d4
+8275 a91e     LDA #$1e
+8277 6900     ADC #$00
+8279 85d5     STA $d5
+827b a001     LDY #$01
+827d b1d4     LDA ($d4),Y
+827f 3009     BMI $828a
+8281 a9ff     LDA #$ff
+8283 8542     STA $42
+8285 ad6e84   LDA $846e
+8288 8546     STA $46
+828a a5d4     LDA $d4
+828c 85d0     STA $d0
+828e a5d5     LDA $d5
+8290 85d1     STA $d1
+8292 18       CLC
+8293 a5d0     LDA $d0
+8295 6902     ADC #$02
+8297 85d0     STA $d0
+8299 9002     BCC $829d
+829b e6d1     INC $d1
+829d a9c6     LDA #$c6
+829f 85cc     STA $cc
+82a1 a9e1     LDA #$e1
+82a3 85cd     STA $cd
+82a5 a9c6     LDA #$c6
+82a7 85ce     STA $ce
+82a9 a9d9     LDA #$d9
+82ab 85cf     STA $cf
+82ad a907     LDA #$07
+82af 20fdc5   JSR $c5fd
+82b2 a542     LDA $42
+82b4 1027     BPL $82dd
+82b6 ad6e84   LDA $846e
+82b9 0a       ASL A
+82ba aa       TAX
+82bb bd3d8d   LDA $8d3d,X
+82be 85d0     STA $d0
+82c0 bd3e8d   LDA $8d3e,X
+82c3 85d1     STA $d1
+82c5 a9ee     LDA #$ee
+82c7 85cc     STA $cc
+82c9 a9e1     LDA #$e1
+82cb 85cd     STA $cd
+82cd a9ee     LDA #$ee
+82cf 85ce     STA $ce
+82d1 a9d9     LDA #$d9
+82d3 85cf     STA $cf
+82d5 a907     LDA #$07
+82d7 20fdc5   JSR $c5fd
+82da ee6e84   INC $846e
+82dd ae401e   LDX $1e40
+82e0 e8       INX
+82e1 bd301e   LDA $1e30,X
+82e4 8543     STA $43
+82e6 0a       ASL A
+82e7 0a       ASL A
+82e8 0a       ASL A
+82e9 0a       ASL A
+82ea 18       CLC
+82eb 6943     ADC #$43
+82ed 85d4     STA $d4
+82ef a91e     LDA #$1e
+82f1 6900     ADC #$00
+82f3 85d5     STA $d5
+82f5 a001     LDY #$01
+82f7 b1d4     LDA ($d4),Y
+82f9 3009     BMI $8304
+82fb a9ff     LDA #$ff
+82fd 8543     STA $43
+82ff ad6e84   LDA $846e
+8302 8547     STA $47
+8304 a5d4     LDA $d4
+8306 85d0     STA $d0
+8308 a5d5     LDA $d5
+830a 85d1     STA $d1
+830c 18       CLC
+830d a5d0     LDA $d0
+830f 6902     ADC #$02
+8311 85d0     STA $d0
+8313 9002     BCC $8317
+8315 e6d1     INC $d1
+8317 a9de     LDA #$de
+8319 85cc     STA $cc
+831b a9e2     LDA #$e2
+831d 85cd     STA $cd
+831f a9de     LDA #$de
+8321 85ce     STA $ce
+8323 a9da     LDA #$da
+8325 85cf     STA $cf
+8327 a907     LDA #$07
+8329 20fdc5   JSR $c5fd
+832c a543     LDA $43
+832e 1027     BPL $8357
+8330 ad6e84   LDA $846e
+8333 0a       ASL A
+8334 aa       TAX
+8335 bd3d8d   LDA $8d3d,X
+8338 85d0     STA $d0
+833a bd3e8d   LDA $8d3e,X
+833d 85d1     STA $d1
+833f a906     LDA #$06
+8341 85cc     STA $cc
+8343 a9e3     LDA #$e3
+8345 85cd     STA $cd
+8347 a906     LDA #$06
+8349 85ce     STA $ce
+834b a9db     LDA #$db
+834d 85cf     STA $cf
+834f a907     LDA #$07
+8351 20fdc5   JSR $c5fd
+8354 ee6e84   INC $846e
+8357 a90b     LDA #$0b
+8359 85cc     STA $cc
+835b a993     LDA #$93
+835d 85cd     STA $cd
+835f 203a27   JSR $273a
+8362 ad6e84   LDA $846e
+8365 d022     BNE $8389
+8367 a912     LDA #$12
+8369 85cc     STA $cc
+836b a993     LDA #$93
+836d 85cd     STA $cd
+836f 208e26   JSR $268e
+8372 a933     LDA #$33
+8374 85cc     STA $cc
+8376 a993     LDA #$93
+8378 85cd     STA $cd
+837a 203a27   JSR $273a
+837d d00a     BNE $8389
+837f 20d1c4   JSR $c4d1
+8382 2901     AND #$01
+8384 854a     STA $4a
+8386 4c9583   JMP $8395
+8389 203497   JSR $9734
+838c 207c97   JSR $977c
+838f 20e496   JSR $96e4
+8392 200697   JSR $9706
+8395 a93c     LDA #$3c
+8397 85cc     STA $cc
+8399 a993     LDA #$93
+839b 85cd     STA $cd
+839d 208e26   JSR $268e
+83a0 ad401e   LDA $1e40
+83a3 18       CLC
+83a4 654a     ADC $4a
+83a6 aa       TAX
+83a7 ad401e   LDA $1e40
+83aa 4a       LSR A
+83ab a8       TAY
+83ac bd301e   LDA $1e30,X
+83af 99301e   STA $1e30,Y
+83b2 0a       ASL A
+83b3 0a       ASL A
+83b4 0a       ASL A
+83b5 0a       ASL A
+83b6 18       CLC
+83b7 6943     ADC #$43
+83b9 85d0     STA $d0
+83bb a91e     LDA #$1e
+83bd 6900     ADC #$00
+83bf 85d1     STA $d1
+83c1 f8       SED
+83c2 18       CLC
+83c3 a000     LDY #$00
+83c5 b1d0     LDA ($d0),Y
+83c7 6901     ADC #$01
+83c9 91d0     STA ($d0),Y
+83cb d8       CLD
+83cc 18       CLC
+83cd a5d0     LDA $d0
+83cf 6902     ADC #$02
+83d1 85d0     STA $d0
+83d3 9002     BCC $83d7
+83d5 e6d1     INC $d1
+83d7 a93e     LDA #$3e
+83d9 85cc     STA $cc
+83db a9e2     LDA #$e2
+83dd 85cd     STA $cd
+83df a93e     LDA #$3e
+83e1 85ce     STA $ce
+83e3 a9da     LDA #$da
+83e5 85cf     STA $cf
+83e7 a907     LDA #$07
+83e9 20fdc5   JSR $c5fd
+83ec a957     LDA #$57
+83ee 85cc     STA $cc
+83f0 a993     LDA #$93
+83f2 85cd     STA $cd
+83f4 203a27   JSR $273a
+83f7 20a085   JSR $85a0
+83fa 206f84   JSR $846f
+83fd ae401e   LDX $1e40
+8400 e8       INX
+8401 e8       INX
+8402 8e401e   STX $1e40
+8405 ec411e   CPX $1e41
+8408 f003     BEQ $840d
+840a 4c2482   JMP $8224
+840d a900     LDA #$00
+840f 8d401e   STA $1e40
+8412 ad411e   LDA $1e41
+8415 4a       LSR A
+8416 8d411e   STA $1e41
+8419 c901     CMP #$01
+841b f003     BEQ $8420
+841d 4c2482   JMP $8224
+8420 4ce381   JMP $81e3
+8423 60       RTS
+8424 02       ???
+8425 04       ???
+8426 08       PHP
+8427 1001     BPL $842a
+8429 00       BRK
+842a 03       ???
+842b 00       BRK
+842c 02       ???
+842d 02       ???
+842e 202020   JSR $2020
+8431 206669   JSR $6966
+8434 6e616c   ROR $6c61
+8437 6520     ADC $20
+8439 202020   JSR $2020
+843c 00       BRK
+843d 00       BRK
+843e 202073   JSR $7320
+8441 656d     ADC $6d
+8443 6920     ADC #$20
+8445 6669     ROR $69
+8447 6e616c   ROR $6c61
+844a 6520     ADC $20
+844c 00       BRK
+844d 00       BRK
+844e 7175     ADC ($75),Y
+8450 6172     ADC ($72,X)
+8452 74       ???
+8453 6572     ADC $72
+8455 206669   JSR $6966
+8458 6e616c   ROR $6c61
+845b 6500     ADC $00
+845d 00       BRK
+845e 202066   JSR $6620
+8461 6972     ADC #$72
+8463 73       ???
+8464 74       ???
+8465 20726f   JSR $6f72
+8468 756e     ADC $6e,X
+846a 64       ???
+846b 200000   JSR $0000
+846e 00       BRK
+846f a95e     LDA #$5e
+8471 85cc     STA $cc
+8473 a993     LDA #$93
+8475 85cd     STA $cd
+8477 208e26   JSR $268e
+847a a9fd     LDA #$fd
+847c 85cc     STA $cc
+847e a9e0     LDA #$e0
+8480 85cd     STA $cd
+8482 a9fd     LDA #$fd
+8484 85ce     STA $ce
+8486 a9d8     LDA #$d8
+8488 85cf     STA $cf
+848a a20f     LDX #$0f
+848c a900     LDA #$00
+848e 9d2685   STA $8526,X
+8491 ca       DEX
+8492 10fa     BPL $848e
+8494 8d2285   STA $8522
+8497 a900     LDA #$00
+8499 8d2385   STA $8523
+849c a943     LDA #$43
+849e 85d4     STA $d4
+84a0 a91e     LDA #$1e
+84a2 85d5     STA $d5
+84a4 a200     LDX #$00
+84a6 a000     LDY #$00
+84a8 bd2685   LDA $8526,X
+84ab d011     BNE $84be
+84ad b1d4     LDA ($d4),Y
+84af cd2385   CMP $8523
+84b2 900a     BCC $84be
+84b4 8d2385   STA $8523
+84b7 8e2485   STX $8524
+84ba 98       TYA
+84bb 8d2585   STA $8525
+84be 98       TYA
+84bf 18       CLC
+84c0 6910     ADC #$10
+84c2 a8       TAY
+84c3 e8       INX
+84c4 e010     CPX #$10
+84c6 d0e0     BNE $84a8
+84c8 ae2485   LDX $8524
+84cb a901     LDA #$01
+84cd 9d2685   STA $8526,X
+84d0 18       CLC
+84d1 a5d4     LDA $d4
+84d3 6d2585   ADC $8525
+84d6 85d0     STA $d0
+84d8 a5d5     LDA $d5
+84da 6900     ADC #$00
+84dc 85d1     STA $d1
+84de 18       CLC
+84df a5d0     LDA $d0
+84e1 6902     ADC #$02
+84e3 85d0     STA $d0
+84e5 9002     BCC $84e9
+84e7 e6d1     INC $d1
+84e9 a907     LDA #$07
+84eb 20fdc5   JSR $c5fd
+84ee a00f     LDY #$0f
+84f0 ad2385   LDA $8523
+84f3 203685   JSR $8536
+84f6 18       CLC
+84f7 a5cc     LDA $cc
+84f9 6928     ADC #$28
+84fb 85cc     STA $cc
+84fd 9002     BCC $8501
+84ff e6cd     INC $cd
+8501 18       CLC
+8502 a5ce     LDA $ce
+8504 6928     ADC #$28
+8506 85ce     STA $ce
+8508 9002     BCC $850c
+850a e6cf     INC $cf
+850c ee2285   INC $8522
+850f ad2285   LDA $8522
+8512 c910     CMP #$10
+8514 d081     BNE $8497
+8516 a9cc     LDA #$cc
+8518 85cc     STA $cc
+851a a993     LDA #$93
+851c 85cd     STA $cd
+851e 203a27   JSR $273a
+8521 60       RTS
+8522 00       BRK
+8523 00       BRK
+8524 00       BRK
+8525 00       BRK
+8526 00       BRK
+8527 00       BRK
+8528 00       BRK
+8529 00       BRK
+852a 00       BRK
+852b 00       BRK
+852c 00       BRK
+852d 00       BRK
+852e 00       BRK
+852f 00       BRK
+8530 00       BRK
+8531 00       BRK
+8532 00       BRK
+8533 00       BRK
+8534 00       BRK
+8535 00       BRK
+8536 8d5685   STA $8556
+8539 4a       LSR A
+853a 4a       LSR A
+853b 4a       LSR A
+853c 4a       LSR A
+853d 18       CLC
+853e 691b     ADC #$1b
+8540 91cc     STA ($cc),Y
+8542 a907     LDA #$07
+8544 91ce     STA ($ce),Y
+8546 c8       INY
+8547 ad5685   LDA $8556
+854a 290f     AND #$0f
+854c 18       CLC
+854d 691b     ADC #$1b
+854f 91cc     STA ($cc),Y
+8551 a907     LDA #$07
+8553 91ce     STA ($ce),Y
+8555 60       RTS
+8556 00       BRK
+8557 203497   JSR $9734
+855a a936     LDA #$36
+855c 8501     STA $01
+855e 2031c5   JSR $c531
+8561 2084ff   JSR $ff84
+8564 58       CLI
+8565 a901     LDA #$01
+8567 a29f     LDX #$9f
+8569 a085     LDY #$85
+856b 20bdff   JSR $ffbd
+856e a901     LDA #$01
+8570 a208     LDX #$08
+8572 a000     LDY #$00
+8574 20baff   JSR $ffba
+8577 a900     LDA #$00
+8579 a242     LDX #$42
+857b a01e     LDY #$1e
+857d 20d5ff   JSR $ffd5
+8580 a97f     LDA #$7f
+8582 8d0ddc   STA $dc0d
+8585 8d0ddd   STA $dd0d
+8588 78       SEI
+8589 ad0ddc   LDA $dc0d
+858c ad0ddd   LDA $dd0d
+858f a935     LDA #$35
+8591 8501     STA $01
+8593 20e496   JSR $96e4
+8596 203ac5   JSR $c53a
+8599 200697   JSR $9706
+859c 60       RTS
+859d 53       ???
+859e 3a       ???
+859f 57       ???
+85a0 a5ba     LDA $ba
+85a2 c908     CMP #$08
+85a4 9051     BCC $85f7
+85a6 203497   JSR $9734
+85a9 a936     LDA #$36
+85ab 8501     STA $01
+85ad 2031c5   JSR $c531
+85b0 a903     LDA #$03
+85b2 a29d     LDX #$9d
+85b4 a085     LDY #$85
+85b6 20bdff   JSR $ffbd
+85b9 a901     LDA #$01
+85bb a208     LDX #$08
+85bd a00f     LDY #$0f
+85bf 20baff   JSR $ffba
+85c2 20c0ff   JSR $ffc0
+85c5 a901     LDA #$01
+85c7 20c3ff   JSR $ffc3
+85ca a901     LDA #$01
+85cc a29f     LDX #$9f
+85ce a085     LDY #$85
+85d0 20bdff   JSR $ffbd
+85d3 a901     LDA #$01
+85d5 a208     LDX #$08
+85d7 a001     LDY #$01
+85d9 20baff   JSR $ffba
+85dc a942     LDA #$42
+85de 85cc     STA $cc
+85e0 a91e     LDA #$1e
+85e2 85cd     STA $cd
+85e4 a9cc     LDA #$cc
+85e6 a243     LDX #$43
+85e8 a01f     LDY #$1f
+85ea 20d8ff   JSR $ffd8
+85ed a935     LDA #$35
+85ef 8501     STA $01
+85f1 203ac5   JSR $c53a
+85f4 200697   JSR $9706
+85f7 60       RTS
+85f8 a5ba     LDA $ba
+85fa c908     CMP #$08
+85fc 9025     BCC $8623
+85fe a9d3     LDA #$d3
+8600 85cc     STA $cc
+8602 a993     LDA #$93
+8604 85cd     STA $cd
+8606 208e26   JSR $268e
+8609 a917     LDA #$17
+860b 85cc     STA $cc
+860d a994     LDA #$94
+860f 85cd     STA $cd
+8611 203a27   JSR $273a
+8614 c903     CMP #$03
+8616 b00b     BCS $8623
+8618 6941     ADC #$41
+861a 8d0007   STA $0700
+861d 206c8c   JSR $8c6c
+8620 4ce087   JMP $87e0
+8623 18       CLC
+8624 693e     ADC #$3e
+8626 8d0007   STA $0700
+8629 a93f     LDA #$3f
+862b 85cc     STA $cc
+862d a991     LDA #$91
+862f 85cd     STA $cd
+8631 208e26   JSR $268e
+8634 a960     LDA #$60
+8636 85cc     STA $cc
+8638 a991     LDA #$91
+863a 85cd     STA $cd
+863c 203a27   JSR $273a
+863f 8d0407   STA $0704
+8642 a9cb     LDA #$cb
+8644 85cc     STA $cc
+8646 a98e     LDA #$8e
+8648 85cd     STA $cd
+864a 208e26   JSR $268e
+864d a9e6     LDA #$e6
+864f 85cc     STA $cc
+8651 a98e     LDA #$8e
+8653 85cd     STA $cd
+8655 203a27   JSR $273a
+8658 8d0107   STA $0701
+865b d01e     BNE $867b
+865d a910     LDA #$10
+865f 8d0307   STA $0703
+8662 a928     LDA #$28
+8664 85cc     STA $cc
+8666 a994     LDA #$94
+8668 85cd     STA $cd
+866a 208e26   JSR $268e
+866d a9e5     LDA #$e5
+866f 85cc     STA $cc
+8671 a994     LDA #$94
+8673 85cd     STA $cd
+8675 203a27   JSR $273a
+8678 4c9686   JMP $8696
+867b a920     LDA #$20
+867d 8d0307   STA $0703
+8680 a9fc     LDA #$fc
+8682 85cc     STA $cc
+8684 a994     LDA #$94
+8686 85cd     STA $cd
+8688 208e26   JSR $268e
+868b a95d     LDA #$5d
+868d 85cc     STA $cc
+868f a995     LDA #$95
+8691 85cd     STA $cd
+8693 203a27   JSR $273a
+8696 18       CLC
+8697 6902     ADC #$02
+8699 8d0207   STA $0702
+869c a900     LDA #$00
+869e 8da08a   STA $8aa0
+86a1 ada08a   LDA $8aa0
+86a4 0a       ASL A
+86a5 0a       ASL A
+86a6 0a       ASL A
+86a7 0a       ASL A
+86a8 ac0107   LDY $0701
+86ab f001     BEQ $86ae
+86ad 0a       ASL A
+86ae 18       CLC
+86af 6907     ADC #$07
+86b1 85d4     STA $d4
+86b3 a907     LDA #$07
+86b5 6900     ADC #$00
+86b7 85d5     STA $d5
+86b9 ada08a   LDA $8aa0
+86bc 18       CLC
+86bd 6931     ADC #$31
+86bf 8d8295   STA $9582
+86c2 8d9495   STA $9594
+86c5 ad0107   LDA $0701
+86c8 d05a     BNE $8724
+86ca a96a     LDA #$6a
+86cc 85cc     STA $cc
+86ce a995     LDA #$95
+86d0 85cd     STA $cd
+86d2 208e26   JSR $268e
+86d5 a90c     LDA #$0c
+86d7 85cc     STA $cc
+86d9 a90f     LDA #$0f
+86db 85cd     STA $cd
+86dd a964     LDA #$64
+86df 85ce     STA $ce
+86e1 a9e2     LDA #$e2
+86e3 85cf     STA $cf
+86e5 a964     LDA #$64
+86e7 85d0     STA $d0
+86e9 a9da     LDA #$da
+86eb 85d1     STA $d1
+86ed 18       CLC
+86ee a5d4     LDA $d4
+86f0 6902     ADC #$02
+86f2 85d2     STA $d2
+86f4 a5d5     LDA $d5
+86f6 6900     ADC #$00
+86f8 85d3     STA $d3
+86fa a907     LDA #$07
+86fc a00d     LDY #$0d
+86fe 201428   JSR $2814
+8701 a983     LDA #$83
+8703 85cc     STA $cc
+8705 a98f     LDA #$8f
+8707 85cd     STA $cd
+8709 208e26   JSR $268e
+870c a9e7     LDA #$e7
+870e 85cc     STA $cc
+8710 a98f     LDA #$8f
+8712 85cd     STA $cd
+8714 203a27   JSR $273a
+8717 a001     LDY #$01
+8719 91d4     STA ($d4),Y
+871b a000     LDY #$00
+871d a900     LDA #$00
+871f 91d4     STA ($d4),Y
+8721 4cc787   JMP $87c7
+8724 a986     LDA #$86
+8726 85cc     STA $cc
+8728 a995     LDA #$95
+872a 85cd     STA $cd
+872c 208e26   JSR $268e
+872f a90c     LDA #$0c
+8731 85cc     STA $cc
+8733 a90e     LDA #$0e
+8735 85cd     STA $cd
+8737 a93c     LDA #$3c
+8739 85ce     STA $ce
+873b a9e2     LDA #$e2
+873d 85cf     STA $cf
+873f a93c     LDA #$3c
+8741 85d0     STA $d0
+8743 a9da     LDA #$da
+8745 85d1     STA $d1
+8747 18       CLC
+8748 a5d4     LDA $d4
+874a 6902     ADC #$02
+874c 85d2     STA $d2
+874e a5d5     LDA $d5
+8750 6900     ADC #$00
+8752 85d3     STA $d3
+8754 a907     LDA #$07
+8756 a00d     LDY #$0d
+8758 201428   JSR $2814
+875b a90c     LDA #$0c
+875d 85cc     STA $cc
+875f a912     LDA #$12
+8761 85cd     STA $cd
+8763 a9dc     LDA #$dc
+8765 85ce     STA $ce
+8767 a9e2     LDA #$e2
+8769 85cf     STA $cf
+876b a9dc     LDA #$dc
+876d 85d0     STA $d0
+876f a9da     LDA #$da
+8771 85d1     STA $d1
+8773 18       CLC
+8774 a5d4     LDA $d4
+8776 6912     ADC #$12
+8778 85d2     STA $d2
+877a a5d5     LDA $d5
+877c 6900     ADC #$00
+877e 85d3     STA $d3
+8780 a907     LDA #$07
+8782 a00d     LDY #$0d
+8784 201428   JSR $2814
+8787 a983     LDA #$83
+8789 85cc     STA $cc
+878b a98f     LDA #$8f
+878d 85cd     STA $cd
+878f 208e26   JSR $268e
+8792 a9e7     LDA #$e7
+8794 85cc     STA $cc
+8796 a98f     LDA #$8f
+8798 85cd     STA $cd
+879a 203a27   JSR $273a
+879d a001     LDY #$01
+879f 91d4     STA ($d4),Y
+87a1 a000     LDY #$00
+87a3 a900     LDA #$00
+87a5 91d4     STA ($d4),Y
+87a7 a983     LDA #$83
+87a9 85cc     STA $cc
+87ab a98f     LDA #$8f
+87ad 85cd     STA $cd
+87af 208e26   JSR $268e
+87b2 a9e7     LDA #$e7
+87b4 85cc     STA $cc
+87b6 a98f     LDA #$8f
+87b8 85cd     STA $cd
+87ba 203a27   JSR $273a
+87bd a011     LDY #$11
+87bf 91d4     STA ($d4),Y
+87c1 a010     LDY #$10
+87c3 a900     LDA #$00
+87c5 91d4     STA ($d4),Y
+87c7 eea08a   INC $8aa0
+87ca ada08a   LDA $8aa0
+87cd cd0207   CMP $0702
+87d0 f003     BEQ $87d5
+87d2 4ca186   JMP $86a1
+87d5 a900     LDA #$00
+87d7 8d0607   STA $0706
+87da 8d0507   STA $0705
+87dd 20bb8c   JSR $8cbb
+87e0 ad0407   LDA $0704
+87e3 20468e   JSR $8e46
+87e6 ad0107   LDA $0701
+87e9 0a       ASL A
+87ea 18       CLC
+87eb 6902     ADC #$02
+87ed 8541     STA $41
+87ef a902     LDA #$02
+87f1 854b     STA $4b
+87f3 a200     LDX #$00
+87f5 a9ff     LDA #$ff
+87f7 9542     STA $42,X
+87f9 8a       TXA
+87fa 9546     STA $46,X
+87fc e8       INX
+87fd e441     CPX $41
+87ff d0f4     BNE $87f5
+8801 ae0507   LDX $0705
+8804 e02d     CPX #$2d
+8806 9003     BCC $880b
+8808 4c9f8a   JMP $8a9f
+880b ee0507   INC $0705
+880e bda38a   LDA $8aa3,X
+8811 4a       LSR A
+8812 4a       LSR A
+8813 4a       LSR A
+8814 4a       LSR A
+8815 8da18a   STA $8aa1
+8818 cd0207   CMP $0702
+881b b0e4     BCS $8801
+881d bda38a   LDA $8aa3,X
+8820 290f     AND #$0f
+8822 8da28a   STA $8aa2
+8825 cd0207   CMP $0702
+8828 b0d7     BCS $8801
+882a f8       SED
+882b 18       CLC
+882c ad0607   LDA $0706
+882f 6901     ADC #$01
+8831 8d0607   STA $0706
+8834 d8       CLD
+8835 ad0107   LDA $0701
+8838 f003     BEQ $883d
+883a 4c3689   JMP $8936
+883d a9be     LDA #$be
+883f 85cc     STA $cc
+8841 a995     LDA #$95
+8843 85cd     STA $cd
+8845 208e26   JSR $268e
+8848 ada18a   LDA $8aa1
+884b 0a       ASL A
+884c 0a       ASL A
+884d 0a       ASL A
+884e 0a       ASL A
+884f 18       CLC
+8850 6907     ADC #$07
+8852 85d4     STA $d4
+8854 a907     LDA #$07
+8856 6900     ADC #$00
+8858 85d5     STA $d5
+885a a5d4     LDA $d4
+885c 85d0     STA $d0
+885e a5d5     LDA $d5
+8860 85d1     STA $d1
+8862 18       CLC
+8863 a5d0     LDA $d0
+8865 6902     ADC #$02
+8867 85d0     STA $d0
+8869 9002     BCC $886d
+886b e6d1     INC $d1
+886d a9c6     LDA #$c6
+886f 85cc     STA $cc
+8871 a9e1     LDA #$e1
+8873 85cd     STA $cd
+8875 a9c6     LDA #$c6
+8877 85ce     STA $ce
+8879 a9d9     LDA #$d9
+887b 85cf     STA $cf
+887d a907     LDA #$07
+887f 20fdc5   JSR $c5fd
+8882 ada28a   LDA $8aa2
+8885 0a       ASL A
+8886 0a       ASL A
+8887 0a       ASL A
+8888 0a       ASL A
+8889 18       CLC
+888a 6907     ADC #$07
+888c 85d4     STA $d4
+888e a907     LDA #$07
+8890 6900     ADC #$00
+8892 85d5     STA $d5
+8894 a5d4     LDA $d4
+8896 85d0     STA $d0
+8898 a5d5     LDA $d5
+889a 85d1     STA $d1
+889c 18       CLC
+889d a5d0     LDA $d0
+889f 6902     ADC #$02
+88a1 85d0     STA $d0
+88a3 9002     BCC $88a7
+88a5 e6d1     INC $d1
+88a7 a9de     LDA #$de
+88a9 85cc     STA $cc
+88ab a9e2     LDA #$e2
+88ad 85cd     STA $cd
+88af a9de     LDA #$de
+88b1 85ce     STA $ce
+88b3 a9da     LDA #$da
+88b5 85cf     STA $cf
+88b7 a907     LDA #$07
+88b9 20fdc5   JSR $c5fd
+88bc a9eb     LDA #$eb
+88be 85cc     STA $cc
+88c0 a995     LDA #$95
+88c2 85cd     STA $cd
+88c4 203a27   JSR $273a
+88c7 203497   JSR $9734
+88ca 207c97   JSR $977c
+88cd 20e496   JSR $96e4
+88d0 200697   JSR $9706
+88d3 a93c     LDA #$3c
+88d5 85cc     STA $cc
+88d7 a993     LDA #$93
+88d9 85cd     STA $cd
+88db 208e26   JSR $268e
+88de a64a     LDX $4a
+88e0 bda18a   LDA $8aa1,X
+88e3 0a       ASL A
+88e4 0a       ASL A
+88e5 0a       ASL A
+88e6 0a       ASL A
+88e7 18       CLC
+88e8 6907     ADC #$07
+88ea 85d0     STA $d0
+88ec a907     LDA #$07
+88ee 6900     ADC #$00
+88f0 85d1     STA $d1
+88f2 f8       SED
+88f3 18       CLC
+88f4 a000     LDY #$00
+88f6 b1d0     LDA ($d0),Y
+88f8 6901     ADC #$01
+88fa 91d0     STA ($d0),Y
+88fc d8       CLD
+88fd 18       CLC
+88fe a5d0     LDA $d0
+8900 6902     ADC #$02
+8902 85d0     STA $d0
+8904 9002     BCC $8908
+8906 e6d1     INC $d1
+8908 a93e     LDA #$3e
+890a 85cc     STA $cc
+890c a9e2     LDA #$e2
+890e 85cd     STA $cd
+8910 a93e     LDA #$3e
+8912 85ce     STA $ce
+8914 a9da     LDA #$da
+8916 85cf     STA $cf
+8918 a907     LDA #$07
+891a 20fdc5   JSR $c5fd
+891d a957     LDA #$57
+891f 85cc     STA $cc
+8921 a993     LDA #$93
+8923 85cd     STA $cd
+8925 203a27   JSR $273a
+8928 20bb8c   JSR $8cbb
+892b 20d08a   JSR $8ad0
+892e f003     BEQ $8933
+8930 4c9f8a   JMP $8a9f
+8933 4c0188   JMP $8801
+8936 a9f2     LDA #$f2
+8938 85cc     STA $cc
+893a a995     LDA #$95
+893c 85cd     STA $cd
+893e 208e26   JSR $268e
+8941 ada18a   LDA $8aa1
+8944 0a       ASL A
+8945 0a       ASL A
+8946 0a       ASL A
+8947 0a       ASL A
+8948 0a       ASL A
+8949 18       CLC
+894a 6907     ADC #$07
+894c 85d4     STA $d4
+894e a907     LDA #$07
+8950 6900     ADC #$00
+8952 85d5     STA $d5
+8954 a5d4     LDA $d4
+8956 85d0     STA $d0
+8958 a5d5     LDA $d5
+895a 85d1     STA $d1
+895c 18       CLC
+895d a5d0     LDA $d0
+895f 6902     ADC #$02
+8961 85d0     STA $d0
+8963 9002     BCC $8967
+8965 e6d1     INC $d1
+8967 a9be     LDA #$be
+8969 85cc     STA $cc
+896b a9e1     LDA #$e1
+896d 85cd     STA $cd
+896f a9be     LDA #$be
+8971 85ce     STA $ce
+8973 a9d9     LDA #$d9
+8975 85cf     STA $cf
+8977 a907     LDA #$07
+8979 20fdc5   JSR $c5fd
+897c a5d4     LDA $d4
+897e 85d0     STA $d0
+8980 a5d5     LDA $d5
+8982 85d1     STA $d1
+8984 18       CLC
+8985 a5d0     LDA $d0
+8987 6912     ADC #$12
+8989 85d0     STA $d0
+898b 9002     BCC $898f
+898d e6d1     INC $d1
+898f a9cd     LDA #$cd
+8991 85cc     STA $cc
+8993 a9e1     LDA #$e1
+8995 85cd     STA $cd
+8997 a9cd     LDA #$cd
+8999 85ce     STA $ce
+899b a9d9     LDA #$d9
+899d 85cf     STA $cf
+899f a907     LDA #$07
+89a1 20fdc5   JSR $c5fd
+89a4 ada28a   LDA $8aa2
+89a7 0a       ASL A
+89a8 0a       ASL A
+89a9 0a       ASL A
+89aa 0a       ASL A
+89ab 0a       ASL A
+89ac 18       CLC
+89ad 6907     ADC #$07
+89af 85d4     STA $d4
+89b1 a907     LDA #$07
+89b3 6900     ADC #$00
+89b5 85d5     STA $d5
+89b7 a5d4     LDA $d4
+89b9 85d0     STA $d0
+89bb a5d5     LDA $d5
+89bd 85d1     STA $d1
+89bf 18       CLC
+89c0 a5d0     LDA $d0
+89c2 6902     ADC #$02
+89c4 85d0     STA $d0
+89c6 9002     BCC $89ca
+89c8 e6d1     INC $d1
+89ca a9d6     LDA #$d6
+89cc 85cc     STA $cc
+89ce a9e2     LDA #$e2
+89d0 85cd     STA $cd
+89d2 a9d6     LDA #$d6
+89d4 85ce     STA $ce
+89d6 a9da     LDA #$da
+89d8 85cf     STA $cf
+89da a907     LDA #$07
+89dc 20fdc5   JSR $c5fd
+89df a5d4     LDA $d4
+89e1 85d0     STA $d0
+89e3 a5d5     LDA $d5
+89e5 85d1     STA $d1
+89e7 18       CLC
+89e8 a5d0     LDA $d0
+89ea 6912     ADC #$12
+89ec 85d0     STA $d0
+89ee 9002     BCC $89f2
+89f0 e6d1     INC $d1
+89f2 a9e5     LDA #$e5
+89f4 85cc     STA $cc
+89f6 a9e2     LDA #$e2
+89f8 85cd     STA $cd
+89fa a9e5     LDA #$e5
+89fc 85ce     STA $ce
+89fe a9da     LDA #$da
+8a00 85cf     STA $cf
+8a02 a907     LDA #$07
+8a04 20fdc5   JSR $c5fd
+8a07 a93d     LDA #$3d
+8a09 85cc     STA $cc
+8a0b a996     LDA #$96
+8a0d 85cd     STA $cd
+8a0f 203a27   JSR $273a
+8a12 203497   JSR $9734
+8a15 207c97   JSR $977c
+8a18 20e496   JSR $96e4
+8a1b 200697   JSR $9706
+8a1e a93c     LDA #$3c
+8a20 85cc     STA $cc
+8a22 a993     LDA #$93
+8a24 85cd     STA $cd
+8a26 208e26   JSR $268e
+8a29 a64a     LDX $4a
+8a2b bda18a   LDA $8aa1,X
+8a2e 0a       ASL A
+8a2f 0a       ASL A
+8a30 0a       ASL A
+8a31 0a       ASL A
+8a32 0a       ASL A
+8a33 18       CLC
+8a34 6907     ADC #$07
+8a36 85d0     STA $d0
+8a38 a907     LDA #$07
+8a3a 6900     ADC #$00
+8a3c 85d1     STA $d1
+8a3e f8       SED
+8a3f 18       CLC
+8a40 a000     LDY #$00
+8a42 b1d0     LDA ($d0),Y
+8a44 6901     ADC #$01
+8a46 91d0     STA ($d0),Y
+8a48 d8       CLD
+8a49 18       CLC
+8a4a a5d0     LDA $d0
+8a4c 6902     ADC #$02
+8a4e 85d0     STA $d0
+8a50 9002     BCC $8a54
+8a52 e6d1     INC $d1
+8a54 a93e     LDA #$3e
+8a56 85cc     STA $cc
+8a58 a9e2     LDA #$e2
+8a5a 85cd     STA $cd
+8a5c a93e     LDA #$3e
+8a5e 85ce     STA $ce
+8a60 a9da     LDA #$da
+8a62 85cf     STA $cf
+8a64 a907     LDA #$07
+8a66 20fdc5   JSR $c5fd
+8a69 18       CLC
+8a6a a5d0     LDA $d0
+8a6c 6910     ADC #$10
+8a6e 85d0     STA $d0
+8a70 9002     BCC $8a74
+8a72 e6d1     INC $d1
+8a74 a966     LDA #$66
+8a76 85cc     STA $cc
+8a78 a9e2     LDA #$e2
+8a7a 85cd     STA $cd
+8a7c a966     LDA #$66
+8a7e 85ce     STA $ce
+8a80 a9da     LDA #$da
+8a82 85cf     STA $cf
+8a84 a907     LDA #$07
+8a86 20fdc5   JSR $c5fd
+8a89 a957     LDA #$57
+8a8b 85cc     STA $cc
+8a8d a993     LDA #$93
+8a8f 85cd     STA $cd
+8a91 203a27   JSR $273a
+8a94 20bb8c   JSR $8cbb
+8a97 208b8b   JSR $8b8b
+8a9a d003     BNE $8a9f
+8a9c 4c0188   JMP $8801
+8a9f 60       RTS
+8aa0 00       BRK
+8aa1 00       BRK
+8aa2 00       BRK
+8aa3 0123     ORA ($23,X)
+8aa5 4567     EOR $67
+8aa7 89       ???
+8aa8 12       ???
+8aa9 34       ???
+8aaa 5678     LSR $78,X
+8aac 0913     ORA #$13
+8aae 2435     BIT $35
+8ab0 4657     LSR $57
+8ab2 68       PLA
+8ab3 790214   ADC $1402,Y
+8ab6 3658     ROL $58,X
+8ab8 07       ???
+8ab9 192538   ORA $3825,Y
+8abc 47       ???
+8abd 590627   EOR $2706,Y
+8ac0 48       PHA
+8ac1 1504     ORA $04,X
+8ac3 2918     AND #$18
+8ac5 2649     ROL $49
+8ac7 0537     ORA $37
+8ac9 1608     ASL $08,X
+8acb 391703   AND $0317,Y
+8ace 28       PLP
+8acf 69a9     ADC #$a9
+8ad1 44       ???
+8ad2 85cc     STA $cc
+8ad4 a996     LDA #$96
+8ad6 85cd     STA $cd
+8ad8 208e26   JSR $268e
+8adb a975     LDA #$75
+8add 85cc     STA $cc
+8adf a9e1     LDA #$e1
+8ae1 85cd     STA $cd
+8ae3 a975     LDA #$75
+8ae5 85ce     STA $ce
+8ae7 a9d9     LDA #$d9
+8ae9 85cf     STA $cf
+8aeb a209     LDX #$09
+8aed a900     LDA #$00
+8aef 9d2685   STA $8526,X
+8af2 ca       DEX
+8af3 10fa     BPL $8aef
+8af5 8d878b   STA $8b87
+8af8 a900     LDA #$00
+8afa 8d888b   STA $8b88
+8afd a907     LDA #$07
+8aff 85d4     STA $d4
+8b01 a907     LDA #$07
+8b03 85d5     STA $d5
+8b05 a200     LDX #$00
+8b07 a000     LDY #$00
+8b09 bd2685   LDA $8526,X
+8b0c d011     BNE $8b1f
+8b0e b1d4     LDA ($d4),Y
+8b10 cd888b   CMP $8b88
+8b13 900a     BCC $8b1f
+8b15 8d888b   STA $8b88
+8b18 8e898b   STX $8b89
+8b1b 98       TYA
+8b1c 8d8a8b   STA $8b8a
+8b1f 98       TYA
+8b20 18       CLC
+8b21 6910     ADC #$10
+8b23 a8       TAY
+8b24 e8       INX
+8b25 ec0207   CPX $0702
+8b28 d0df     BNE $8b09
+8b2a ae898b   LDX $8b89
+8b2d a901     LDA #$01
+8b2f 9d2685   STA $8526,X
+8b32 18       CLC
+8b33 a5d4     LDA $d4
+8b35 6d8a8b   ADC $8b8a
+8b38 85d0     STA $d0
+8b3a a5d5     LDA $d5
+8b3c 6900     ADC #$00
+8b3e 85d1     STA $d1
+8b40 18       CLC
+8b41 a5d0     LDA $d0
+8b43 6902     ADC #$02
+8b45 85d0     STA $d0
+8b47 9002     BCC $8b4b
+8b49 e6d1     INC $d1
+8b4b a907     LDA #$07
+8b4d 20fdc5   JSR $c5fd
+8b50 a00f     LDY #$0f
+8b52 ad888b   LDA $8b88
+8b55 203685   JSR $8536
+8b58 18       CLC
+8b59 a5cc     LDA $cc
+8b5b 6928     ADC #$28
+8b5d 85cc     STA $cc
+8b5f 9002     BCC $8b63
+8b61 e6cd     INC $cd
+8b63 18       CLC
+8b64 a5ce     LDA $ce
+8b66 6928     ADC #$28
+8b68 85ce     STA $ce
+8b6a 9002     BCC $8b6e
+8b6c e6cf     INC $cf
+8b6e ee878b   INC $8b87
+8b71 ad878b   LDA $8b87
+8b74 cd0207   CMP $0702
+8b77 f003     BEQ $8b7c
+8b79 4cf88a   JMP $8af8
+8b7c a9a0     LDA #$a0
+8b7e 85cc     STA $cc
+8b80 a996     LDA #$96
+8b82 85cd     STA $cd
+8b84 4c3a27   JMP $273a
+8b87 00       BRK
+8b88 00       BRK
+8b89 00       BRK
+8b8a 00       BRK
+8b8b a9a9     LDA #$a9
+8b8d 85cc     STA $cc
+8b8f a996     LDA #$96
+8b91 85cd     STA $cd
+8b93 208e26   JSR $268e
+8b96 a9e6     LDA #$e6
+8b98 85cc     STA $cc
+8b9a a9e1     LDA #$e1
+8b9c 85cd     STA $cd
+8b9e a9e6     LDA #$e6
+8ba0 85ce     STA $ce
+8ba2 a9d9     LDA #$d9
+8ba4 85cf     STA $cf
+8ba6 a204     LDX #$04
+8ba8 a900     LDA #$00
+8baa 9d2685   STA $8526,X
+8bad ca       DEX
+8bae 10fa     BPL $8baa
+8bb0 8d688c   STA $8c68
+8bb3 a900     LDA #$00
+8bb5 8d698c   STA $8c69
+8bb8 a907     LDA #$07
+8bba 85d4     STA $d4
+8bbc a907     LDA #$07
+8bbe 85d5     STA $d5
+8bc0 a200     LDX #$00
+8bc2 a000     LDY #$00
+8bc4 bd2685   LDA $8526,X
+8bc7 d011     BNE $8bda
+8bc9 b1d4     LDA ($d4),Y
+8bcb cd698c   CMP $8c69
+8bce 900a     BCC $8bda
+8bd0 8d698c   STA $8c69
+8bd3 8e6a8c   STX $8c6a
+8bd6 98       TYA
+8bd7 8d6b8c   STA $8c6b
+8bda 98       TYA
+8bdb 18       CLC
+8bdc 6920     ADC #$20
+8bde a8       TAY
+8bdf e8       INX
+8be0 ec0207   CPX $0702
+8be3 d0df     BNE $8bc4
+8be5 ae6a8c   LDX $8c6a
+8be8 a901     LDA #$01
+8bea 9d2685   STA $8526,X
+8bed 18       CLC
+8bee a5d4     LDA $d4
+8bf0 6d6b8c   ADC $8c6b
+8bf3 85d0     STA $d0
+8bf5 a5d5     LDA $d5
+8bf7 6900     ADC #$00
+8bf9 85d1     STA $d1
+8bfb 18       CLC
+8bfc a5d0     LDA $d0
+8bfe 6902     ADC #$02
+8c00 85d0     STA $d0
+8c02 9002     BCC $8c06
+8c04 e6d1     INC $d1
+8c06 a907     LDA #$07
+8c08 20fdc5   JSR $c5fd
+8c0b 18       CLC
+8c0c a5cc     LDA $cc
+8c0e 690e     ADC #$0e
+8c10 85cc     STA $cc
+8c12 9002     BCC $8c16
+8c14 e6cd     INC $cd
+8c16 18       CLC
+8c17 a5ce     LDA $ce
+8c19 690e     ADC #$0e
+8c1b 85ce     STA $ce
+8c1d 9002     BCC $8c21
+8c1f e6cf     INC $cf
+8c21 18       CLC
+8c22 a5d0     LDA $d0
+8c24 6910     ADC #$10
+8c26 85d0     STA $d0
+8c28 9002     BCC $8c2c
+8c2a e6d1     INC $d1
+8c2c a907     LDA #$07
+8c2e 20fdc5   JSR $c5fd
+8c31 a00f     LDY #$0f
+8c33 ad698c   LDA $8c69
+8c36 203685   JSR $8536
+8c39 18       CLC
+8c3a a5cc     LDA $cc
+8c3c 691a     ADC #$1a
+8c3e 85cc     STA $cc
+8c40 9002     BCC $8c44
+8c42 e6cd     INC $cd
+8c44 18       CLC
+8c45 a5ce     LDA $ce
+8c47 691a     ADC #$1a
+8c49 85ce     STA $ce
+8c4b 9002     BCC $8c4f
+8c4d e6cf     INC $cf
+8c4f ee688c   INC $8c68
+8c52 ad688c   LDA $8c68
+8c55 cd0207   CMP $0702
+8c58 f003     BEQ $8c5d
+8c5a 4cb38b   JMP $8bb3
+8c5d a9db     LDA #$db
+8c5f 85cc     STA $cc
+8c61 a996     LDA #$96
+8c63 85cd     STA $cd
+8c65 4c3a27   JMP $273a
+8c68 00       BRK
+8c69 00       BRK
+8c6a 00       BRK
+8c6b 00       BRK
+8c6c ad0007   LDA $0700
+8c6f 8dba8c   STA $8cba
+8c72 203497   JSR $9734
+8c75 a936     LDA #$36
+8c77 8501     STA $01
+8c79 2031c5   JSR $c531
+8c7c 2084ff   JSR $ff84
+8c7f 58       CLI
+8c80 a901     LDA #$01
+8c82 a2ba     LDX #$ba
+8c84 a08c     LDY #$8c
+8c86 20bdff   JSR $ffbd
+8c89 a901     LDA #$01
+8c8b a208     LDX #$08
+8c8d a000     LDY #$00
+8c8f 20baff   JSR $ffba
+8c92 a900     LDA #$00
+8c94 a201     LDX #$01
+8c96 a007     LDY #$07
+8c98 20d5ff   JSR $ffd5
+8c9b a97f     LDA #$7f
+8c9d 8d0ddc   STA $dc0d
+8ca0 8d0ddd   STA $dd0d
+8ca3 78       SEI
+8ca4 ad0ddc   LDA $dc0d
+8ca7 ad0ddd   LDA $dd0d
+8caa a935     LDA #$35
+8cac 8501     STA $01
+8cae 20e496   JSR $96e4
+8cb1 203ac5   JSR $c53a
+8cb4 200697   JSR $9706
+8cb7 60       RTS
+8cb8 53       ???
+8cb9 3a       ???
+8cba 57       ???
+8cbb a5ba     LDA $ba
+8cbd c908     CMP #$08
+8cbf 9057     BCC $8d18
+8cc1 ad0007   LDA $0700
+8cc4 8dba8c   STA $8cba
+8cc7 203497   JSR $9734
+8cca a936     LDA #$36
+8ccc 8501     STA $01
+8cce 2031c5   JSR $c531
+8cd1 a903     LDA #$03
+8cd3 a2b8     LDX #$b8
+8cd5 a08c     LDY #$8c
+8cd7 20bdff   JSR $ffbd
+8cda a901     LDA #$01
+8cdc a208     LDX #$08
+8cde a00f     LDY #$0f
+8ce0 20baff   JSR $ffba
+8ce3 20c0ff   JSR $ffc0
+8ce6 a901     LDA #$01
+8ce8 20c3ff   JSR $ffc3
+8ceb a901     LDA #$01
+8ced a2ba     LDX #$ba
+8cef a08c     LDY #$8c
+8cf1 20bdff   JSR $ffbd
+8cf4 a901     LDA #$01
+8cf6 a208     LDX #$08
+8cf8 a001     LDY #$01
+8cfa 20baff   JSR $ffba
+8cfd a901     LDA #$01
+8cff 85cc     STA $cc
+8d01 a907     LDA #$07
+8d03 85cd     STA $cd
+8d05 a9cc     LDA #$cc
+8d07 a2a7     LDX #$a7
+8d09 a007     LDY #$07
+8d0b 20d8ff   JSR $ffd8
+8d0e a935     LDA #$35
+8d10 8501     STA $01
+8d12 203ac5   JSR $c53a
+8d15 200697   JSR $9706
+8d18 60       RTS
+8d19 28       PLP
+8d1a 706f     BVS $8d8b
+8d1c 72       ???
+8d1d 74       ???
+8d1e 203129   JSR $2931
+8d21 00       BRK
+8d22 28       PLP
+8d23 706f     BVS $8d94
+8d25 72       ???
+8d26 74       ???
+8d27 203229   JSR $2932
+8d2a 00       BRK
+8d2b 28       PLP
+8d2c 706f     BVS $8d9d
+8d2e 72       ???
+8d2f 74       ???
+8d30 203329   JSR $2933
+8d33 00       BRK
+8d34 28       PLP
+8d35 706f     BVS $8da6
+8d37 72       ???
+8d38 74       ???
+8d39 203429   JSR $2934
+8d3c 00       BRK
+8d3d 198d22   ORA $228d,Y
+8d40 8d2b8d   STA $8d2b
+8d43 34       ???
+8d44 8d2013   STA $1320
+8d47 8ea900   STX $00a9
+8d4a 8d128e   STA $8e12
+8d4d ad128e   LDA $8e12
+8d50 18       CLC
+8d51 6931     ADC #$31
+8d53 8dff8e   STA $8eff
+8d56 a9ef     LDA #$ef
+8d58 85cc     STA $cc
+8d5a a98e     LDA #$8e
+8d5c 85cd     STA $cd
+8d5e 208e26   JSR $268e
+8d61 a900     LDA #$00
+8d63 85cc     STA $cc
+8d65 a9e0     LDA #$e0
+8d67 85cd     STA $cd
+8d69 a94b     LDA #$4b
+8d6b 85ce     STA $ce
+8d6d a902     LDA #$02
+8d6f 85cf     STA $cf
+8d71 ad128e   LDA $8e12
+8d74 18       CLC
+8d75 6905     ADC #$05
+8d77 2064c5   JSR $c564
+8d7a a91f     LDA #$1f
+8d7c 85cc     STA $cc
+8d7e a98f     LDA #$8f
+8d80 85cd     STA $cd
+8d82 203a27   JSR $273a
+8d85 d03b     BNE $8dc2
+8d87 ae128e   LDX $8e12
+8d8a a9ff     LDA #$ff
+8d8c 9542     STA $42,X
+8d8e a959     LDA #$59
+8d90 85cc     STA $cc
+8d92 a98f     LDA #$8f
+8d94 85cd     STA $cd
+8d96 208e26   JSR $268e
+8d99 a976     LDA #$76
+8d9b 85cc     STA $cc
+8d9d a98f     LDA #$8f
+8d9f 85cd     STA $cd
+8da1 203a27   JSR $273a
+8da4 ae128e   LDX $8e12
+8da7 9546     STA $46,X
+8da9 a983     LDA #$83
+8dab 85cc     STA $cc
+8dad a98f     LDA #$8f
+8daf 85cd     STA $cd
+8db1 208e26   JSR $268e
+8db4 a9e7     LDA #$e7
+8db6 85cc     STA $cc
+8db8 a98f     LDA #$8f
+8dba 85cd     STA $cd
+8dbc 203a27   JSR $273a
+8dbf 4cdd8d   JMP $8ddd
+8dc2 a9f8     LDA #$f8
+8dc4 85cc     STA $cc
+8dc6 a98f     LDA #$8f
+8dc8 85cd     STA $cd
+8dca 208e26   JSR $268e
+8dcd a91a     LDA #$1a
+8dcf 85cc     STA $cc
+8dd1 a991     LDA #$91
+8dd3 85cd     STA $cd
+8dd5 203a27   JSR $273a
+8dd8 ae128e   LDX $8e12
+8ddb 9542     STA $42,X
+8ddd ee128e   INC $8e12
+8de0 ad128e   LDA $8e12
+8de3 c541     CMP $41
+8de5 f003     BEQ $8dea
+8de7 4c4d8d   JMP $8d4d
+8dea a928     LDA #$28
+8dec 85cc     STA $cc
+8dee a98f     LDA #$8f
+8df0 85cd     STA $cd
+8df2 208e26   JSR $268e
+8df5 a950     LDA #$50
+8df7 85cc     STA $cc
+8df9 a98f     LDA #$8f
+8dfb 85cd     STA $cd
+8dfd 203a27   JSR $273a
+8e00 18       CLC
+8e01 6902     ADC #$02
+8e03 854b     STA $4b
+8e05 20308e   JSR $8e30
+8e08 203497   JSR $9734
+8e0b 207c97   JSR $977c
+8e0e 200697   JSR $9706
+8e11 60       RTS
+8e12 00       BRK
+8e13 a9cb     LDA #$cb
+8e15 85cc     STA $cc
+8e17 a98e     LDA #$8e
+8e19 85cd     STA $cd
+8e1b 208e26   JSR $268e
+8e1e a9e6     LDA #$e6
+8e20 85cc     STA $cc
+8e22 a98e     LDA #$8e
+8e24 85cd     STA $cd
+8e26 203a27   JSR $273a
+8e29 0a       ASL A
+8e2a 18       CLC
+8e2b 6902     ADC #$02
+8e2d 8541     STA $41
+8e2f 60       RTS
+8e30 a93f     LDA #$3f
+8e32 85cc     STA $cc
+8e34 a991     LDA #$91
+8e36 85cd     STA $cd
+8e38 208e26   JSR $268e
+8e3b a960     LDA #$60
+8e3d 85cc     STA $cc
+8e3f a991     LDA #$91
+8e41 85cd     STA $cd
+8e43 203a27   JSR $273a
+8e46 a8       TAY
+8e47 b9688e   LDA $8e68,Y
+8e4a 8d0e99   STA $990e
+8e4d b96c8e   LDA $8e6c,Y
+8e50 8d0f99   STA $990f
+8e53 b9608e   LDA $8e60,Y
+8e56 8536     STA $36
+8e58 8537     STA $37
+8e5a b9648e   LDA $8e64,Y
+8e5d 8538     STA $38
+8e5f 60       RTS
+8e60 fa       ???
+8e61 fb       ???
+8e62 fef8a9   INC $a9f8,X
+8e65 af       ???
+8e66 b4a0     LDY $a0,X
+8e68 02       ???
+8e69 0602     ASL $02
+8e6b 0502     ORA $02
+8e6d 0b       ???
+8e6e 0b       ???
+8e6f 0546     ORA $46

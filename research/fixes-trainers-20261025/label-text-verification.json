@@ -1,0 +1,37 @@
+{
+  "method": "Decode screen-code text in 1b14-1bcf only",
+  "reference_sha256": "ef5a0376de4601c6773382e028d87071b825ba17a2d5f957719af7c386b53a81",
+  "checks": [
+    {
+      "option": 1,
+      "field": "screen_code_text",
+      "present_exactly": true
+    },
+    {
+      "option": 1,
+      "field": "followup",
+      "present_exactly": true
+    },
+    {
+      "option": 2,
+      "field": "screen_code_text",
+      "present_exactly": true
+    },
+    {
+      "option": 2,
+      "field": "followup",
+      "present_exactly": true
+    },
+    {
+      "option": 3,
+      "field": "screen_code_text",
+      "present_exactly": true
+    },
+    {
+      "option": 3,
+      "field": "followup",
+      "present_exactly": true
+    }
+  ],
+  "all_six_labels_match": true
+}

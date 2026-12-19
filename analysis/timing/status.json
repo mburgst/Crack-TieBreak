@@ -1,0 +1,55 @@
+{
+  "status": "static_audit_only_source_qualification_hold",
+  "source_path": "C:\\C64\\Source\\Crack_Tie_Break\\analysis\\disk\\pal-ocean\\pal-core-memory.bin",
+  "core_sha256": "29e1f443b51dcd7e4f599645138060923e9f80113b979dfdb9c9bd834fbab6f4",
+  "source_warning": "PAL c64games candidate not established as intact RADWAR/TIMEX original",
+  "patches_created": false,
+  "native_game_timing_qualified": false,
+  "routines": [
+    {
+      "name": "menu_irq",
+      "start": "0x96e4",
+      "end_exclusive": "0x977c"
+    },
+    {
+      "name": "gameplay_irq",
+      "start": "0x9975",
+      "end_exclusive": "0x9af7"
+    },
+    {
+      "name": "frame_wait",
+      "start": "0x9f64",
+      "end_exclusive": "0x9f9e"
+    },
+    {
+      "name": "scheduler",
+      "start": "0x229f",
+      "end_exclusive": "0x23af"
+    },
+    {
+      "name": "display_task",
+      "start": "0xa658",
+      "end_exclusive": "0xa69b"
+    },
+    {
+      "name": "sfx_source",
+      "start": "0x4000",
+      "end_exclusive": "0x41fc"
+    },
+    {
+      "name": "music_output",
+      "start": "0x35b8",
+      "end_exclusive": "0x35f8"
+    },
+    {
+      "name": "menu_player",
+      "start": "0x2cda",
+      "end_exclusive": "0x2d95"
+    },
+    {
+      "name": "animation_phase",
+      "start": "0xbbcf",
+      "end_exclusive": "0xbbe2"
+    }
+  ]
+}

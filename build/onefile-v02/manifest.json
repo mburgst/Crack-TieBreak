@@ -1,0 +1,413 @@
+{
+  "version": "v02-onefile",
+  "prg": {
+    "path": "build\\onefile-v02\\TieBreak-OurVersion-v02-onefile.prg",
+    "bytes": 38049,
+    "sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+    "load_address": 2049,
+    "end_exclusive": 40096
+  },
+  "base_sha256": "164ae4e6d2fa0d216275dd50a44f498db2bea4e368ecbf047f7e4982bd037d26",
+  "verified_protected_original_crack": false,
+  "disk": {
+    "path": "build\\onefile-v02\\TieBreak-OurVersion-v02-onefile.d64",
+    "bytes": 174848,
+    "sha256": "0a0cbf034a78b481554faa1d95507a7bcf37c0a68960227a96977c044502f268"
+  },
+  "core_sha256": {
+    "gamep": "9c4fa664295cef30dd7e2c0018b7e5db3b8daa21f5330016166daf376392ef36",
+    "gamen": "e61fdd4d19740a72c5588a565955019bd57d6189246ab7293a6c4ceaf8437ad4"
+  },
+  "patches": {
+    "gamep": [
+      {
+        "address": 34160,
+        "address_hex": "8570",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking LOAD SETLFS device"
+      },
+      {
+        "address": 34235,
+        "address_hex": "85bb",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking scratch OPEN SETLFS device"
+      },
+      {
+        "address": 34261,
+        "address_hex": "85d5",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking SAVE SETLFS device"
+      },
+      {
+        "address": 35979,
+        "address_hex": "8c8b",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament LOAD SETLFS device"
+      },
+      {
+        "address": 36060,
+        "address_hex": "8cdc",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament scratch OPEN SETLFS device"
+      },
+      {
+        "address": 36086,
+        "address_hex": "8cf6",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament SAVE SETLFS device"
+      },
+      {
+        "address": 45492,
+        "address_hex": "b1b4",
+        "old_hex": "ad8fb1",
+        "new_hex": "200009",
+        "description": "Every point is awarded to chosen player/team; original normal/tiebreak and court-side remapping remain active."
+      },
+      {
+        "address": 45745,
+        "address_hex": "b2b1",
+        "old_hex": "ee06b3",
+        "new_hex": "201409",
+        "description": "At each completed set, swap its two game totals if necessary so chosen player/team wins that set; then original set recount and match result run."
+      },
+      {
+        "address": 44256,
+        "address_hex": "ace0",
+        "old_hex": "2095b1",
+        "new_hex": "205409",
+        "description": "After original match initialization, optionally set $4b to 1..3 completed sets required to win; 0 keeps original mode's default."
+      },
+      {
+        "address": 34135,
+        "old_hex": "203497a93685012031c52084ff58a901a29fa08520bdffa901a6baa00020baffa900a242a01e20d5ffa97f8d0ddc8d0ddd78ad0ddcad0ddda935850120e496203ac520069760",
+        "new_hex": "20c009a901a29fa08520bdffa9428dd80aa91e8dd90aa9008dda0aa9018ddb0a20f609d01eada707c9029012c911b00e38e9012da707d006206d0a4ccf09a9018df80a4ccf09",
+        "description": "Bounded transactional rankload"
+      },
+      {
+        "address": 35948,
+        "old_hex": "ad00078dba8c203497a93685012031c52084ff58a901a2baa08c20bdffa901a6baa00020baffa900a201a00720d5ffa97f8d0ddc8d0ddd78ad0ddcad0ddd",
+        "new_hex": "ad00078dba8c20c009a901a2baa08c20bdffa9018dd80aa9078dd90aa9a68dda0aa9008ddb0a20f609d010209f0ad006206d0a4ccf09a9018df80a4ccf09",
+        "description": "Bounded transactional tourload"
+      },
+      {
+        "address": 34333,
+        "old_hex": "206c8c",
+        "new_hex": "20910a",
+        "description": "io_resume_guard"
+      },
+      {
+        "address": 34282,
+        "old_hex": "20d8ff",
+        "new_hex": "209c0a",
+        "description": "io_save_status"
+      },
+      {
+        "address": 36107,
+        "old_hex": "20d8ff",
+        "new_hex": "209c0a",
+        "description": "io_save_status"
+      }
+    ],
+    "gamen": [
+      {
+        "address": 34160,
+        "address_hex": "8570",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking LOAD SETLFS device"
+      },
+      {
+        "address": 34235,
+        "address_hex": "85bb",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking scratch OPEN SETLFS device"
+      },
+      {
+        "address": 34261,
+        "address_hex": "85d5",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking SAVE SETLFS device"
+      },
+      {
+        "address": 35979,
+        "address_hex": "8c8b",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament LOAD SETLFS device"
+      },
+      {
+        "address": 36060,
+        "address_hex": "8cdc",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament scratch OPEN SETLFS device"
+      },
+      {
+        "address": 36086,
+        "address_hex": "8cf6",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament SAVE SETLFS device"
+      },
+      {
+        "address": 45492,
+        "address_hex": "b1b4",
+        "old_hex": "ad8fb1",
+        "new_hex": "200009",
+        "description": "Every point is awarded to chosen player/team; original normal/tiebreak and court-side remapping remain active."
+      },
+      {
+        "address": 45745,
+        "address_hex": "b2b1",
+        "old_hex": "ee06b3",
+        "new_hex": "201409",
+        "description": "At each completed set, swap its two game totals if necessary so chosen player/team wins that set; then original set recount and match result run."
+      },
+      {
+        "address": 44256,
+        "address_hex": "ace0",
+        "old_hex": "2095b1",
+        "new_hex": "205409",
+        "description": "After original match initialization, optionally set $4b to 1..3 completed sets required to win; 0 keeps original mode's default."
+      },
+      {
+        "address": 38760,
+        "address_hex": "9768",
+        "old_hex": "20032a20d1c4ee0e9b",
+        "new_hex": "2093094c7197eaeaea",
+        "description": "PAL-rate menu music, RNG and frame counter; keyboard/raster remain physical-field paced"
+      },
+      {
+        "address": 39519,
+        "address_hex": "9a5f",
+        "old_hex": "ee0d9bee0e9b",
+        "new_hex": "20a209eaeaea",
+        "description": "PAL-rate gameplay frame and animation counters, preserving both raster phases"
+      },
+      {
+        "address": 10969,
+        "address_hex": "2ad9",
+        "old_hex": "1601270139014b015f0174018a01a101ba01d401f0010e022d024e0271029602be02e702140342037403a903e0031b045a049c04e2042d057b05cf0527068506e8065107c1073708b4083809c409590af70a9e0b4e0c0a0dd00da20e810f6d10671170128913b214ed153b179d18141aa01b451d031fdb20cf22e12412275329db2b762e3a31273441378a3a053eb5419d45c149244ec952b657ed5c73626a68826e14750a7c6a833b8b8293489c93a56bafdab9e7c49cd004dd28ea14f8",
+        "new_hex": "0c011c012e013f01520166017c019201aa01c301de01fb01190238025a027e02a402cc02f702230354038703bc03f40331047104b404fc0448059905ed054806a7060c077807ea076208e2086809f809900a310bdb0b900c4e0d190ef00ed30fc410c311d212f0131f156116b6171f199d1a321ce01da71f88218723a325cf27402ac22c6c2f3e323b356538bf3b4d3f10430d47474bc04f7f548559d75e9664756aca707e77997e21861a8e8e96829ffda80ab3b0bdf7c8ead493e1fcee",
+        "description": "NTSC base SID note frequencies scaled by PAL/NTSC clock ratio"
+      },
+      {
+        "address": 34135,
+        "old_hex": "203497a93685012031c52084ff58a901a29fa08520bdffa901a6baa00020baffa900a242a01e20d5ffa97f8d0ddc8d0ddd78ad0ddcad0ddda935850120e496203ac520069760",
+        "new_hex": "20c009a901a29fa08520bdffa9428dd80aa91e8dd90aa9008dda0aa9018ddb0a20f609d01eada707c9029012c911b00e38e9012da707d006206d0a4ccf09a9018df80a4ccf09",
+        "description": "Bounded transactional rankload"
+      },
+      {
+        "address": 35948,
+        "old_hex": "ad00078dba8c203497a93685012031c52084ff58a901a2baa08c20bdffa901a6baa00020baffa900a201a00720d5ffa97f8d0ddc8d0ddd78ad0ddcad0ddd",
+        "new_hex": "ad00078dba8c20c009a901a2baa08c20bdffa9018dd80aa9078dd90aa9a68dda0aa9008ddb0a20f609d010209f0ad006206d0a4ccf09a9018df80a4ccf09",
+        "description": "Bounded transactional tourload"
+      },
+      {
+        "address": 34333,
+        "old_hex": "206c8c",
+        "new_hex": "20910a",
+        "description": "io_resume_guard"
+      },
+      {
+        "address": 34282,
+        "old_hex": "20d8ff",
+        "new_hex": "209c0a",
+        "description": "io_save_status"
+      },
+      {
+        "address": 36107,
+        "old_hex": "20d8ff",
+        "new_hex": "209c0a",
+        "description": "io_save_status"
+      }
+    ]
+  },
+  "decoder_labels": {
+    "dali_memory_end": 1315,
+    "dali_memory_unpack": 1024,
+    "dali_memory_unpack_inplace": 1028,
+    "dali_length16": 1300,
+    "dali_length16_shift": 1290,
+    "dali_get_loop": 1288,
+    "dali_inc_src2_back": 1285,
+    "dali_inc_src2": 1271,
+    "dali_new_length_elias": 1244,
+    "dali_inc_src1_back": 1238,
+    "dali_inc_src1": 1267,
+    "dali_length_done": 1299,
+    "dali_match_elias": 1208,
+    "dali_match_more": 1192,
+    "dali_copy_match": 1177,
+    "dali_clear_carry_back": 1164,
+    "dali_clear_carry": 1264,
+    "dali_match_len2": 1156,
+    "dali_match_big": 1151,
+    "dali_match_page": 1154,
+    "dali_repeat_elias": 1135,
+    "dali_repeat_ready": 1142,
+    "dali_repeat": 1131,
+    "dali_literal_more": 1192,
+    "dali_dst_inc_back": 1119,
+    "dali_dst_inc": 1200,
+    "dali_inc_src3_back": 1115,
+    "dali_inc_src3": 1204,
+    "dali_copy_literal": 1107,
+    "dali_literal_page": 1107,
+    "dali_refill_bits": 1275,
+    "dali_literal_elias": 1094,
+    "dali_literal_ready": 1101,
+    "dali_literal": 1090,
+    "dali_match": 1211,
+    "dali_end_check": 1066,
+    "dali_start_over": 1084,
+    "dali_offset_hi": 1172,
+    "dali_offset_lo": 1164,
+    "dali_header_loop": 1043,
+    "dali_inplace_flag": 1314,
+    "dali_memory_setup": 1030
+  },
+  "sizes": {
+    "CORE_PACKED_ADDRESS": 31508,
+    "CORE_PACKED_BYTES": 21724,
+    "TITLE_PACKED_BYTES": 8123,
+    "TITLE_BACKGROUND": 0,
+    "DECODER_BYTES": 291,
+    "RUNTIME_BYTES": 477,
+    "DALI_MEMORY_UNPACK": 1024,
+    "DALI_MEMORY_UNPACK_INPLACE": 1028,
+    "FINAL_BYTES": 511,
+    "ENGINE_BYTES": 1886
+  },
+  "ntsc_hunks": [
+    {
+      "address": 10969,
+      "bytes": 190
+    },
+    {
+      "address": 38761,
+      "bytes": 8
+    },
+    {
+      "address": 39519,
+      "bytes": 6
+    }
+  ],
+  "startup_symbols": {
+    "docs_page_6": 7896,
+    "docs_page_5": 7392,
+    "docs_page_4": 6930,
+    "docs_page_3": 6488,
+    "docs_page_2": 6067,
+    "docs_page_1": 5646,
+    "docs_page_0": 5151,
+    "docs_print_done": 5039,
+    "docs_next": 4982,
+    "docs_previous": 4971,
+    "docs_menu": 4998,
+    "docs_play": 4995,
+    "docs_key": 5001,
+    "docs_poll": 4937,
+    "docs_footer": 5069,
+    "docs_print_pointer": 5021,
+    "docs_page_hi": 5144,
+    "docs_page_lo": 5137,
+    "docs_print": 5017,
+    "docs_heading": 5041,
+    "docs_redraw": 4875,
+    "docs_page": 5040,
+    "raster_max": 4536,
+    "team_text": 4757,
+    "off_text": 4753,
+    "docs_reader": 4837,
+    "menu_redraw": 4330,
+    "menu_device": 4333,
+    "menu_play": 4363,
+    "menu_docs": 4353,
+    "read_key": 4377,
+    "menu_poll": 4270,
+    "footer_text": 4771,
+    "menu_footer": 4258,
+    "default_text": 4763,
+    "match_text": 4727,
+    "set_text": 4701,
+    "print_option": 4416,
+    "point_text": 4675,
+    "print_decimal": 4434,
+    "drive_text": 4658,
+    "pal_text": 4649,
+    "ntsc_text": 4653,
+    "print_string": 4393,
+    "menu_text": 4537,
+    "startup_menu": 4156,
+    "detect_system": 4462,
+    "store_device": 4148,
+    "default_device": 4146,
+    "disable_interrupts": 4509,
+    "start": 4096,
+    "stage_page": 2188,
+    "stage_tail": 2202,
+    "packed_title": 31973,
+    "packed_core": 10249,
+    "stage_copy": 2180,
+    "engine_image": 8363,
+    "stage_payloads": 2080,
+    "basic_end": 2059
+  },
+  "engine_symbols": {
+    "engine_copy_page": 38532,
+    "engine_copy_tail": 38546,
+    "title_tick_end": 38518,
+    "title_old_tick": 38496,
+    "title_tick": 38515,
+    "final_image": 39519,
+    "runtime_image": 39042,
+    "title_wait": 38335,
+    "title_irq": 38437,
+    "title_phase_hi": 38560,
+    "title_phase_lo": 38559,
+    "title_key": 38558,
+    "ntsc_notes": 38561,
+    "engine_copy": 38524,
+    "decoder_image": 38751,
+    "engine_start": 38144
+  },
+  "runtime_symbols": {
+    "ntsc_game_tick": 2466,
+    "ntsc_menu_tick": 2451,
+    "old_ntsc_tick": 2433,
+    "ntsc_accept_tick": 2408,
+    "trainer_hooks_end": 2408,
+    "@done": 2378,
+    "hook_match": 2388,
+    "trainer_side": 2407,
+    "hook_set": 2324,
+    "@original": 2319,
+    "hook_point": 2304
+  },
+  "final_symbols": {
+    "final_copy_page": 1920,
+    "final_copy_tail": 1934,
+    "final_patch_byte": 1859,
+    "final_ntsc_patches": 1946,
+    "final_patch_next": 1835,
+    "final_enter": 1873,
+    "final_copy": 1912,
+    "final_start": 1792
+  },
+  "runtime_disk_access": "Only original ranking/tournament user save/load paths; no title/game/level loads",
+  "initial_defaults": "Original resident world-ranking defaults; fresh tournament initialization remains original",
+  "source_game_payloads": [
+    "02-GA.prg",
+    "03-GB.prg",
+    "01-TD.prg"
+  ]
+}

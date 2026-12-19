@@ -1,0 +1,481 @@
+[
+  {
+    "identifier": "adidas-championship-tie-break_202205",
+    "url": "https://archive.org/metadata/adidas-championship-tie-break_202205",
+    "metadata": {
+      "identifier": "adidas-championship-tie-break_202205",
+      "mediatype": "software",
+      "collection": [
+        "open_source_software",
+        "community"
+      ],
+      "creator": "Starbyte Software",
+      "date": "1990",
+      "description": "<b>Game</b>: Adidas Championship Tie Break<div><b>Platform</b>: Commodore 64</div><div><b>Release</b>: 1990</div>",
+      "scanner": "Internet Archive HTML5 Uploader 1.6.4",
+      "subject": "Commodore 64",
+      "title": "Adidas Championship Tie Break",
+      "uploader": "thetimmyx@protonmail.com",
+      "publicdate": "2022-05-10 17:54:10",
+      "addeddate": "2022-05-10 17:54:10",
+      "curation": "[curator]validator@archive.org[/curator][date]20220510175431[/date][comment]checked for malware[/comment]"
+    },
+    "files": [
+      {
+        "name": "Adidas Championship Tie Break.D64",
+        "size": "174848",
+        "sha1": "6966ba7683d87a7878b2c12feda4fad692128f0c",
+        "format": "Unknown"
+      },
+      {
+        "name": "Adidas Championship Tie Breal.jpg",
+        "size": "132759",
+        "sha1": "a6f8f64ac6f4745ef4082a1241a9d9c3f3aa4fb5",
+        "format": "JPEG"
+      },
+      {
+        "name": "Adidas Championship Tie Breal_thumb.jpg",
+        "size": "9855",
+        "sha1": "fa7e2869f6800fb21c5418230c69ebc96340cea3",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "__ia_thumb.jpg",
+        "size": "18380",
+        "sha1": "98f21f8b00a32f4339a433ebabd574be5f652c97",
+        "format": "Item Tile"
+      },
+      {
+        "name": "adidas-championship-tie-break_202205_archive.torrent",
+        "size": "2398",
+        "sha1": "8f4d6c8efc7647257ae0ff5a25a32feef9fc802c",
+        "format": "Archive BitTorrent"
+      },
+      {
+        "name": "adidas-championship-tie-break_202205_files.xml",
+        "size": null,
+        "sha1": null,
+        "format": "Metadata"
+      },
+      {
+        "name": "adidas-championship-tie-break_202205_meta.sqlite",
+        "size": "20480",
+        "sha1": "34ed3a4ad7b348a7576365a680dcc1904cb803c3",
+        "format": "Metadata"
+      },
+      {
+        "name": "adidas-championship-tie-break_202205_meta.xml",
+        "size": "916",
+        "sha1": "83e9e43fd3b81cfea6fe6d5b83d20589e28bd068",
+        "format": "Metadata"
+      }
+    ]
+  },
+  {
+    "identifier": "tie-break_1990",
+    "url": "https://archive.org/metadata/tie-break_1990",
+    "metadata": {
+      "identifier": "tie-break_1990",
+      "date": "1990",
+      "emulator": "dosbox",
+      "emulator_ext": "zip",
+      "emulator_start": "TIEBREAK.EXE",
+      "language": "eng",
+      "mediatype": "software",
+      "mobygames": "https://www.mobygames.com/game/tie-break",
+      "scanner": "Internet Archive Python library 0.9.8",
+      "subject": "msdos;game;tennis",
+      "title": "Tie-break",
+      "publicdate": "2016-02-20 11:00:00",
+      "collection": [
+        "softwarelibrary_msdos_games",
+        "softwarelibrary_msdos",
+        "stream_only",
+        "softwarelibrary",
+        "emulation"
+      ],
+      "uploader": "lars+archive@6xq.net",
+      "addeddate": "2016-02-20 11:00:00",
+      "curation": "[curator]validator@archive.org[/curator][date]20160220110534[/date][comment]checked for malware[/comment]",
+      "backup_location": "ia906100_21",
+      "description": "<br /><br /><div class=\"mobygames_description\"><p><b>Platforms</b><br /><a href=\"https://archive.org/search.php?query=mobygames_platforms%3A(Amiga,%20Amstrad%20CPC,%20Atari%20ST,%20CDTV,%20Commodore%2064,%20DOS,%20ZX%20Spectrum)\" rel=\"ugc nofollow\">Amiga, Amstrad CPC, Atari ST, CDTV, Commodore 64, DOS, ZX Spectrum</a><br /><b>Developed by</b><br /><a href=\"https://archive.org/search.php?query=mobygames_developed_by%3A(Starbyte%20Software)\" rel=\"ugc nofollow\">Starbyte Software</a><br /><b>Published by</b><br /><a href=\"https://archive.org/search.php?query=mobygames_published_by%3A(Starbyte%20Software)\" rel=\"ugc nofollow\">Starbyte Software</a><br /><b>Released</b><br /><a href=\"https://archive.org/search.php?query=mobygames_released%3A(1990)\" rel=\"ugc nofollow\">1990</a><br /></p><p><b>Genre</b><br /><a href=\"https://archive.org/search.php?query=mobygames_genre%3A(Sports)\" rel=\"ugc nofollow\">Sports</a><br /><b>Perspective</b><br /><a href=\"https://archive.org/search.php?query=mobygames_perspective%3A(Top-down)\" rel=\"ugc nofollow\">Top-down</a><br /><b>Sport</b><br /><a href=\"https://archive.org/search.php?query=mobygames_sport%3A(Tennis)\" rel=\"ugc nofollow\">Tennis</a><br /><b>Misc</b><br /><a href=\"https://archive.org/search.php?query=mobygames_misc%3A(Licensed)\" rel=\"ugc nofollow\">Licensed</a><br /></p><p><b>Description</b></p><p>This tennis simulation uses a top-down scrolling perspective. You are not in control of the player's motion, but once he gets close to the ball, shot selection is down to you. Standard shots plus topspin, lobs and stop volleys are available, by pushing the joystick in the right direction as you aim the shot.<br /><br />The game supports up to 16 players in singles matches on a variety of court surfaces.  It includes all of the major world tournaments - the four Grand Slam events at Melbourne, Roland Garros, Wimbledon and New York, plus the Davis Cup and Masters events.  An early attempt at TV-style coverage is offered.</p><p>From Mobygames.com. <a href=\"https://www.mobygames.com/game/tie-break\" rel=\"ugc nofollow\">Original Entry</a></p></div><div class=\"end_mobygames_description\"></div><br /><div></div>",
+      "access-restricted-item": "true",
+      "mobygames_published_by": "Starbyte Software",
+      "mobygames_genre": "Sports",
+      "mobygames_perspective": "Top-down",
+      "mobygames_developed_by": "Starbyte Software",
+      "mobygames_released": "1990",
+      "mobygames_misc": "Licensed",
+      "mobygames_platforms": "Amiga, Amstrad CPC, Atari ST, CDTV, Commodore 64, DOS, ZX Spectrum",
+      "mobygames_sport": "Tennis"
+    },
+    "files": [
+      {
+        "name": "00_coverscreenshot.jpg",
+        "size": "16748",
+        "sha1": "0007162026d814250ec9104692d896178087fa2f",
+        "format": "JPEG"
+      },
+      {
+        "name": "00_coverscreenshot_thumb.jpg",
+        "size": "1289",
+        "sha1": "b70e75b62fbe51c6ba53fa7cf1ab4b73d8fa2440",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "__ia_thumb.jpg",
+        "size": "1407",
+        "sha1": "e649c33c5a82b46de7c8a77b92a98e55b56becf7",
+        "format": "Item Tile"
+      },
+      {
+        "name": "screenshot_00.jpg",
+        "size": "16748",
+        "sha1": "0007162026d814250ec9104692d896178087fa2f",
+        "format": "JPEG"
+      },
+      {
+        "name": "screenshot_00_thumb.jpg",
+        "size": "1289",
+        "sha1": "b70e75b62fbe51c6ba53fa7cf1ab4b73d8fa2440",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "screenshot_01.jpg",
+        "size": "16726",
+        "sha1": "268f76a6929cff64d6bca60ff57821e1d254c62c",
+        "format": "JPEG"
+      },
+      {
+        "name": "screenshot_01_thumb.jpg",
+        "size": "1287",
+        "sha1": "b00fdd31016cbc50692b6a0972c9b4ab08cc52e9",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "tie-break_1990.gif",
+        "size": "4704",
+        "sha1": "fb78192a36c65d96a73f759f957cf33bdfb0c9d9",
+        "format": "Animated GIF"
+      },
+      {
+        "name": "tie-break_1990_archive.torrent",
+        "size": "2018",
+        "sha1": "dd2aa04bd7c872fd9c6127b3e2257d0e4158a31c",
+        "format": "Archive BitTorrent"
+      },
+      {
+        "name": "tie-break_1990_files.xml",
+        "size": null,
+        "sha1": null,
+        "format": "Metadata"
+      },
+      {
+        "name": "tie-break_1990_meta.sqlite",
+        "size": "12288",
+        "sha1": "b6e6ae60f9770844e62b05f8fadb1f5ac88c7b7a",
+        "format": "Metadata"
+      },
+      {
+        "name": "tie-break_1990_meta.xml",
+        "size": "4200",
+        "sha1": "efc089520f79b6f0840bf3564f837cafaf0b63c6",
+        "format": "Metadata"
+      },
+      {
+        "name": "tie-break_1990_screenshot.gif",
+        "size": "3011",
+        "sha1": "6fe25704f968edecc20113a23f275bfc55683a31",
+        "format": "Emulator Screenshot"
+      },
+      {
+        "name": "tiebreak.zip",
+        "size": "270502",
+        "sha1": "b6f5d6275e01765112257352db68d7e9fd491125",
+        "format": "ZIP"
+      },
+      {
+        "name": "tiebreak_screenshot.gif",
+        "size": "21141",
+        "sha1": "da28d1ab018b839cb4437c200fe0ef016a5117b0",
+        "format": "Emulator Screenshot"
+      }
+    ]
+  },
+  {
+    "identifier": "tiebreak",
+    "url": "https://archive.org/metadata/tiebreak",
+    "metadata": {
+      "identifier": "tiebreak",
+      "mediatype": "software",
+      "collection": [
+        "cdromsoftware",
+        "cd-roms",
+        "vintagesoftware"
+      ],
+      "description": "Tie Break Game with Cover and Ring Scans.<a href=\"http://redump.org/disc/100043/\" rel=\"nofollow\">\u00a0<b style=\"color:rgb(44,44,44);font-family:'Helvetica Neue', Helvetica, Arial, sans-serif;font-size:14px;background-color:rgb(255,255,255);\"><font color=\"#4b64ff\"><span>Redump verified!</span></font></b></a><div><br /></div><div><div><b>Game:</b></div><div>Tie Break</div><div><br /></div><div><b>Demo:</b></div><div>Day of the Tentacle</div><div>Sam &amp; Max</div><div>Star Wars Rebel Assault</div><div>Lollypop</div><div><br /></div><div>Barcode: 4 005209 016421<br /></div></div>",
+      "language": "eng",
+      "scanner": "Internet Archive HTML5 Uploader 1.7.0",
+      "subject": [
+        "Game",
+        "Windows",
+        "CD",
+        "redump"
+      ],
+      "title": "Tie Break (redump)",
+      "uploader": "kreisla@live.de",
+      "publicdate": "2022-12-17 16:31:07",
+      "addeddate": "2022-12-17 16:31:07",
+      "curation": "[curator]validator@archive.org[/curator][date]20221217163207[/date][comment]checked for malware[/comment]"
+    },
+    "files": [
+      {
+        "name": "01.jpg",
+        "size": "1429684",
+        "sha1": "b0f8bbf76c8def9ee7506c5ae8178ad73bf6c591",
+        "format": "JPEG"
+      },
+      {
+        "name": "01_thumb.jpg",
+        "size": "17021",
+        "sha1": "a48cc90a23b6fad14fdcc607590ca72d9fc048d5",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "02.jpg",
+        "size": "836719",
+        "sha1": "1bbf2a19d28aef6555189fd4670b6f3098e8deba",
+        "format": "JPEG"
+      },
+      {
+        "name": "02_thumb.jpg",
+        "size": "20272",
+        "sha1": "194bde75eeddb38890b7774984f9c3bae0d2d07e",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "03.jpg",
+        "size": "2444491",
+        "sha1": "52dce956ddd52a8f943ee0adf9e97f6b3b5b13ae",
+        "format": "JPEG"
+      },
+      {
+        "name": "03_thumb.jpg",
+        "size": "26083",
+        "sha1": "67685bfdc99a1abf3163b81f04dd46d965b10854",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "04.jpg",
+        "size": "2890680",
+        "sha1": "28409a7f88f66929f8b647aa104efb07d6353652",
+        "format": "JPEG"
+      },
+      {
+        "name": "04_thumb.jpg",
+        "size": "18887",
+        "sha1": "25020e2e4f36bc962f051ab009c19ae0e212f7de",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "05.jpg",
+        "size": "2096825",
+        "sha1": "5fa213923841cfe047bb498b0be7fed4f1609977",
+        "format": "JPEG"
+      },
+      {
+        "name": "05_thumb.jpg",
+        "size": "11266",
+        "sha1": "5d8513b28766818cccc01cfbd6ac9d2d104a7fbd",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "06.jpg",
+        "size": "894909",
+        "sha1": "ba412e3c9d373a5eab33b1778280113cf62923d3",
+        "format": "JPEG"
+      },
+      {
+        "name": "06_thumb.jpg",
+        "size": "16071",
+        "sha1": "d7a1a56d55659524b881efc00b960c301f15881d",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "TIEBREAK.7z",
+        "size": "47464705",
+        "sha1": "e959ce0f108a8174fe0c00d9029059718f304a4f",
+        "format": "7z"
+      },
+      {
+        "name": "Tie_Break_Scans.7z",
+        "size": "48639740",
+        "sha1": "927abf5c6ae52f1e0ec55af7d7026fef0975351e",
+        "format": "7z"
+      },
+      {
+        "name": "__ia_thumb.jpg",
+        "size": "12300",
+        "sha1": "4377b42b140315d01bedad617502fabdecb04aad",
+        "format": "Item Tile"
+      },
+      {
+        "name": "tiebreak_archive.torrent",
+        "size": "7945",
+        "sha1": "79de4fbacceea55f8aa7d8c7cf222ad053505f3e",
+        "format": "Archive BitTorrent"
+      },
+      {
+        "name": "tiebreak_files.xml",
+        "size": null,
+        "sha1": null,
+        "format": "Metadata"
+      },
+      {
+        "name": "tiebreak_meta.sqlite",
+        "size": "53248",
+        "sha1": "09a8f12f20b8ae6c866d06efb42fac799e6b8ba1",
+        "format": "Metadata"
+      },
+      {
+        "name": "tiebreak_meta.xml",
+        "size": "1595",
+        "sha1": "6dd3303938d01f5600ea3b0c3ccc94d64bf62f4c",
+        "format": "Metadata"
+      }
+    ]
+  },
+  {
+    "identifier": "d64_adidas_Championship_Tie_Break_1990_Starbyte_Software",
+    "url": "https://archive.org/metadata/d64_adidas_Championship_Tie_Break_1990_Starbyte_Software",
+    "metadata": {
+      "identifier": "d64_adidas_Championship_Tie_Break_1990_Starbyte_Software",
+      "collection": [
+        "softwarelibrary_c64_games",
+        "softwarelibrary_c64",
+        "softwarelibrary"
+      ],
+      "description": " adidas Championship Tie Break (1990)(Starbyte Software)<br /><br /><div class=\"mobygames_description\"><p><b>Developed by</b><br /><a href=\"https://archive.org/search.php?query=mobygames_developed_by%3A(Starbyte%20Software)\" rel=\"nofollow\">Starbyte Software</a><br /><b>Released</b><br /><a href=\"https://archive.org/search.php?query=mobygames_released%3A(1990)\" rel=\"nofollow\">1990</a><br /><b>Also For</b><br /><a href=\"https://archive.org/search.php?query=mobygames_also_for%3A(Amiga,%20Amstrad%20CPC,%20Atari%20ST,%20CDTV,%20DOS,%20ZX%20Spectrum)\" rel=\"nofollow\">Amiga, Amstrad CPC, Atari ST, CDTV, DOS, ZX Spectrum</a><br /><b>Published by</b><br /><a href=\"https://archive.org/search.php?query=mobygames_published_by%3A(DigiTek%20Software)\" rel=\"nofollow\">DigiTek Software</a><br /></p><p><b>Perspective</b><br /><a href=\"https://archive.org/search.php?query=mobygames_perspective%3A(Top-down)\" rel=\"nofollow\">Top-down</a><br /><b>Genre</b><br /><a href=\"https://archive.org/search.php?query=mobygames_genre%3A(Sports)\" rel=\"nofollow\">Sports</a><br /><b>Misc</b><br /><a href=\"https://archive.org/search.php?query=mobygames_misc%3A(Licensed)\" rel=\"nofollow\">Licensed</a><br /><b>Sport</b><br /><a href=\"https://archive.org/search.php?query=mobygames_sport%3A(Tennis)\" rel=\"nofollow\">Tennis</a><br /></p><p><b>Description</b></p><p>This tennis simulation uses a top-down scrolling perspective. You are not in control of the player's motion, but once he gets close to the ball, shot selection is down to you. Standard shots plus topspin, lobs and stop volleys are available, by pushing the joystick in the right direction as you aim the shot.<br /><br />The game supports up to 16 players in singles matches on a variety of court surfaces.  It includes all of the major world tournaments - the four Grand Slam events at Melbourne, Roland Garros, Wimbledon and New York, plus the Davis Cup and Masters events.  An early attempt at TV-style coverage is offered.</p><p>From Mobygames.com. <a href=\"https://www.mobygames.com/game/c64/tie-break\" rel=\"nofollow\">Original Entry</a></p></div><div class=\"end_mobygames_description\"></div><br /><div></div>",
+      "emulator": "vice-resid",
+      "emulator_ext": "d64",
+      "emulator_start": "adidas_Championship_Tie_Break_1990_Starbyte_Software.d64",
+      "language": "eng",
+      "mediatype": "software",
+      "scanner": "Internet Archive Python library 1.8.1",
+      "title": "adidas Championship Tie Break",
+      "publicdate": "2018-09-15 05:02:57",
+      "uploader": "sketch@cow.net",
+      "addeddate": "2018-09-15 05:02:57",
+      "date": "1990\r",
+      "creator": "Starbyte Software",
+      "mobygames": "https://www.mobygames.com/game/c64/tie-break",
+      "mobygames_also_for": "Amiga, Amstrad CPC, Atari ST, CDTV, DOS, ZX Spectrum",
+      "mobygames_misc": "Licensed",
+      "mobygames_developed_by": "Starbyte Software",
+      "mobygames_perspective": "Top-down",
+      "mobygames_published_by": "DigiTek Software",
+      "mobygames_released": "1990",
+      "mobygames_sport": "Tennis",
+      "mobygames_genre": "Sports",
+      "backup_location": "ia906801_34"
+    },
+    "files": [
+      {
+        "name": "00_coverscreenshot.jpg",
+        "size": "222720",
+        "sha1": "c8d684bf813afaeccf527f84e829462573ac2144",
+        "format": "JPEG"
+      },
+      {
+        "name": "00_coverscreenshot_thumb.jpg",
+        "size": "4626",
+        "sha1": "a9faf27a0460b58fd3f1a9b5127a9eb18f5c1158",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "00cover_itemimage.png",
+        "size": "493381",
+        "sha1": "98267e3029d17e486663e53206d71db616437c0e",
+        "format": "Item Image"
+      },
+      {
+        "name": "__ia_thumb.jpg",
+        "size": "33847",
+        "sha1": "1a55414939b14c3a3dcb41d3ee86bc210e6b396d",
+        "format": "Item Tile"
+      },
+      {
+        "name": "adidas_Championship_Tie_Break_1990_Starbyte_Software.d64",
+        "size": "174848",
+        "sha1": "6966ba7683d87a7878b2c12feda4fad692128f0c",
+        "format": "Unknown"
+      },
+      {
+        "name": "adidas_Championship_Tie_Break_1990_Starbyte_Software_screenshot.gif",
+        "size": "154820",
+        "sha1": "e151112130c0fec8ecc67641c9db93c9bee3656a",
+        "format": "Emulator Screenshot"
+      },
+      {
+        "name": "d64_adidas_Championship_Tie_Break_1990_Starbyte_Software_archive.torrent",
+        "size": "4062",
+        "sha1": "a8a819089bb572f0c9f9214e319570a67f1d8e40",
+        "format": "Archive BitTorrent"
+      },
+      {
+        "name": "d64_adidas_Championship_Tie_Break_1990_Starbyte_Software_files.xml",
+        "size": null,
+        "sha1": null,
+        "format": "Metadata"
+      },
+      {
+        "name": "d64_adidas_Championship_Tie_Break_1990_Starbyte_Software_meta.sqlite",
+        "size": "15360",
+        "sha1": "60c9631b6f9f338ea12f1ef6f3397f851a0d3b41",
+        "format": "Metadata"
+      },
+      {
+        "name": "d64_adidas_Championship_Tie_Break_1990_Starbyte_Software_meta.xml",
+        "size": "4019",
+        "sha1": "689f1e06b35f391c99d9db0acbdc73c470b38fa5",
+        "format": "Metadata"
+      },
+      {
+        "name": "screenshot_00.jpg",
+        "size": "5180",
+        "sha1": "73515dba4b1b6c2022956caa133ba8ff12e172a9",
+        "format": "JPEG"
+      },
+      {
+        "name": "screenshot_00_thumb.jpg",
+        "size": "1059",
+        "sha1": "a37e38710498f6b9527df1e67990ccd246bf71c2",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "screenshot_01.jpg",
+        "size": "222720",
+        "sha1": "c8d684bf813afaeccf527f84e829462573ac2144",
+        "format": "JPEG"
+      },
+      {
+        "name": "screenshot_01_thumb.jpg",
+        "size": "4626",
+        "sha1": "a9faf27a0460b58fd3f1a9b5127a9eb18f5c1158",
+        "format": "JPEG Thumb"
+      },
+      {
+        "name": "screenshot_02.jpg",
+        "size": "93022",
+        "sha1": "135b2c1fbd8e58aa44e503be5a9fca8c02023b49",
+        "format": "JPEG"
+      },
+      {
+        "name": "screenshot_02_thumb.jpg",
+        "size": "2760",
+        "sha1": "98c3cbc6c8bdfee5e13e2f00b07530ffbd36c126",
+        "format": "JPEG Thumb"
+      }
+    ]
+  }
+]

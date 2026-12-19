@@ -1,0 +1,30 @@
+{
+  "input": "DOWN DOWN FIRE selects training; FIRE selects singles; for each player DOWN FIRE chooses COMPUTER then FIRE chooses the default character; FIRE best-of-three, FIRE first court.",
+  "scope": "Own release continued from native menu snapshot; actual menu input and original AI rallies; own trainer flags selected in private RAM.",
+  "before_init": {
+    "PC": 44256,
+    "A": 0,
+    "X": 0,
+    "Y": 0,
+    "SP": 231,
+    "00": 47,
+    "01": 53,
+    "FL": 35,
+    "LIN": 18,
+    "CYC": 2
+  },
+  "mode": "020000000000240008",
+  "sets_to_win": 1,
+  "speed_resource_zero": true,
+  "error": "TimeoutError(\"Checkpoints $B1B4 timed out; live registers {'PC': 40807, 'A': 0, 'X': 1, 'Y': 10, 'SP': 73, '00': 47, '01': 53, 'FL': 35, 'LIN': 0, 'CYC': 0}\")",
+  "closure": {
+    "owned_pid": 35372,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  },
+  "passed": false,
+  "qualification": "Incomplete attempt, not counted as gameplay pass. See ../FINDINGS.md for input corrections and successful natural doubles evidence."
+}

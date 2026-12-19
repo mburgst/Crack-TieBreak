@@ -1,0 +1,43 @@
+{
+  "retrieved_date": "2026-10-24",
+  "selected_target": "Starbyte retail PAL, not yet acquired",
+  "candidate_distribution": "Original US Starbyte game distributed by DigiTek",
+  "creator": "C64 Preservation Project",
+  "collection_date": "2015-11-07",
+  "publicdate": "2015-11-27",
+  "uploader": "softwarelibrary@textfiles.com",
+  "item": "https://archive.org/details/C64_Preservation_Project_10th_Anniversary_Collection",
+  "metadata": "https://archive.org/metadata/C64_Preservation_Project_10th_Anniversary_Collection",
+  "container": "C64_Preservation_Project_10th_Anniversary_Collection_G64.zip",
+  "container_md5": "4b95add1fb5347b4b5e7c4307ed013c5",
+  "entry": "c64pp-g64-zip/t/tie_break[digitek_1990](!).zip",
+  "entry_size": 45300,
+  "download_url": "https://archive.org/download/C64_Preservation_Project_10th_Anniversary_Collection/C64_Preservation_Project_10th_Anniversary_Collection_G64.zip/c64pp-g64-zip%2Ft%2Ftie_break%5Bdigitek_1990%5D%28%21%29.zip",
+  "entry_sha256": "5D17AD0DEBF0F32C4CE667C1F9334348432ECC9D15A04F25632CC695E8B80DB9",
+  "images": [
+    {
+      "filename": "tie_break[digitek_1990](!).g64",
+      "bytes": 278234,
+      "sha256": "EBEC61D6128C313A62A13D2751F01A44D420053DE0A64DD631195AE8A8B90743"
+    },
+    {
+      "filename": "tie_break[digitek_1990](!).nbz",
+      "bytes": 53507,
+      "sha256": "C61614FB3359D1337EA996F4EF71C7C6F69FF45BA26D104E7D34969086744874"
+    }
+  ],
+  "qualification": "Original image from original-preservation collection; (!) is collection verification marker. Distribution differs from requested PAL Starbyte retail. No cracked release downloaded.",
+  "live_database_url": "https://rittwage.github.io/disks.json",
+  "live_database_record": {
+    "id": "2535",
+    "title": "Tie Break",
+    "publisher": "DigiTek / Starbyte",
+    "year": "1990",
+    "protection": "none",
+    "contributor": "mattl, jerry, dc",
+    "notes": "cifo - verified",
+    "verified": "1",
+    "timestamp": "2025-10-16 16:30:08",
+    "added": "2008-09-28 20:24:54"
+  }
+}

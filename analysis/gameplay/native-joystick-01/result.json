@@ -1,0 +1,34 @@
+{
+  "snapshot": "C:\\C64\\Source\\Crack_Tie_Break\\analysis\\native\\our-v01-pal8-02\\game-menu.vsf",
+  "protocol_primary": "https://raw.githubusercontent.com/VICE-Team/svn-mirror/main/vice/src/monitor/monitor_binary.c",
+  "steps": [
+    {
+      "label": "before",
+      "registers": {
+        "PC": 38731,
+        "A": 224,
+        "X": 0,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 229,
+        "LIN": 0,
+        "CYC": 16
+      },
+      "selection": "00",
+      "joypins": "7fff",
+      "mode": "0008000000002400080000"
+    }
+  ],
+  "a3_error": "RuntimeError('VICE command $A3 error $83')",
+  "a3_supported": false,
+  "closure": {
+    "owned_pid": 25808,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  }
+}

@@ -1,0 +1,70 @@
+96e4 ad00dd   LDA $dd00
+96e7 29fc     AND #$fc
+96e9 8d00dd   STA $dd00
+96ec a982     LDA #$82
+96ee 8d18d0   STA $d018
+96f1 a918     LDA #$18
+96f3 8d16d0   STA $d016
+96f6 a90b     LDA #$0b
+96f8 8d11d0   STA $d011
+96fb a900     LDA #$00
+96fd 8d20d0   STA $d020
+9700 a906     LDA #$06
+9702 8d21d0   STA $d021
+9705 60       RTS
+9706 a900     LDA #$00
+9708 20002a   JSR $2a00
+970b a94b     LDA #$4b
+970d 8dfeff   STA $fffe
+9710 a997     LDA #$97
+9712 8dffff   STA $ffff
+9715 a900     LDA #$00
+9717 8d0e9b   STA $9b0e
+971a ad11d0   LDA $d011
+971d 297f     AND #$7f
+971f 8d11d0   STA $d011
+9722 a900     LDA #$00
+9724 8d12d0   STA $d012
+9727 ad19d0   LDA $d019
+972a 8d19d0   STA $d019
+972d 58       CLI
+972e a981     LDA #$81
+9730 8d1ad0   STA $d01a
+9733 60       RTS
+9734 a9ff     LDA #$ff
+9736 20002a   JSR $2a00
+9739 a900     LDA #$00
+973b 8d1ad0   STA $d01a
+973e ad19d0   LDA $d019
+9741 8d19d0   STA $d019
+9744 78       SEI
+9745 a900     LDA #$00
+9747 8d18d4   STA $d418
+974a 60       RTS
+974b 48       PHA
+974c 98       TYA
+974d 48       PHA
+974e 8a       TXA
+974f 48       PHA
+9750 d8       CLD
+9751 ad19d0   LDA $d019
+9754 8d19d0   STA $d019
+9757 a936     LDA #$36
+9759 8501     STA $01
+975b 209fff   JSR $ff9f
+975e 20e4ff   JSR $ffe4
+9761 8d7b97   STA $977b
+9764 a935     LDA #$35
+9766 8501     STA $01
+9768 20032a   JSR $2a03
+976b 20d1c4   JSR $c4d1
+976e ee0e9b   INC $9b0e
+9771 68       PLA
+9772 aa       TAX
+9773 68       PLA
+9774 a8       TAY
+9775 68       PLA
+9776 40       RTI
+9777 ad7b97   LDA $977b
+977a 60       RTS
+977b 00       BRK

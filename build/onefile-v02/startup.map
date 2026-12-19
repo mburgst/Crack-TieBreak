@@ -1,0 +1,26 @@
+Modules list:
+-------------
+startup.o:
+    CODE              Offs=000000  Size=0094A1  Align=00001  Fill=0000
+
+
+Segment list:
+-------------
+Name                   Start     End    Size  Align
+----------------------------------------------------
+CODE                  0007FF  009C9F  0094A1  00001
+
+
+Exports list by name:
+---------------------
+
+
+
+Exports list by value:
+----------------------
+
+
+
+Imports list:
+-------------
+

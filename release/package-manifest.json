@@ -1,0 +1,20 @@
+{
+  "disk": {
+    "path": "release\\TieBreak-OurVersion-v01.d64",
+    "sha256": "3bff4b2d48c949ffccf0e9f36fba20734044c78c668a0339fb9d8bb1e40d43ae",
+    "bytes": 174848
+  },
+  "release_archive": {
+    "path": "release\\TieBreak-OurVersion-v01.zip",
+    "bytes": 107987,
+    "sha256": "de21beef892c952319c8b7d96897b5d747ee4df1026d940650a1049e47f9cae2",
+    "members": 24
+  },
+  "project_archive": {
+    "path": "release\\TieBreak-OurVersion-v01-project.zip",
+    "bytes": 5081150,
+    "sha256": "c4c395b6c0cfc253d70ba9ef9ac07eddea274a25c00d4171bfc8032f1847eb35",
+    "members": 658
+  },
+  "scene_reference_payloads_included": false
+}

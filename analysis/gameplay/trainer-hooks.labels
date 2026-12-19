@@ -1,0 +1,5 @@
+al 000954 .hook_match
+al 000900 .hook_point
+al 000914 .hook_set
+al 000968 .trainer_hooks_end
+al 000967 .trainer_side

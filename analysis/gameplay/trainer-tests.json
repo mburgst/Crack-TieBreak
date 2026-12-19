@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "method": "py65 executes assembled own hooks plus original scoring routines; no scene patch implementation used",
+  "source_core_sha256": "29e1f443b51dcd7e4f599645138060923e9f80113b979dfdb9c9bd834fbab6f4",
+  "counts": {
+    "off_point": 288,
+    "on_point": 576,
+    "off_game": 280,
+    "set_trainer": 560,
+    "set_hook_register_contract": 30,
+    "match_length": 32,
+    "device_instruction": 30
+  },
+  "total_cases": 1796,
+  "hooks": {
+    "origin": 2304,
+    "bytes": 104,
+    "end_exclusive": 2408,
+    "sha256": "f2b921fc4f9ea01905b7e9a9df5fe04ee6c6aaade71338299ae0f9df808113d1",
+    "labels": {
+      "hook_match": 2388,
+      "hook_point": 2304,
+      "hook_set": 2324,
+      "trainer_hooks_end": 2408,
+      "trainer_side": 2407
+    }
+  },
+  "limits": [
+    "Pure 6502 routine tests do not certify the entire game or physical hardware.",
+    "Native VICE validation is recorded separately."
+  ]
+}

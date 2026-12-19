@@ -1,0 +1,26 @@
+Modules list:
+-------------
+engine.o:
+    CODE              Offs=000000  Size=00075E  Align=00001  Fill=0000
+
+
+Segment list:
+-------------
+Name                   Start     End    Size  Align
+----------------------------------------------------
+CODE                  009500  009C5D  00075E  00001
+
+
+Exports list by name:
+---------------------
+
+
+
+Exports list by value:
+----------------------
+
+
+
+Imports list:
+-------------
+

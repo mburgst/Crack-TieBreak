@@ -1,0 +1,186 @@
+{
+  "version": "v02-onefile",
+  "date": "2026-10-26",
+  "qualification_passed": true,
+  "prg": {
+    "path": "release/onefile-v02/TieBreak-OurVersion-v02-onefile.prg",
+    "bytes": 38049,
+    "sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678"
+  },
+  "disk": {
+    "path": "release/onefile-v02/TieBreak-OurVersion-v02-onefile.d64",
+    "bytes": 174848,
+    "sha256": "0a0cbf034a78b481554faa1d95507a7bcf37c0a68960227a96977c044502f268"
+  },
+  "qualification": {
+    "path": "release/onefile-v02/qualification.json",
+    "bytes": 51879,
+    "sha256": "e9412665335b65ee3f7c0e46cda773417d8e0920608b3dea262edae4d5a0bcd9"
+  },
+  "release_archive": {
+    "path": "release/onefile-v02/TieBreak-OurVersion-v02-onefile.zip",
+    "bytes": 121179,
+    "sha256": "e28a02ed649e18aaeb564e29896fe3ffa392b4a2c891d5880116c74db72c440f",
+    "members": 28
+  },
+  "project_archive": {
+    "path": "release/onefile-v02/TieBreak-OurVersion-v02-onefile-project.zip",
+    "bytes": 5316593,
+    "sha256": "77e57bf30c77d1d47e1d19cf73c7a8a13fa115f20b5290a7b2074ff585f7c723",
+    "members": 711
+  },
+  "runtime_contents": [
+    {
+      "path": "release/onefile-v02/TieBreak-OurVersion-v02-onefile.prg",
+      "bytes": 38049,
+      "sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678"
+    },
+    {
+      "path": "release/onefile-v02/TieBreak-OurVersion-v02-onefile.d64",
+      "bytes": 174848,
+      "sha256": "0a0cbf034a78b481554faa1d95507a7bcf37c0a68960227a96977c044502f268"
+    },
+    {
+      "path": "release/onefile-v02/README.md",
+      "bytes": 5304,
+      "sha256": "6987d11e330b460ed4fd763f5aa8ece7e209e85c0466ce123a7d8728d8774135"
+    },
+    {
+      "path": "release/onefile-v02/qualification.json",
+      "bytes": 51879,
+      "sha256": "e9412665335b65ee3f7c0e46cda773417d8e0920608b3dea262edae4d5a0bcd9"
+    },
+    {
+      "path": "release/onefile-v02/INSTRUCTIONS.txt",
+      "bytes": 3717,
+      "sha256": "ddcb8a42a47e476cd2b0def316edace932dfbf017b878542cf1d08312d3dd40c"
+    },
+    {
+      "path": "release/onefile-v02/licenses/Bitfire-LICENSE.txt",
+      "bytes": 1523,
+      "sha256": "19d5945fc19ea0f3c33e6863b3842f1460f6d0bf97c349b4145ac84992e510e5"
+    },
+    {
+      "path": "release/onefile-v02/licenses/cc65/ca65-COPYRIGHT.html",
+      "bytes": 1095,
+      "sha256": "cdb3682208eaa41ebe62b3c7dfbc292a526aaf74704b5979a736303e6ebed93f"
+    },
+    {
+      "path": "release/onefile-v02/licenses/cc65/ca65-COPYRIGHT.txt",
+      "bytes": 978,
+      "sha256": "b4bac67777ba229aee51afb5356de63796dfbeb2d631edf143ba7f31b1be6d16"
+    },
+    {
+      "path": "release/onefile-v02/licenses/cc65/ld65-COPYRIGHT.html",
+      "bytes": 1092,
+      "sha256": "50f40d6329c2ca4dcd9b7cd02d2460eae56f811547288ac37ef365002e951a40"
+    },
+    {
+      "path": "release/onefile-v02/licenses/cc65/ld65-COPYRIGHT.txt",
+      "bytes": 977,
+      "sha256": "b7d311eeda495e68acb03e87da4d268ab198c3184bbe84e555cae6a1e2a5aba1"
+    },
+    {
+      "path": "release/onefile-v02/licenses/cc65/PROVENANCE.md",
+      "bytes": 887,
+      "sha256": "806a4d23817efbeac036df4f6a806bf14b0f8a2d5ddeefbf1305ffedea573962"
+    },
+    {
+      "path": "release/onefile-v02/licenses/collect_local_notices.py",
+      "bytes": 7129,
+      "sha256": "bdbb6120a51a59cadb755377a45d80b6dfd94a79fcc509903decfbd4a900251f"
+    },
+    {
+      "path": "release/onefile-v02/licenses/Dali-v0.3-C-source-header.txt",
+      "bytes": 284,
+      "sha256": "8da4d191d16fc95a8a057268c9de9d56820f0dd908476b2827988ffa55ea09b3"
+    },
+    {
+      "path": "release/onefile-v02/licenses/Dali-v0.3-SFX-LICENSE.txt",
+      "bytes": 1527,
+      "sha256": "2be8a9deb0e8b16e6160fe389ef8c940a0f8026d23cb476c90aa05dc543b40fd"
+    },
+    {
+      "path": "release/onefile-v02/licenses/Dali-Windows-portability-shim.h",
+      "bytes": 352,
+      "sha256": "b7542827c93dfc96abf9fbc52d705a073d65b4e514ae5ed3ed9d0f919e994a78"
+    },
+    {
+      "path": "release/onefile-v02/licenses/Krill-v194-README.txt",
+      "bytes": 24380,
+      "sha256": "6e04f79e91809fcef55e5862d74071e2ffc9054102324dcf26c1a636b6ad4a7d"
+    },
+    {
+      "path": "release/onefile-v02/licenses/libdivsufsort/COPYRIGHT-header.txt",
+      "bytes": 1183,
+      "sha256": "399c6f95031b29f358532696a37d3df7407a032e46ba18d895fc976fdb1aeb0b"
+    },
+    {
+      "path": "release/onefile-v02/licenses/libdivsufsort/LICENSE",
+      "bytes": 1097,
+      "sha256": "29f948fde0da0929ee6ed6bf82a96114b992d54a5d906c77a42473df520da764"
+    },
+    {
+      "path": "release/onefile-v02/licenses/manifest.json",
+      "bytes": 12082,
+      "sha256": "19587f600dadd9f2d6b775cd82d5c84c003d5cebc77c9d81d540d2f63c09702c"
+    },
+    {
+      "path": "release/onefile-v02/licenses/NOTICE-INDEX.md",
+      "bytes": 2953,
+      "sha256": "794b2ca6f75c899f1c8cbcfb1a9b5b27ee9f76711259246a8211043e2356a043"
+    },
+    {
+      "path": "release/onefile-v02/licenses/official-bitfire-web-receipts.json",
+      "bytes": 25040,
+      "sha256": "d601dc14d8891e221b49e72e6c526b6ac76aa0c68be1737ff29d4c88ff5c0e95"
+    },
+    {
+      "path": "release/onefile-v02/licenses/salvador/LICENSE",
+      "bytes": 213,
+      "sha256": "c24fe6b7157ec9f3a18a7280d89efa83f08db07df527eedcaabd7c4b3a02166b"
+    },
+    {
+      "path": "release/onefile-v02/licenses/salvador/LICENSE.cc0.md",
+      "bytes": 6966,
+      "sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c"
+    },
+    {
+      "path": "release/onefile-v02/licenses/salvador/LICENSE.zlib.md",
+      "bytes": 862,
+      "sha256": "1b1cfdab5da93c376de8ab3cab9dd87f40967d3096a037a7a0ed409928bd4b17"
+    },
+    {
+      "path": "release/onefile-v02/licenses/salvador/matchfinder-COPYRIGHT-header.txt",
+      "bytes": 924,
+      "sha256": "d79652b6557b9f09e2fe620197a177a82daa8e6cc22d28eb8e3ab00fd90b48da"
+    },
+    {
+      "path": "release/onefile-v02/licenses/validation.json",
+      "bytes": 1674,
+      "sha256": "c97b383932ed2b5f3c8f384054642a2b143bb024254bb0761ef68b48b7c3e1da"
+    },
+    {
+      "path": "release/onefile-v02/licenses/Dali-memory-decoder-source.inc",
+      "bytes": 6260,
+      "sha256": "8d2ff644f3b54386399bf23c2b665e7bb2df762614ddfae354aaef35ff0fa3cc"
+    },
+    {
+      "path": "release/onefile-v02/licenses/onefile-license-manifest.json",
+      "bytes": 3859,
+      "sha256": "73dff9bb6093b59884e4cccf7b84b4ea472d5bb835e048c5ef12e313e2785ed7"
+    }
+  ],
+  "source_base_sha256": "164ae4e6d2fa0d216275dd50a44f498db2bea4e368ecbf047f7e4982bd037d26",
+  "scene_reference_payloads_included": false,
+  "original_manual_scans_included": false,
+  "source_manual_provenance_included": true,
+  "fixed_zip_member_timestamp": [
+    2026,
+    10,
+    26,
+    0,
+    0,
+    0
+  ]
+}

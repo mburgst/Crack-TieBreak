@@ -1,0 +1,901 @@
+{
+  "passed": true,
+  "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+  "one_program_only": true,
+  "directory_name": "TIE BREAK",
+  "byte_exact_extraction": true,
+  "disk": {
+    "bytes": 174848,
+    "sha256": "0a0cbf034a78b481554faa1d95507a7bcf37c0a68960227a96977c044502f268",
+    "tracks": 35,
+    "sectors": 683,
+    "disk_name": "TIE BREAK V02",
+    "disk_id_hex": "3236",
+    "dos_type_hex": "3241",
+    "directory_chain": [
+      [
+        18,
+        1
+      ]
+    ],
+    "directory_final_link": [
+      0,
+      255
+    ],
+    "data_blocks": 150,
+    "allocated_blocks_including_directory_and_bam": 152,
+    "free_blocks_including_directory_track": 531,
+    "free_blocks_directory_listing_excludes_track18": 514,
+    "orphan_allocations": [],
+    "bam_checked": true,
+    "bam": [
+      {
+        "track": 1,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 2,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 3,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 4,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 5,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 6,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 7,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 8,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 9,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 10,
+        "sectors": 21,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "5fff1d"
+      },
+      {
+        "track": 11,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 12,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 13,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 14,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 15,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 16,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 17,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 18,
+        "sectors": 19,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "fcff07"
+      },
+      {
+        "track": 19,
+        "sectors": 19,
+        "stored_free": 19,
+        "bitmap_free": 19,
+        "bitmap_hex": "ffff07"
+      },
+      {
+        "track": 20,
+        "sectors": 19,
+        "stored_free": 19,
+        "bitmap_free": 19,
+        "bitmap_hex": "ffff07"
+      },
+      {
+        "track": 21,
+        "sectors": 19,
+        "stored_free": 19,
+        "bitmap_free": 19,
+        "bitmap_hex": "ffff07"
+      },
+      {
+        "track": 22,
+        "sectors": 19,
+        "stored_free": 19,
+        "bitmap_free": 19,
+        "bitmap_hex": "ffff07"
+      },
+      {
+        "track": 23,
+        "sectors": 19,
+        "stored_free": 19,
+        "bitmap_free": 19,
+        "bitmap_hex": "ffff07"
+      },
+      {
+        "track": 24,
+        "sectors": 19,
+        "stored_free": 19,
+        "bitmap_free": 19,
+        "bitmap_hex": "ffff07"
+      },
+      {
+        "track": 25,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 26,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 27,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 28,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 29,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 30,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 31,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      },
+      {
+        "track": 32,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      },
+      {
+        "track": 33,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      },
+      {
+        "track": 34,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      },
+      {
+        "track": 35,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      }
+    ],
+    "files": [
+      {
+        "name": "TIE BREAK",
+        "name_petscii_hex": "54494520425245414ba0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          0
+        ],
+        "directory_blocks": 150,
+        "chain": [
+          [
+            17,
+            0
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            10,
+            5
+          ]
+        ],
+        "last_link": [
+          0,
+          204
+        ],
+        "final_payload_bytes": 203,
+        "bytes": 38049,
+        "sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+al 0009A2 .ntsc_game_tick
+al 000993 .ntsc_menu_tick
+al 000981 .old_ntsc_tick
+al 000968 .ntsc_accept_tick
+al 000968 .trainer_hooks_end
+al 000964 .@done
+al 000954 .hook_match
+al 000967 .trainer_side
+al 00094A .@done
+al 000914 .hook_set
+al 00090F .@original
+al 000900 .hook_point

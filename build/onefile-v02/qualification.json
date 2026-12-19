@@ -1,0 +1,1759 @@
+{
+  "passed": true,
+  "version": "v02-onefile",
+  "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+  "disk_sha256": "0a0cbf034a78b481554faa1d95507a7bcf37c0a68960227a96977c044502f268",
+  "prg_bytes": 38049,
+  "native_boot_cases": [
+    {
+      "receipt": "analysis\\native\\onefile-v02-qualified-pal-docs\\result.json",
+      "sha256": "49b03eb684e1f14a639c9b22cb00ae0e803b39049ed1c214495962d30fcac665",
+      "result": {
+        "machine": "pal",
+        "device": 8,
+        "docs": true,
+        "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+        "scope": "Native VICE; initial PRG injected byte-exact into RAM after cold BASIC; no attached disks unless noted",
+        "passed": true,
+        "boot": {
+          "load_address": 2049,
+          "payload_bytes": 38047,
+          "all_payload_bytes_verified_in_bank_ram": true,
+          "basic_end": 2061,
+          "start": "KERNAL/BASIC coldboot + explicit RAM bank injection + GETIN RUN"
+        },
+        "docs_pages_distinct": true,
+        "packed_core_survives_title": true,
+        "core_exact": true,
+        "disk_api_hits": {
+          "ffba": 0,
+          "ffbd": 0,
+          "ffc0": 0,
+          "ffd5": 0,
+          "ffd8": 0,
+          "ffb1": 0,
+          "ffb4": 0
+        },
+        "menu_physical_fields": 120,
+        "menu_logical_ticks": 120,
+        "game_menu_reached": true,
+        "closure": {
+          "owned_pid": 35668,
+          "quit_attempted": true,
+          "kill_used": false,
+          "returncode": 0,
+          "process_closed": true,
+          "quit_acknowledged": true
+        }
+      }
+    },
+    {
+      "receipt": "analysis\\native\\onefile-v02-qualified-ntsc\\result.json",
+      "sha256": "c1b1c33476640b78851840f87a7fd2f970b1dd082d98ccae8acbf13b298f026e",
+      "result": {
+        "machine": "ntsc",
+        "device": 8,
+        "docs": false,
+        "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+        "scope": "Native VICE; initial PRG injected byte-exact into RAM after cold BASIC; no attached disks unless noted",
+        "passed": true,
+        "boot": {
+          "load_address": 2049,
+          "payload_bytes": 38047,
+          "all_payload_bytes_verified_in_bank_ram": true,
+          "basic_end": 2061,
+          "start": "KERNAL/BASIC coldboot + explicit RAM bank injection + GETIN RUN"
+        },
+        "packed_core_survives_title": true,
+        "core_exact": true,
+        "disk_api_hits": {
+          "ffba": 0,
+          "ffbd": 0,
+          "ffc0": 0,
+          "ffd5": 0,
+          "ffd8": 0,
+          "ffb1": 0,
+          "ffb4": 0
+        },
+        "menu_physical_fields": 120,
+        "menu_logical_ticks": 101,
+        "game_menu_reached": true,
+        "closure": {
+          "owned_pid": 31952,
+          "quit_attempted": true,
+          "kill_used": false,
+          "returncode": 0,
+          "process_closed": true,
+          "quit_acknowledged": true
+        }
+      }
+    },
+    {
+      "receipt": "analysis\\native\\onefile-v02-qualified-ntscold\\result.json",
+      "sha256": "340c76f7068007f26209095353bf7e22d0f57e68cf9bae9a98674246c21b46e0",
+      "result": {
+        "machine": "ntscold",
+        "device": 8,
+        "docs": false,
+        "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+        "scope": "Native VICE; initial PRG injected byte-exact into RAM after cold BASIC; no attached disks unless noted",
+        "passed": true,
+        "boot": {
+          "load_address": 2049,
+          "payload_bytes": 38047,
+          "all_payload_bytes_verified_in_bank_ram": true,
+          "basic_end": 2061,
+          "start": "KERNAL/BASIC coldboot + explicit RAM bank injection + GETIN RUN"
+        },
+        "packed_core_survives_title": true,
+        "core_exact": true,
+        "disk_api_hits": {
+          "ffba": 0,
+          "ffbd": 0,
+          "ffc0": 0,
+          "ffd5": 0,
+          "ffd8": 0,
+          "ffb1": 0,
+          "ffb4": 0
+        },
+        "menu_physical_fields": 120,
+        "menu_logical_ticks": 99,
+        "game_menu_reached": true,
+        "closure": {
+          "owned_pid": 14404,
+          "quit_attempted": true,
+          "kill_used": false,
+          "returncode": 0,
+          "process_closed": true,
+          "quit_acknowledged": true
+        }
+      }
+    }
+  ],
+  "native_io_cases": [
+    {
+      "receipt": "analysis\\onefile-save\\native-qualified-pal9-01\\result.json",
+      "sha256": "6c7c8f13005027bf8e55340164582b40b5e43c8dc6044785541b6c6afa30f38d",
+      "result": {
+        "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+        "device": 9,
+        "second_drive": true,
+        "readonly": false,
+        "missing_device": false,
+        "full": false,
+        "cases": [
+          {
+            "kind": "ranking",
+            "file": "W",
+            "expected_success": true,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "ranking",
+            "file": "X",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "ranking",
+            "file": "Y",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "ranking",
+            "file": "Z",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "ranking",
+            "file": "V",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "ranking",
+            "file": "M",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "tournament",
+            "file": "A",
+            "expected_success": true,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "tournament",
+            "file": "B",
+            "expected_success": true,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "tournament",
+            "file": "C",
+            "expected_success": true,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "tournament",
+            "file": "D",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "tournament",
+            "file": "E",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "tournament",
+            "file": "F",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "tournament",
+            "file": "G",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "tournament",
+            "file": "H",
+            "expected_success": false,
+            "byte_exact_or_state_retained": true,
+            "buffer_guard_intact": true
+          },
+          {
+            "kind": "ranking-save-load",
+            "bytes": 257,
+            "byte_exact": true
+          },
+          {
+            "kind": "tournament-save-load",
+            "bytes": 166,
+            "byte_exact": true
+          }
+        ],
+        "passed": true,
+        "scope": "Exact onefile cold boot; synthetic monitor callers of native game I/O on private DOS disk",
+        "core_exact": true,
+        "game_menu_continues": true,
+        "closure": {
+          "owned_pid": 36608,
+          "quit_attempted": true,
+          "kill_used": false,
+          "returncode": 0,
+          "process_closed": true,
+          "quit_acknowledged": true
+        }
+      }
+    },
+    {
+      "receipt": "analysis\\onefile-save\\native-qualified-nodrive8-01\\result.json",
+      "sha256": "7b83b90018561ac9123af1f55aa44cafe3f0b459a407d36409a4ac06f7b7d7a1",
+      "result": {
+        "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+        "device": 8,
+        "second_drive": false,
+        "readonly": false,
+        "missing_device": true,
+        "full": false,
+        "cases": [
+          {
+            "kind": "missing-device-load",
+            "state_retained": true
+          },
+          {
+            "kind": "missing-device-save",
+            "state_retained": true
+          }
+        ],
+        "passed": true,
+        "scope": "Exact onefile cold boot; synthetic monitor callers of native game I/O on private DOS disk",
+        "core_exact": true,
+        "game_menu_continues": true,
+        "closure": {
+          "owned_pid": 31880,
+          "quit_attempted": true,
+          "kill_used": false,
+          "returncode": 0,
+          "process_closed": true,
+          "quit_acknowledged": true
+        }
+      }
+    },
+    {
+      "receipt": "analysis\\onefile-save\\native-qualified-readonly8-02\\result.json",
+      "sha256": "45922ea5d8f57692281a62d78030a96eeb4e4fc7841d7d1d576b0e986bc43552",
+      "result": {
+        "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+        "device": 8,
+        "second_drive": false,
+        "readonly": true,
+        "missing_device": false,
+        "full": false,
+        "cases": [
+          {
+            "kind": "readonly-save",
+            "state_retained": true,
+            "dos_error": 63,
+            "red_border": true
+          }
+        ],
+        "passed": true,
+        "scope": "Exact onefile cold boot; synthetic monitor callers of native game I/O on private DOS disk",
+        "core_exact": true,
+        "game_menu_continues": true,
+        "closure": {
+          "owned_pid": 3312,
+          "quit_attempted": true,
+          "kill_used": false,
+          "returncode": 0,
+          "process_closed": true,
+          "quit_acknowledged": true
+        },
+        "readonly_disk_unchanged": true
+      }
+    },
+    {
+      "receipt": "analysis\\onefile-save\\native-qualified-full8-02\\result.json",
+      "sha256": "e620d30d089a697cc0cb9250392960aeb480891d39481baee7cdb38a93630ff7",
+      "result": {
+        "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+        "device": 8,
+        "second_drive": false,
+        "readonly": false,
+        "missing_device": false,
+        "full": true,
+        "cases": [
+          {
+            "kind": "disk-full-save",
+            "state_retained": true,
+            "dos_error": 67,
+            "initial_data_blocks_free": 0,
+            "red_border": true
+          }
+        ],
+        "passed": true,
+        "scope": "Exact onefile cold boot; synthetic monitor callers of native game I/O on private DOS disk",
+        "core_exact": true,
+        "game_menu_continues": true,
+        "closure": {
+          "owned_pid": 34516,
+          "quit_attempted": true,
+          "kill_used": false,
+          "returncode": 0,
+          "process_closed": true,
+          "quit_acknowledged": true
+        }
+      }
+    }
+  ],
+  "native_diskboot_case": {
+    "receipt": "analysis\\onefile\\diskboot9-qualified-final-v02\\result.json",
+    "sha256": "38aed1aeeaf8dc9d3662be710c0b59abdd34e1c9dbc78bd79122c249e87aef61",
+    "result": {
+      "passed": true,
+      "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+      "prg_bytes": 38049,
+      "disk_initial_sha256": "3233169f672fb029d7d238db92f4ea04c551efba56e2ae2543dd22c326a2a1d4",
+      "device": 9,
+      "second_drive": 8,
+      "method": "Cold BASIC; real 1541 device9 standard KERNAL LOAD\"TIE BREAK\",9,1 / RUN; second1541 device8 connected; no RAM/register injection; actual menu input",
+      "docs": true,
+      "gameplay_requested": false,
+      "initial_load_emulator_speed_percent": 100,
+      "ui_and_game_emulator_speed_percent": 100,
+      "initial_payload_exact": true,
+      "initial_device": 9,
+      "initial_disk_api_hits": {
+        "ffba": 3,
+        "ffbd": 2,
+        "ffc0": 0,
+        "ffd5": 1,
+        "ffd8": 0,
+        "ffb1": 0,
+        "ffb4": 0
+      },
+      "core_exact": true,
+      "core_sha256": "9c4fa664295cef30dd7e2c0018b7e5db3b8daa21f5330016166daf376392ef36",
+      "selected_device": 9,
+      "game_menu_selected_device": 9,
+      "original_game_menu_reached": true,
+      "post_start_disk_api_hits": {
+        "ffba": 0,
+        "ffbd": 0,
+        "ffc0": 0,
+        "ffd5": 0,
+        "ffd8": 0,
+        "ffb1": 0,
+        "ffb4": 0
+      },
+      "all_post_start_disk_api_hits": {
+        "ffba": 0,
+        "ffbd": 0,
+        "ffc0": 0,
+        "ffd5": 0,
+        "ffd8": 0,
+        "ffb1": 0,
+        "ffb4": 0
+      },
+      "closure": {
+        "owned_pid": 34768,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      },
+      "original_prg_unchanged": true,
+      "private_disk_unchanged": true,
+      "initial_load_speed_requested_percent": 0,
+      "speed_request_note": "VICE3.10 rejected requested Speed0 and kept normal speed; vendor warning retained in vice.log"
+    }
+  },
+  "component_cases": [
+    {
+      "receipt": "build\\onefile-decoder\\test-result.json",
+      "sha256": "73c9daec71d4e56ce797915472c80ce90014ea14ba006323a98e551d3a74eddc",
+      "result": {
+        "passed": true,
+        "cases": [
+          {
+            "source": 31550,
+            "destination": 2816,
+            "decoded_bytes": 50416,
+            "inplace": true,
+            "instructions": 719949,
+            "cycles": 2401227,
+            "sha256": "f849c910f775252d2d20c2724448f2e27079c756698e90f4f5e302b3b41da339",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "gamep-existing-inplace"
+          },
+          {
+            "source": 31550,
+            "destination": 2816,
+            "decoded_bytes": 50416,
+            "inplace": true,
+            "instructions": 720196,
+            "cycles": 2401523,
+            "sha256": "5b386f421e65f8bf62241297ab700d46e9c3001830c61204ccf65ae626e75cec",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "gamen-existing-inplace"
+          },
+          {
+            "source": 29977,
+            "destination": 20480,
+            "decoded_bytes": 17616,
+            "inplace": true,
+            "instructions": 241134,
+            "cycles": 809285,
+            "sha256": "b8b8830ef906d6fb0d904d17ac3deb04b79c6f67d9c57410e2900b1704290434",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "titlep-existing-inplace"
+          },
+          {
+            "source": 40960,
+            "destination": 20480,
+            "decoded_bytes": 17616,
+            "inplace": false,
+            "instructions": 233121,
+            "cycles": 787970,
+            "sha256": "b8b8830ef906d6fb0d904d17ac3deb04b79c6f67d9c57410e2900b1704290434",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "titlep-eof-relocated-a000"
+          },
+          {
+            "source": 41214,
+            "destination": 20480,
+            "decoded_bytes": 17616,
+            "inplace": false,
+            "instructions": 233122,
+            "cycles": 787970,
+            "sha256": "b8b8830ef906d6fb0d904d17ac3deb04b79c6f67d9c57410e2900b1704290434",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "titlep-eof-relocated-a0fe"
+          },
+          {
+            "source": 29977,
+            "destination": 20480,
+            "decoded_bytes": 17616,
+            "inplace": true,
+            "instructions": 241224,
+            "cycles": 809480,
+            "sha256": "eead8be9aac5947dd9ee2c0045017437a9e0a1837cf368a7a5e28b2fb0f48b9a",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "titlen-existing-inplace"
+          },
+          {
+            "source": 40960,
+            "destination": 20480,
+            "decoded_bytes": 17616,
+            "inplace": false,
+            "instructions": 233201,
+            "cycles": 788135,
+            "sha256": "eead8be9aac5947dd9ee2c0045017437a9e0a1837cf368a7a5e28b2fb0f48b9a",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "titlen-eof-relocated-a000"
+          },
+          {
+            "source": 41214,
+            "destination": 20480,
+            "decoded_bytes": 17616,
+            "inplace": false,
+            "instructions": 233202,
+            "cycles": 788135,
+            "sha256": "eead8be9aac5947dd9ee2c0045017437a9e0a1837cf368a7a5e28b2fb0f48b9a",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "titlen-eof-relocated-a0fe"
+          },
+          {
+            "source": 31508,
+            "destination": 2816,
+            "decoded_bytes": 50416,
+            "inplace": true,
+            "instructions": 720664,
+            "cycles": 2403426,
+            "sha256": "9c4fa664295cef30dd7e2c0018b7e5db3b8daa21f5330016166daf376392ef36",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "v02-core"
+          },
+          {
+            "source": 24576,
+            "destination": 40960,
+            "decoded_bytes": 24384,
+            "inplace": false,
+            "instructions": 260219,
+            "cycles": 896160,
+            "sha256": "94c0ff5b9a1befa1effe2c540d8c8abb3169c7f546880ea1f16c363037894c97",
+            "undocumented_opcodes": [],
+            "maximum_stack_bytes_including_caller": 7,
+            "returned_with_balanced_stack": true,
+            "passed": true,
+            "name": "v02-custom-title"
+          }
+        ],
+        "decoder_bytes": 291,
+        "decoder_sha256": "4d244e5573d9dd25dc2e597832243df96ca5e0b98d7ed4ddd4fa2f335687dfb6",
+        "scope": "py65 executes actual emitted NMOS6502 decoder; full PAL/NTSC game and title byte comparisons; not hardware certification"
+      }
+    },
+    {
+      "receipt": "build\\onefile-handoff\\result.json",
+      "sha256": "3b918e3198c82de41c9aa16cea4680b84cf5333f024f60e9004f17338c4a35dd",
+      "result": {
+        "passed": true,
+        "cases": [
+          {
+            "name": "pal-device8",
+            "system": 0,
+            "device": 8,
+            "trainers_preserved": "000000",
+            "passed": true,
+            "core_bytes": 50416,
+            "core_sha256": "9c4fa664295cef30dd7e2c0018b7e5db3b8daa21f5330016166daf376392ef36",
+            "instructions": 808379,
+            "cycles": 2753410,
+            "patch_loop_entries_including_terminator": 0,
+            "minimum_sp": 234,
+            "stack_balanced": true,
+            "kernal_pages_2_3_preserved_except_restored_028a_0291": true,
+            "runtime_and_options_preserved": true,
+            "processor_port": [
+              47,
+              54
+            ],
+            "handoff_pc": 32798
+          },
+          {
+            "name": "pal-device9",
+            "system": 0,
+            "device": 9,
+            "trainers_preserved": "020103",
+            "passed": true,
+            "core_bytes": 50416,
+            "core_sha256": "9c4fa664295cef30dd7e2c0018b7e5db3b8daa21f5330016166daf376392ef36",
+            "instructions": 808379,
+            "cycles": 2753410,
+            "patch_loop_entries_including_terminator": 0,
+            "minimum_sp": 234,
+            "stack_balanced": true,
+            "kernal_pages_2_3_preserved_except_restored_028a_0291": true,
+            "runtime_and_options_preserved": true,
+            "processor_port": [
+              47,
+              54
+            ],
+            "handoff_pc": 32798
+          },
+          {
+            "name": "ntsc-device9",
+            "system": 1,
+            "device": 9,
+            "trainers_preserved": "010201",
+            "passed": true,
+            "core_bytes": 50416,
+            "core_sha256": "e61fdd4d19740a72c5588a565955019bd57d6189246ab7293a6c4ceaf8437ad4",
+            "instructions": 809650,
+            "cycles": 2757729,
+            "patch_loop_entries_including_terminator": 4,
+            "minimum_sp": 234,
+            "stack_balanced": true,
+            "kernal_pages_2_3_preserved_except_restored_028a_0291": true,
+            "runtime_and_options_preserved": true,
+            "processor_port": [
+              47,
+              54
+            ],
+            "handoff_pc": 32798
+          },
+          {
+            "name": "ntscold-device30",
+            "system": 2,
+            "device": 30,
+            "trainers_preserved": "020203",
+            "passed": true,
+            "core_bytes": 50416,
+            "core_sha256": "e61fdd4d19740a72c5588a565955019bd57d6189246ab7293a6c4ceaf8437ad4",
+            "instructions": 809650,
+            "cycles": 2757729,
+            "patch_loop_entries_including_terminator": 4,
+            "minimum_sp": 234,
+            "stack_balanced": true,
+            "kernal_pages_2_3_preserved_except_restored_028a_0291": true,
+            "runtime_and_options_preserved": true,
+            "processor_port": [
+              47,
+              54
+            ],
+            "handoff_pc": 32798
+          }
+        ],
+        "input_sha256": {
+          "final.bin": "1a8621be978d7a8f1f93fe2d8107295c3d1d440e3ab6c7982f29bc4bf31d2389",
+          "decoder.bin": "4d244e5573d9dd25dc2e597832243df96ca5e0b98d7ed4ddd4fa2f335687dfb6",
+          "runtime.bin": "739622b4e3bc8da964d6761e43878a829b2e6fea9fc694ca3ee332ffafd842d7",
+          "core.dali": "7d41ac2cf1d3a0bac0f7674ec833c5379011a0e38ced730c1ea98edf1162a04a",
+          "gamep.prg": "78b42dc1006ff0e60a50bf6531524e761bfebaefebf40a53ff90e99f8741ad9f",
+          "gamen.prg": "6125ce98c3f8c8d59d0f561da9c55d99ad4a7486aeb066130adc1764fff5f430",
+          "final-symbols.json": "be84d48d8de7b3f52da28a1a788e207aac9ce86416be312b6617e6d599c94d51",
+          "manifest.json": "3a18a2740393b0cb5e4bba8bc3e24aa8cadf7767fe9c1eb700e961656d934c67"
+        },
+        "scope": "Actual emitted full final-stage code in py65 through $801e; PAL/NTSC/old-NTSC exact core and bounded memory guards; no native or physical hardware claim"
+      }
+    },
+    {
+      "receipt": "analysis\\onefile-save\\routine-tests.json",
+      "sha256": "47314816b649df1a5db12bfa6e05596e0ebd4134e7c728dec5d0c1dac631ce59",
+      "result": {
+        "passed": true,
+        "counts": {
+          "valid_original_files_devices": 20,
+          "missing_bad_length_header_retains_state": 36,
+          "read_error_retains_state": 12,
+          "ranking_bracket_count_validation": 256,
+          "tournament_bounds_validation": 128,
+          "resume_failure_returns_main_menu": 2,
+          "save_success_error_returns_intact": 32,
+          "save_dos_status_error_returns_intact": 12
+        },
+        "total": 498,
+        "hooks": {
+          "schema": 1,
+          "buffer": [
+            1959,
+            2215
+          ],
+          "selected_device": 2800,
+          "result": 2808,
+          "segments": [
+            {
+              "segment": "SAVECOMMON",
+              "address": 2496,
+              "file": "save-common.bin",
+              "bytes": 285,
+              "sha256": "2d20614fc35fa3e1ed686d6bb1e9016f05e1a8c3c613cb0086c64221d553e584"
+            },
+            {
+              "segment": "RANKLOAD",
+              "address": 34135,
+              "file": "save-rank-load.bin",
+              "bytes": 70,
+              "sha256": "c4039b3e74f830b1826b715c7fb7fc5e086c4dd4824c233dd64aa0c40a3835b2"
+            },
+            {
+              "segment": "TOURLOAD",
+              "address": 35948,
+              "file": "save-tour-load.bin",
+              "bytes": 62,
+              "sha256": "d8be67e97984fded010a646d8e889583c9e5b72cf1596348a0caf7f983ba225c"
+            },
+            {
+              "segment": "DOSSTATUS",
+              "address": 2216,
+              "file": "save-dos-status.bin",
+              "bytes": 87,
+              "sha256": "273feaaae9f9582e03bf1bb208ff4b491934b2c35a93c44d58a017667b9a95ab"
+            }
+          ],
+          "symbols": {
+            "save_dos_end": 2303,
+            "@error": 2282,
+            "tour_load_end": 36010,
+            "@bad": 2773,
+            "@done": 34202,
+            "io_tour_load": 35948,
+            "rank_load_end": 34205,
+            "io_rank_load": 34135,
+            "save_common_end": 2781,
+            "@size": 2748,
+            "@single": 2744,
+            "io_validate_tour": 2719,
+            "io_dos_status": 2216,
+            "io_save_status": 2716,
+            "io_resume_guard": 2705,
+            "@copy": 2681,
+            "io_commit": 2669,
+            "@eof": 2645,
+            "io_extra": 2779,
+            "@last": 2623,
+            "io_limit": 2778,
+            "io_status": 2780,
+            "@byte": 2593,
+            "io_target": 2776,
+            "@close": 2657,
+            "io_read": 2550,
+            "io_end": 2511,
+            "io_begin": 2496
+          }
+        },
+        "patch_ledger": [
+          {
+            "address": 34135,
+            "old_hex": "203497a93685012031c52084ff58a901a29fa08520bdffa901a6baa00020baffa900a242a01e20d5ffa97f8d0ddc8d0ddd78ad0ddcad0ddda935850120e496203ac520069760",
+            "new_hex": "20c009a901a29fa08520bdffa9428dd80aa91e8dd90aa9008dda0aa9018ddb0a20f609d01eada707c9029012c911b00e38e9012da707d006206d0a4ccf09a9018df80a4ccf09",
+            "description": "Bounded transactional rankload"
+          },
+          {
+            "address": 35948,
+            "old_hex": "ad00078dba8c203497a93685012031c52084ff58a901a2baa08c20bdffa901a6baa00020baffa900a201a00720d5ffa97f8d0ddc8d0ddd78ad0ddcad0ddd",
+            "new_hex": "ad00078dba8c20c009a901a2baa08c20bdffa9018dd80aa9078dd90aa9a68dda0aa9008ddb0a20f609d010209f0ad006206d0a4ccf09a9018df80a4ccf09",
+            "description": "Bounded transactional tourload"
+          },
+          {
+            "address": 34333,
+            "old_hex": "206c8c",
+            "new_hex": "20910a",
+            "description": "io_resume_guard"
+          },
+          {
+            "address": 34282,
+            "old_hex": "20d8ff",
+            "new_hex": "209c0a",
+            "description": "io_save_status"
+          },
+          {
+            "address": 36107,
+            "old_hex": "20d8ff",
+            "new_hex": "209c0a",
+            "description": "io_save_status"
+          }
+        ],
+        "scope": "Assembled 6502 hooks with public KERNAL channel model; native VICE separate"
+      }
+    },
+    {
+      "receipt": "build\\onefile-v02\\disk-audit.json",
+      "sha256": "547d70736971fa898e77859e4bc2356c24ed01ee9dcb7c8eea95467854569432",
+      "result": {
+        "passed": true,
+        "prg_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+        "one_program_only": true,
+        "directory_name": "TIE BREAK",
+        "byte_exact_extraction": true,
+        "disk": {
+          "bytes": 174848,
+          "sha256": "0a0cbf034a78b481554faa1d95507a7bcf37c0a68960227a96977c044502f268",
+          "tracks": 35,
+          "sectors": 683,
+          "disk_name": "TIE BREAK V02",
+          "disk_id_hex": "3236",
+          "dos_type_hex": "3241",
+          "directory_chain": [
+            [
+              18,
+              1
+            ]
+          ],
+          "directory_final_link": [
+            0,
+            255
+          ],
+          "data_blocks": 150,
+          "allocated_blocks_including_directory_and_bam": 152,
+          "free_blocks_including_directory_track": 531,
+          "free_blocks_directory_listing_excludes_track18": 514,
+          "orphan_allocations": [],
+          "bam_checked": true,
+          "bam": [
+            {
+              "track": 1,
+              "sectors": 21,
+              "stored_free": 21,
+              "bitmap_free": 21,
+              "bitmap_hex": "ffff1f"
+            },
+            {
+              "track": 2,
+              "sectors": 21,
+              "stored_free": 21,
+              "bitmap_free": 21,
+              "bitmap_hex": "ffff1f"
+            },
+            {
+              "track": 3,
+              "sectors": 21,
+              "stored_free": 21,
+              "bitmap_free": 21,
+              "bitmap_hex": "ffff1f"
+            },
+            {
+              "track": 4,
+              "sectors": 21,
+              "stored_free": 21,
+              "bitmap_free": 21,
+              "bitmap_hex": "ffff1f"
+            },
+            {
+              "track": 5,
+              "sectors": 21,
+              "stored_free": 21,
+              "bitmap_free": 21,
+              "bitmap_hex": "ffff1f"
+            },
+            {
+              "track": 6,
+              "sectors": 21,
+              "stored_free": 21,
+              "bitmap_free": 21,
+              "bitmap_hex": "ffff1f"
+            },
+            {
+              "track": 7,
+              "sectors": 21,
+              "stored_free": 21,
+              "bitmap_free": 21,
+              "bitmap_hex": "ffff1f"
+            },
+            {
+              "track": 8,
+              "sectors": 21,
+              "stored_free": 21,
+              "bitmap_free": 21,
+              "bitmap_hex": "ffff1f"
+            },
+            {
+              "track": 9,
+              "sectors": 21,
+              "stored_free": 21,
+              "bitmap_free": 21,
+              "bitmap_hex": "ffff1f"
+            },
+            {
+              "track": 10,
+              "sectors": 21,
+              "stored_free": 18,
+              "bitmap_free": 18,
+              "bitmap_hex": "5fff1d"
+            },
+            {
+              "track": 11,
+              "sectors": 21,
+              "stored_free": 0,
+              "bitmap_free": 0,
+              "bitmap_hex": "000000"
+            },
+            {
+              "track": 12,
+              "sectors": 21,
+              "stored_free": 0,
+              "bitmap_free": 0,
+              "bitmap_hex": "000000"
+            },
+            {
+              "track": 13,
+              "sectors": 21,
+              "stored_free": 0,
+              "bitmap_free": 0,
+              "bitmap_hex": "000000"
+            },
+            {
+              "track": 14,
+              "sectors": 21,
+              "stored_free": 0,
+              "bitmap_free": 0,
+              "bitmap_hex": "000000"
+            },
+            {
+              "track": 15,
+              "sectors": 21,
+              "stored_free": 0,
+              "bitmap_free": 0,
+              "bitmap_hex": "000000"
+            },
+            {
+              "track": 16,
+              "sectors": 21,
+              "stored_free": 0,
+              "bitmap_free": 0,
+              "bitmap_hex": "000000"
+            },
+            {
+              "track": 17,
+              "sectors": 21,
+              "stored_free": 0,
+              "bitmap_free": 0,
+              "bitmap_hex": "000000"
+            },
+            {
+              "track": 18,
+              "sectors": 19,
+              "stored_free": 17,
+              "bitmap_free": 17,
+              "bitmap_hex": "fcff07"
+            },
+            {
+              "track": 19,
+              "sectors": 19,
+              "stored_free": 19,
+              "bitmap_free": 19,
+              "bitmap_hex": "ffff07"
+            },
+            {
+              "track": 20,
+              "sectors": 19,
+              "stored_free": 19,
+              "bitmap_free": 19,
+              "bitmap_hex": "ffff07"
+            },
+            {
+              "track": 21,
+              "sectors": 19,
+              "stored_free": 19,
+              "bitmap_free": 19,
+              "bitmap_hex": "ffff07"
+            },
+            {
+              "track": 22,
+              "sectors": 19,
+              "stored_free": 19,
+              "bitmap_free": 19,
+              "bitmap_hex": "ffff07"
+            },
+            {
+              "track": 23,
+              "sectors": 19,
+              "stored_free": 19,
+              "bitmap_free": 19,
+              "bitmap_hex": "ffff07"
+            },
+            {
+              "track": 24,
+              "sectors": 19,
+              "stored_free": 19,
+              "bitmap_free": 19,
+              "bitmap_hex": "ffff07"
+            },
+            {
+              "track": 25,
+              "sectors": 18,
+              "stored_free": 18,
+              "bitmap_free": 18,
+              "bitmap_hex": "ffff03"
+            },
+            {
+              "track": 26,
+              "sectors": 18,
+              "stored_free": 18,
+              "bitmap_free": 18,
+              "bitmap_hex": "ffff03"
+            },
+            {
+              "track": 27,
+              "sectors": 18,
+              "stored_free": 18,
+              "bitmap_free": 18,
+              "bitmap_hex": "ffff03"
+            },
+            {
+              "track": 28,
+              "sectors": 18,
+              "stored_free": 18,
+              "bitmap_free": 18,
+              "bitmap_hex": "ffff03"
+            },
+            {
+              "track": 29,
+              "sectors": 18,
+              "stored_free": 18,
+              "bitmap_free": 18,
+              "bitmap_hex": "ffff03"
+            },
+            {
+              "track": 30,
+              "sectors": 18,
+              "stored_free": 18,
+              "bitmap_free": 18,
+              "bitmap_hex": "ffff03"
+            },
+            {
+              "track": 31,
+              "sectors": 17,
+              "stored_free": 17,
+              "bitmap_free": 17,
+              "bitmap_hex": "ffff01"
+            },
+            {
+              "track": 32,
+              "sectors": 17,
+              "stored_free": 17,
+              "bitmap_free": 17,
+              "bitmap_hex": "ffff01"
+            },
+            {
+              "track": 33,
+              "sectors": 17,
+              "stored_free": 17,
+              "bitmap_free": 17,
+              "bitmap_hex": "ffff01"
+            },
+            {
+              "track": 34,
+              "sectors": 17,
+              "stored_free": 17,
+              "bitmap_free": 17,
+              "bitmap_hex": "ffff01"
+            },
+            {
+              "track": 35,
+              "sectors": 17,
+              "stored_free": 17,
+              "bitmap_free": 17,
+              "bitmap_hex": "ffff01"
+            }
+          ],
+          "files": [
+            {
+              "name": "TIE BREAK",
+              "name_petscii_hex": "54494520425245414ba0a0a0a0a0a0a0",
+              "type_hex": "0x82",
+              "directory_position": [
+                18,
+                1,
+                0
+              ],
+              "directory_blocks": 150,
+              "chain": [
+                [
+                  17,
+                  0
+                ],
+                [
+                  17,
+                  10
+                ],
+                [
+                  17,
+                  20
+                ],
+                [
+                  17,
+                  8
+                ],
+                [
+                  17,
+                  18
+                ],
+                [
+                  17,
+                  6
+                ],
+                [
+                  17,
+                  16
+                ],
+                [
+                  17,
+                  4
+                ],
+                [
+                  17,
+                  14
+                ],
+                [
+                  17,
+                  2
+                ],
+                [
+                  17,
+                  12
+                ],
+                [
+                  17,
+                  1
+                ],
+                [
+                  17,
+                  11
+                ],
+                [
+                  17,
+                  3
+                ],
+                [
+                  17,
+                  13
+                ],
+                [
+                  17,
+                  5
+                ],
+                [
+                  17,
+                  15
+                ],
+                [
+                  17,
+                  7
+                ],
+                [
+                  17,
+                  17
+                ],
+                [
+                  17,
+                  9
+                ],
+                [
+                  17,
+                  19
+                ],
+                [
+                  16,
+                  7
+                ],
+                [
+                  16,
+                  17
+                ],
+                [
+                  16,
+                  5
+                ],
+                [
+                  16,
+                  15
+                ],
+                [
+                  16,
+                  3
+                ],
+                [
+                  16,
+                  13
+                ],
+                [
+                  16,
+                  1
+                ],
+                [
+                  16,
+                  11
+                ],
+                [
+                  16,
+                  0
+                ],
+                [
+                  16,
+                  10
+                ],
+                [
+                  16,
+                  20
+                ],
+                [
+                  16,
+                  8
+                ],
+                [
+                  16,
+                  18
+                ],
+                [
+                  16,
+                  6
+                ],
+                [
+                  16,
+                  16
+                ],
+                [
+                  16,
+                  4
+                ],
+                [
+                  16,
+                  14
+                ],
+                [
+                  16,
+                  2
+                ],
+                [
+                  16,
+                  12
+                ],
+                [
+                  16,
+                  9
+                ],
+                [
+                  16,
+                  19
+                ],
+                [
+                  15,
+                  7
+                ],
+                [
+                  15,
+                  17
+                ],
+                [
+                  15,
+                  5
+                ],
+                [
+                  15,
+                  15
+                ],
+                [
+                  15,
+                  3
+                ],
+                [
+                  15,
+                  13
+                ],
+                [
+                  15,
+                  1
+                ],
+                [
+                  15,
+                  11
+                ],
+                [
+                  15,
+                  0
+                ],
+                [
+                  15,
+                  10
+                ],
+                [
+                  15,
+                  20
+                ],
+                [
+                  15,
+                  8
+                ],
+                [
+                  15,
+                  18
+                ],
+                [
+                  15,
+                  6
+                ],
+                [
+                  15,
+                  16
+                ],
+                [
+                  15,
+                  4
+                ],
+                [
+                  15,
+                  14
+                ],
+                [
+                  15,
+                  2
+                ],
+                [
+                  15,
+                  12
+                ],
+                [
+                  15,
+                  9
+                ],
+                [
+                  15,
+                  19
+                ],
+                [
+                  14,
+                  7
+                ],
+                [
+                  14,
+                  17
+                ],
+                [
+                  14,
+                  5
+                ],
+                [
+                  14,
+                  15
+                ],
+                [
+                  14,
+                  3
+                ],
+                [
+                  14,
+                  13
+                ],
+                [
+                  14,
+                  1
+                ],
+                [
+                  14,
+                  11
+                ],
+                [
+                  14,
+                  0
+                ],
+                [
+                  14,
+                  10
+                ],
+                [
+                  14,
+                  20
+                ],
+                [
+                  14,
+                  8
+                ],
+                [
+                  14,
+                  18
+                ],
+                [
+                  14,
+                  6
+                ],
+                [
+                  14,
+                  16
+                ],
+                [
+                  14,
+                  4
+                ],
+                [
+                  14,
+                  14
+                ],
+                [
+                  14,
+                  2
+                ],
+                [
+                  14,
+                  12
+                ],
+                [
+                  14,
+                  9
+                ],
+                [
+                  14,
+                  19
+                ],
+                [
+                  13,
+                  7
+                ],
+                [
+                  13,
+                  17
+                ],
+                [
+                  13,
+                  5
+                ],
+                [
+                  13,
+                  15
+                ],
+                [
+                  13,
+                  3
+                ],
+                [
+                  13,
+                  13
+                ],
+                [
+                  13,
+                  1
+                ],
+                [
+                  13,
+                  11
+                ],
+                [
+                  13,
+                  0
+                ],
+                [
+                  13,
+                  10
+                ],
+                [
+                  13,
+                  20
+                ],
+                [
+                  13,
+                  8
+                ],
+                [
+                  13,
+                  18
+                ],
+                [
+                  13,
+                  6
+                ],
+                [
+                  13,
+                  16
+                ],
+                [
+                  13,
+                  4
+                ],
+                [
+                  13,
+                  14
+                ],
+                [
+                  13,
+                  2
+                ],
+                [
+                  13,
+                  12
+                ],
+                [
+                  13,
+                  9
+                ],
+                [
+                  13,
+                  19
+                ],
+                [
+                  12,
+                  7
+                ],
+                [
+                  12,
+                  17
+                ],
+                [
+                  12,
+                  5
+                ],
+                [
+                  12,
+                  15
+                ],
+                [
+                  12,
+                  3
+                ],
+                [
+                  12,
+                  13
+                ],
+                [
+                  12,
+                  1
+                ],
+                [
+                  12,
+                  11
+                ],
+                [
+                  12,
+                  0
+                ],
+                [
+                  12,
+                  10
+                ],
+                [
+                  12,
+                  20
+                ],
+                [
+                  12,
+                  8
+                ],
+                [
+                  12,
+                  18
+                ],
+                [
+                  12,
+                  6
+                ],
+                [
+                  12,
+                  16
+                ],
+                [
+                  12,
+                  4
+                ],
+                [
+                  12,
+                  14
+                ],
+                [
+                  12,
+                  2
+                ],
+                [
+                  12,
+                  12
+                ],
+                [
+                  12,
+                  9
+                ],
+                [
+                  12,
+                  19
+                ],
+                [
+                  11,
+                  7
+                ],
+                [
+                  11,
+                  17
+                ],
+                [
+                  11,
+                  5
+                ],
+                [
+                  11,
+                  15
+                ],
+                [
+                  11,
+                  3
+                ],
+                [
+                  11,
+                  13
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  11,
+                  11
+                ],
+                [
+                  11,
+                  0
+                ],
+                [
+                  11,
+                  10
+                ],
+                [
+                  11,
+                  20
+                ],
+                [
+                  11,
+                  8
+                ],
+                [
+                  11,
+                  18
+                ],
+                [
+                  11,
+                  6
+                ],
+                [
+                  11,
+                  16
+                ],
+                [
+                  11,
+                  4
+                ],
+                [
+                  11,
+                  14
+                ],
+                [
+                  11,
+                  2
+                ],
+                [
+                  11,
+                  12
+                ],
+                [
+                  11,
+                  9
+                ],
+                [
+                  11,
+                  19
+                ],
+                [
+                  10,
+                  7
+                ],
+                [
+                  10,
+                  17
+                ],
+                [
+                  10,
+                  5
+                ]
+              ],
+              "last_link": [
+                0,
+                204
+              ],
+              "final_payload_bytes": 203,
+              "bytes": 38049,
+              "sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "originals_unchanged": [
+    {
+      "file": "00-TIE-BREAK.prg",
+      "sha256": "d914c65ecab2e196d7bcb1092b33dd6c062f33667aeafd764ab0772b56d92310"
+    },
+    {
+      "file": "01-TD.prg",
+      "sha256": "68cde9f1cd28b82fa09c03e60e2fd300f7216bf1ef8581ffbf6ad382ff098e49"
+    },
+    {
+      "file": "02-GA.prg",
+      "sha256": "4b770e41804038485fd5358dabb253d2237b858f8165745af3a5c5ae23b84686"
+    },
+    {
+      "file": "03-GB.prg",
+      "sha256": "ec994918b46b137d49dcdca827d5f459e03d5eb06af076cf1c4945f7230a3d1f"
+    },
+    {
+      "file": "04-A.prg",
+      "sha256": "d39ebb0a6cb62724ae8a2a8174c23213e16a05a5c48436a3fc30b4f9e9e380c0"
+    },
+    {
+      "file": "05-W.prg",
+      "sha256": "c491bda0a7aa5f0db508f95b7f32b4aa8c214eba29660027498f262e60463d0c"
+    },
+    {
+      "file": "06-B.prg",
+      "sha256": "dd74b1d014c008be3c1d2a8d34b944341f9dbf1246c2e31797e7860ed8de6541"
+    },
+    {
+      "file": "07-C.prg",
+      "sha256": "3dfa8f1187e863f8a70aa44b513ee8bf19036bd9c0fa77fe1e8a879dfae3e1fe"
+    }
+  ],
+  "base_sha256": "164ae4e6d2fa0d216275dd50a44f498db2bea4e368ecbf047f7e4982bd037d26",
+  "v01_disk_unchanged": true,
+  "scope": "One initial PRG load; title, embedded guide and complete game run from RAM; ordinary persistent save/load uses selected storage",
+  "limits": [
+    "Native VICE evidence, not physical C64/drive certification.",
+    "No complete match or tournament playthrough certification.",
+    "Relative SID modulation/SFX pitch and PAL-N remain earlier qualification limits.",
+    "Interrupted writes or failing media are not made atomic.",
+    "User-authorized unqualified PAL source; intact RADWAR removal not demonstrated."
+  ]
+}

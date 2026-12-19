@@ -1,0 +1,8 @@
+[97;40mOPENCBM[0m:  opening dynamic library opencbm.dll failed!
+D64 disk image recognised: C:\C64\Source\Crack_Tie_Break\build\onefile-v02\TieBreak-OurVersion-v02-onefile.d64, 35 tracks.
+Unit 8 drive 0: D64 disk image attached: C:\C64\Source\Crack_Tie_Break\build\onefile-v02\TieBreak-OurVersion-v02-onefile.d64.
+writing file `ÔIEÂREAK-ÏURÖERSION-V02-ONEFILE.PRG' as `TIE BREAK' to unit 8
+0 "tie break v02   " 26 2a
+150  "tie break"        prg 
+514 blocks free.
+Unit 8 drive 0: D64 disk image detached: C:\C64\Source\Crack_Tie_Break\build\onefile-v02\TieBreak-OurVersion-v02-onefile.d64.

@@ -1,0 +1,234 @@
+; Installer $0500-$050a; $050b-$0518 is variables/command data.
+0500 a919     LDA #$19
+0502 8d3003   STA $0330
+0505 a905     LDA #$05
+0507 8d3103   STA $0331
+050a 60       RTS
+
+; C64 loader at actual entry $0519.
+0519 ad20d0   LDA $d020
+051c 48       PHA
+051d a5b4     LDA $b4
+051f 8d0b05   STA $050b
+0522 a5b5     LDA $b5
+0524 8d0c05   STA $050c
+0527 ad00dd   LDA $dd00
+052a 2903     AND #$03
+052c 8dd006   STA $06d0
+052f 0908     ORA #$08
+0531 8db906   STA $06b9
+0534 a900     LDA #$00
+0536 8d15d0   STA $d015
+0539 8590     STA $90
+053b 85b5     STA $b5
+053d a9f0     LDA #$f0
+053f 20a906   JSR $06a9
+0542 a590     LDA $90
+0544 1003     BPL $0549
+0546 4c07f7   JMP $f707
+0549 a000     LDY #$00
+054b b1bb     LDA ($bb),Y
+054d 20dded   JSR $eddd
+0550 c8       INY
+0551 c4b7     CPY $b7
+0553 90f6     BCC $054b
+0555 20feed   JSR $edfe
+0558 a900     LDA #$00
+055a 8590     STA $90
+055c 20b306   JSR $06b3
+055f a960     LDA #$60
+0561 20c7ed   JSR $edc7
+0564 2013ee   JSR $ee13
+0567 a590     LDA $90
+0569 48       PHA
+056a 20efed   JSR $edef
+056d 68       PLA
+056e 2902     AND #$02
+0570 f003     BEQ $0575
+0572 4c04f7   JMP $f704
+0575 a9f7     LDA #$f7
+0577 a006     LDY #$06
+0579 85ae     STA $ae
+057b 84af     STY $af
+057d a000     LDY #$00
+057f a904     LDA #$04
+0581 8c1005   STY $0510
+0584 8d0f05   STA $050f
+0587 a96f     LDA #$6f
+0589 20a906   JSR $06a9
+058c a206     LDX #$06
+058e bd0d05   LDA $050d,X
+0591 20a8ff   JSR $ffa8
+0594 ca       DEX
+0595 d0f7     BNE $058e
+0597 b1ae     LDA ($ae),Y
+0599 20a8ff   JSR $ffa8
+059c c8       INY
+059d d002     BNE $05a1
+059f e6af     INC $af
+05a1 ee1005   INC $0510
+05a4 d003     BNE $05a9
+05a6 ee0f05   INC $050f
+05a9 ad0f05   LDA $050f
+05ac c906     CMP #$06
+05ae f00b     BEQ $05bb
+05b0 e8       INX
+05b1 e022     CPX #$22
+05b3 d0e2     BNE $0597
+05b5 20feed   JSR $edfe
+05b8 4c8705   JMP $0587
+05bb 20feed   JSR $edfe
+05be a96f     LDA #$6f
+05c0 20a906   JSR $06a9
+05c3 a004     LDY #$04
+05c5 b91405   LDA $0514,Y
+05c8 20a8ff   JSR $ffa8
+05cb 88       DEY
+05cc 10f7     BPL $05c5
+05ce 20feed   JSR $edfe
+05d1 a5c3     LDA $c3
+05d3 85ae     STA $ae
+05d5 a5c4     LDA $c4
+05d7 85af     STA $af
+05d9 78       SEI
+05da 20b806   JSR $06b8
+05dd 48       PHA
+05de 20b806   JSR $06b8
+05e1 a8       TAY
+05e2 20b806   JSR $06b8
+05e5 85b4     STA $b4
+05e7 a6b9     LDX $b9
+05e9 f004     BEQ $05ef
+05eb 85af     STA $af
+05ed 84ae     STY $ae
+05ef 68       PLA
+05f0 29ff     AND #$ff
+05f2 d06b     BNE $065f
+05f4 a9fc     LDA #$fc
+05f6 d009     BNE $0601
+05f8 20b806   JSR $06b8
+05fb 29ff     AND #$ff
+05fd d060     BNE $065f
+05ff a9fe     LDA #$fe
+0601 85b5     STA $b5
+0603 a000     LDY #$00
+0605 20b806   JSR $06b8
+0608 78       SEI
+0609 a234     LDX #$34
+060b 8601     STX $01
+060d 91ae     STA ($ae),Y
+060f a937     LDA #$37
+0611 8501     STA $01
+0613 c8       INY
+0614 c4b5     CPY $b5
+0616 d0ed     BNE $0605
+0618 a5ae     LDA $ae
+061a 18       CLC
+061b 65b5     ADC $b5
+061d 85ae     STA $ae
+061f 9002     BCC $0623
+0621 e6af     INC $af
+0623 e6b4     INC $b4
+0625 a5b4     LDA $b4
+0627 cd0d05   CMP $050d
+062a d0cc     BNE $05f8
+062c 58       CLI
+062d ad0b05   LDA $050b
+0630 85b4     STA $b4
+0632 ad0c05   LDA $050c
+0635 85b5     STA $b5
+0637 205406   JSR $0654
+063a a9f0     LDA #$f0
+063c 20a906   JSR $06a9
+063f a92a     LDA #$2a
+0641 20dded   JSR $eddd
+0644 20feed   JSR $edfe
+0647 20b306   JSR $06b3
+064a a960     LDA #$60
+064c 85b9     STA $b9
+064e 20c7ed   JSR $edc7
+0651 4c01f5   JMP $f501
+0654 a9a5     LDA #$a5
+0656 8d3003   STA $0330
+0659 a9f4     LDA #$f4
+065b 8d3103   STA $0331
+065e 60       RTS
+065f a4b5     LDY $b5
+0661 d003     BNE $0666
+0663 38       SEC
+0664 e902     SBC #$02
+0666 85b5     STA $b5
+0668 c6b5     DEC $b5
+066a a000     LDY #$00
+066c 20b806   JSR $06b8
+066f 78       SEI
+0670 a234     LDX #$34
+0672 8601     STX $01
+0674 91ae     STA ($ae),Y
+0676 a937     LDA #$37
+0678 8501     STA $01
+067a c8       INY
+067b c4b5     CPY $b5
+067d d0ed     BNE $066c
+067f a5ae     LDA $ae
+0681 18       CLC
+0682 65b5     ADC $b5
+0684 85ae     STA $ae
+0686 aa       TAX
+0687 a5af     LDA $af
+0689 6900     ADC #$00
+068b 85af     STA $af
+068d a8       TAY
+068e ad0b05   LDA $050b
+0691 85b4     STA $b4
+0693 ad0c05   LDA $050c
+0696 85b5     STA $b5
+0698 ad0e05   LDA $050e
+069b c922     CMP #$22
+069d f003     BEQ $06a2
+069f 205406   JSR $0654
+06a2 18       CLC
+06a3 58       CLI
+06a4 68       PLA
+06a5 8d20d0   STA $d020
+06a8 60       RTS
+06a9 48       PHA
+06aa a908     LDA #$08
+06ac 200ced   JSR $ed0c
+06af 68       PLA
+06b0 4cb9ed   JMP $edb9
+06b3 a908     LDA #$08
+06b5 4c09ed   JMP $ed09
+06b8 a90f     LDA #$0f
+06ba 8d00dd   STA $dd00
+06bd ad00dd   LDA $dd00
+06c0 10fb     BPL $06bd
+06c2 ad12d0   LDA $d012
+06c5 c932     CMP #$32
+06c7 9006     BCC $06cf
+06c9 2904     AND #$04
+06cb c904     CMP #$04
+06cd d0f3     BNE $06c2
+06cf a907     LDA #$07
+06d1 8d00dd   STA $dd00
+06d4 ea       NOP
+06d5 ea       NOP
+06d6 ea       NOP
+06d7 ea       NOP
+06d8 ea       NOP
+06d9 ea       NOP
+06da ea       NOP
+06db ea       NOP
+06dc ea       NOP
+06dd ea       NOP
+06de ae00dd   LDX $dd00
+06e1 bd0708   LDA $0807,X
+06e4 ae00dd   LDX $dd00
+06e7 1d0f08   ORA $080f,X
+06ea ae00dd   LDX $dd00
+06ed 1d1708   ORA $0817,X
+06f0 ae00dd   LDX $dd00
+06f3 1d1f08   ORA $081f,X
+06f6 60       RTS
+
+; $06f7 begins embedded drive program; $0807 begins receive tables.

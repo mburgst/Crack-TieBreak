@@ -1,0 +1,26 @@
+Modules list:
+-------------
+runtime.o:
+    CODE              Offs=000000  Size=0001DD  Align=00001  Fill=0000
+
+
+Segment list:
+-------------
+Name                   Start     End    Size  Align
+----------------------------------------------------
+CODE                  000900  000ADC  0001DD  00001
+
+
+Exports list by name:
+---------------------
+
+
+
+Exports list by value:
+----------------------
+
+
+
+Imports list:
+-------------
+

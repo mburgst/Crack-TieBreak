@@ -1,0 +1,336 @@
+0400 200af5   JSR $f50a
+0403 50fe     BVC $0403
+0405 b8       CLV
+0406 ad011c   LDA $1c01
+0409 990003   STA $0300,Y
+040c c8       INY
+040d d0f4     BNE $0403
+040f a0ba     LDY #$ba
+0411 50fe     BVC $0411
+0413 b8       CLV
+0414 ad011c   LDA $1c01
+0417 990001   STA $0100,Y
+041a c8       INY
+041b d0f4     BNE $0411
+041d a903     LDA #$03
+041f 8531     STA $31
+0421 20e0f8   JSR $f8e0
+0424 20e9f5   JSR $f5e9
+0427 453a     EOR $3a
+0429 f004     BEQ $042f
+042b a905     LDA #$05
+042d d03a     BNE $0469
+042f ad0003   LDA $0300
+0432 8508     STA $08
+0434 f006     BEQ $043c
+0436 a900     LDA #$00
+0438 850c     STA $0c
+043a f007     BEQ $0443
+043c ad0103   LDA $0301
+043f 850c     STA $0c
+0441 e60c     INC $0c
+0443 20df04   JSR $04df
+0446 ad0103   LDA $0301
+0449 8509     STA $09
+044b a511     LDA $11
+044d f007     BEQ $0456
+044f ad0303   LDA $0303
+0452 8510     STA $10
+0454 8411     STY $11
+0456 a002     LDY #$02
+0458 b90003   LDA $0300,Y
+045b 20df04   JSR $04df
+045e c8       INY
+045f c40c     CPY $0c
+0461 d0f5     BNE $0458
+0463 a508     LDA $08
+0465 f002     BEQ $0469
+0467 a901     LDA #$01
+0469 4c69f9   JMP $f969
+046c a9c8     LDA #$c8
+046e 8564     STA $64
+0470 a904     LDA #$04
+0472 855e     STA $5e
+0474 855f     STA $5f
+0476 a518     LDA $18
+0478 a619     LDX $19
+047a 8508     STA $08
+047c 8609     STX $09
+047e a910     LDA #$10
+0480 8d071c   STA $1c07
+0483 8511     STA $11
+0485 ad001c   LDA $1c00
+0488 0908     ORA #$08
+048a 8d001c   STA $1c00
+048d a9e0     LDA #$e0
+048f 8501     STA $01
+0491 a501     LDA $01
+0493 30fc     BMI $0491
+0495 f01f     BEQ $04b6
+0497 c902     CMP #$02
+0499 b028     BCS $04c3
+049b a908     LDA #$08
+049d 850d     STA $0d
+049f e610     INC $10
+04a1 a510     LDA $10
+04a3 cdde04   CMP $04de
+04a6 d0e5     BNE $048d
+04a8 ad0003   LDA $0300
+04ab 857e     STA $7e
+04ad ad0103   LDA $0301
+04b0 8d6f02   STA $026f
+04b3 4c94c1   JMP $c194
+04b6 8509     STA $09
+04b8 a912     LDA #$12
+04ba 8508     STA $08
+04bc a9b0     LDA #$b0
+04be 8501     STA $01
+04c0 4cc0da   JMP $dac0
+04c3 a8       TAY
+04c4 c60d     DEC $0d
+04c6 d006     BNE $04ce
+04c8 98       TYA
+04c9 a202     LDX #$02
+04cb 4c0ae6   JMP $e60a
+04ce a50d     LDA $0d
+04d0 c904     CMP #$04
+04d2 d0b9     BNE $048d
+04d4 a9c0     LDA #$c0
+04d6 8501     STA $01
+04d8 a501     LDA $01
+04da 30fc     BMI $04d8
+04dc 10af     BPL $048d
+04de 04       ???
+04df aa       TAX
+04e0 2c0018   BIT $1800
+04e3 10fb     BPL $04e0
+04e5 a910     LDA #$10
+04e7 8d0018   STA $1800
+04ea 2c0018   BIT $1800
+04ed 30fb     BMI $04ea
+04ef 8a       TXA
+04f0 4a       LSR A
+04f1 4a       LSR A
+04f2 4a       LSR A
+04f3 4a       LSR A
+04f4 8d0018   STA $1800
+04f7 0a       ASL A
+04f8 290f     AND #$0f
+04fa 8d0018   STA $1800
+04fd 8a       TXA
+04fe 290f     AND #$0f
+0500 8d0018   STA $1800
+0503 0a       ASL A
+0504 290f     AND #$0f
+0506 8d0018   STA $1800
+0509 a90f     LDA #$0f
+050b ea       NOP
+050c 8d0018   STA $1800
+050f 60       RTS
+0510 a0a0     LDY #$a0
+0512 a0a0     LDY #$a0
+0514 a0a0     LDY #$a0
+0516 a0a0     LDY #$a0
+0518 5050     BVC $056a
+051a 5050     BVC $056c
+051c 5050     BVC $056e
+051e 5050     BVC $0570
+0520 0a       ASL A
+0521 0a       ASL A
+0522 0a       ASL A
+0523 0a       ASL A
+0524 0a       ASL A
+0525 0a       ASL A
+0526 0a       ASL A
+0527 0a       ASL A
+0528 0505     ORA $05
+052a 0505     ORA $05
+052c 0505     ORA $05
+052e 0505     ORA $05
+0530 ff       ???
+0531 ff       ???
+0532 ff       ???
+0533 ff       ???
+0534 ff       ???
+0535 ff       ???
+0536 ff       ???
+0537 ff       ???
+0538 ff       ???
+0539 ff       ???
+053a ff       ???
+053b ff       ???
+053c ff       ???
+053d ff       ???
+053e ff       ???
+053f ff       ???
+0540 ff       ???
+0541 ff       ???
+0542 ff       ???
+0543 ff       ???
+0544 ff       ???
+0545 ff       ???
+0546 ff       ???
+0547 ff       ???
+0548 ff       ???
+0549 ff       ???
+054a ff       ???
+054b ff       ???
+054c ff       ???
+054d ff       ???
+054e ff       ???
+054f ff       ???
+0550 202020   JSR $2020
+0553 202020   JSR $2020
+0556 202010   JSR $1020
+0559 1010     BPL $056b
+055b 1010     BPL $056d
+055d 1010     BPL $056f
+055f 1002     BPL $0563
+0561 02       ???
+0562 02       ???
+0563 02       ???
+0564 02       ???
+0565 02       ???
+0566 02       ???
+0567 02       ???
+0568 0101     ORA ($01,X)
+056a 0101     ORA ($01,X)
+056c 0101     ORA ($01,X)
+056e 0101     ORA ($01,X)
+0570 ff       ???
+0571 ff       ???
+0572 ff       ???
+0573 ff       ???
+0574 ff       ???
+0575 ff       ???
+0576 ff       ???
+0577 ff       ???
+0578 ff       ???
+0579 ff       ???
+057a ff       ???
+057b ff       ???
+057c ff       ???
+057d ff       ???
+057e ff       ???
+057f ff       ???
+0580 ff       ???
+0581 ff       ???
+0582 ff       ???
+0583 ff       ???
+0584 ff       ???
+0585 ff       ???
+0586 ff       ???
+0587 ff       ???
+0588 ff       ???
+0589 ff       ???
+058a ff       ???
+058b ff       ???
+058c ff       ???
+058d ff       ???
+058e ff       ???
+058f ff       ???
+0590 80       ???
+0591 80       ???
+0592 80       ???
+0593 80       ???
+0594 80       ???
+0595 80       ???
+0596 80       ???
+0597 80       ???
+0598 40       RTI
+0599 40       RTI
+059a 40       RTI
+059b 40       RTI
+059c 40       RTI
+059d 40       RTI
+059e 40       RTI
+059f 40       RTI
+05a0 08       PHP
+05a1 08       PHP
+05a2 08       PHP
+05a3 08       PHP
+05a4 08       PHP
+05a5 08       PHP
+05a6 08       PHP
+05a7 08       PHP
+05a8 04       ???
+05a9 04       ???
+05aa 04       ???
+05ab 04       ???
+05ac 04       ???
+05ad 04       ???
+05ae 04       ???
+05af 04       ???
+05b0 ff       ???
+05b1 ff       ???
+05b2 ff       ???
+05b3 ff       ???
+05b4 ff       ???
+05b5 ff       ???
+05b6 ff       ???
+05b7 ff       ???
+05b8 ff       ???
+05b9 ff       ???
+05ba ff       ???
+05bb ff       ???
+05bc ff       ???
+05bd ff       ???
+05be ff       ???
+05bf ff       ???
+05c0 ff       ???
+05c1 ff       ???
+05c2 ff       ???
+05c3 ff       ???
+05c4 ff       ???
+05c5 ff       ???
+05c6 ff       ???
+05c7 ff       ???
+05c8 ff       ???
+05c9 ff       ???
+05ca ff       ???
+05cb ff       ???
+05cc ff       ???
+05cd ff       ???
+05ce ff       ???
+05cf ff       ???
+05d0 00       BRK
+05d1 00       BRK
+05d2 00       BRK
+05d3 00       BRK
+05d4 00       BRK
+05d5 00       BRK
+05d6 00       BRK
+05d7 00       BRK
+05d8 00       BRK
+05d9 00       BRK
+05da 00       BRK
+05db 00       BRK
+05dc 00       BRK
+05dd 00       BRK
+05de 00       BRK
+05df 00       BRK
+05e0 00       BRK
+05e1 00       BRK
+05e2 00       BRK
+05e3 00       BRK
+05e4 00       BRK
+05e5 00       BRK
+05e6 00       BRK
+05e7 00       BRK
+05e8 00       BRK
+05e9 00       BRK
+05ea 00       BRK
+05eb 00       BRK
+05ec 00       BRK
+05ed 00       BRK
+05ee 00       BRK
+05ef 00       BRK
+05f0 13       ???
+05f1 b40a     LDY $0a,X
+05f3 42       ???
+05f4 4e4520   LSR $2045
+05f7 acab31   LDY $31ab
+05fa 3000     BMI $05fc
+05fc 00       BRK
+05fd 14       ???
+05fe be0a00   LDX $000a,Y

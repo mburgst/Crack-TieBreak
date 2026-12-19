@@ -1,0 +1,145 @@
+{
+  "version": "v01",
+  "passed": true,
+  "disk_sha256": "3bff4b2d48c949ffccf0e9f36fba20734044c78c668a0339fb9d8bb1e40d43ae",
+  "disk_bytes": 174848,
+  "scope": "Local release checks in native VICE 3.10 plus original-routine and DOS audits; not physical hardware certification",
+  "native_release_cases": [
+    {
+      "receipt": "analysis/native/our-v01-qualified-ntsc8/result.json",
+      "receipt_sha256": "4e5954d2bf59c2a9b9407cf279bf69ca6a0da00e425a36a79c9a3c1cb4f3a4cb",
+      "machine": "ntsc",
+      "device": 8,
+      "fallback": false,
+      "dma_boot": false,
+      "options": "113",
+      "physical_menu_fields": 120,
+      "logical_menu_ticks": 100,
+      "save_roundtrips": [],
+      "passed": true
+    },
+    {
+      "receipt": "analysis/native/our-v01-qualified-pal9save/result.json",
+      "receipt_sha256": "8cf14c24f1a205274e8bd66bbf87dffc37d880e9f77abc222c27587bcc158261",
+      "machine": "pal",
+      "device": 9,
+      "fallback": false,
+      "dma_boot": false,
+      "options": "000",
+      "physical_menu_fields": 120,
+      "logical_menu_ticks": 120,
+      "save_roundtrips": [
+        {
+          "file": "ranking",
+          "bytes": 257,
+          "device": 9,
+          "byte_exact": true,
+          "fixture_sha256": "940c1947c02d5e5a6d1803e865ed67fb6892c4239427d4a41a8b50d654d91659",
+          "method": "Original game save/load routine called by synthetic monitor caller; private disk only"
+        },
+        {
+          "file": "tournament-A",
+          "bytes": 166,
+          "device": 9,
+          "byte_exact": true,
+          "fixture_sha256": "0ab228fc6bff08d147c560ade86e140183517df0b0d082447cdf045735e7bdac",
+          "method": "Original game save/load routine called by synthetic monitor caller; private disk only"
+        }
+      ],
+      "passed": true
+    },
+    {
+      "receipt": "analysis/native/our-v01-qualified-ntscold8/result.json",
+      "receipt_sha256": "f624c68c2c8b881e7a15c7853e62e6281955b94ab096e6af054fe66c3eb048db",
+      "machine": "ntscold",
+      "device": 8,
+      "fallback": false,
+      "dma_boot": false,
+      "options": "220",
+      "physical_menu_fields": 120,
+      "logical_menu_ticks": 99,
+      "save_roundtrips": [],
+      "passed": true
+    },
+    {
+      "receipt": "analysis/native/our-v01-qualified-fallback8/result.json",
+      "receipt_sha256": "b077d5bb4c931a98d0ce13cf5252669b444ac0c855a15637dc006c8fb23157ec",
+      "machine": "pal",
+      "device": 8,
+      "fallback": true,
+      "dma_boot": false,
+      "options": "000",
+      "physical_menu_fields": 120,
+      "logical_menu_ticks": 120,
+      "save_roundtrips": [],
+      "passed": true
+    },
+    {
+      "receipt": "analysis/native/our-v01-qualified-dma8-02/result.json",
+      "receipt_sha256": "2ced4b4b41d6abe2e65fe82729329debc3cbf5372f095bd835db9048fb056faf",
+      "machine": "pal",
+      "device": 8,
+      "fallback": false,
+      "dma_boot": true,
+      "options": "000",
+      "physical_menu_fields": 120,
+      "logical_menu_ticks": 120,
+      "save_roundtrips": [],
+      "passed": true
+    }
+  ],
+  "loader_matrix": {
+    "release_ready": false,
+    "scope": "Tool compilation is not game/hardware qualification",
+    "native_probe": "C:\\C64\\Source\\Crack_Tie_Break\\build\\loader\\probe-native\\result.json",
+    "native_vice_matrix_passed": true,
+    "physical_hardware_tested": false,
+    "proof_hashes_match": true,
+    "proof_sha256": "f7c3188b795774fa1dcda332dc15ea50814150ed2c25da3ecd9c733bbd683ab3",
+    "native_vice_cases_passed": 8,
+    "case_names": [
+      "ntsc-8",
+      "ntsc-9",
+      "ntsc-fallback",
+      "ntsc-multi",
+      "pal-8",
+      "pal-9",
+      "pal-fallback",
+      "pal-multi"
+    ],
+    "payload_bytes_per_raw_and_dali_phase": 50416,
+    "game_qualification": false
+  },
+  "trainer_routine_cases": 1796,
+  "trainer_hooks_sha256": "f2b921fc4f9ea01905b7e9a9df5fe04ee6c6aaade71338299ae0f9df808113d1",
+  "native_trainer_routine_cases": 15,
+  "natural_doubles_point": {
+    "receipt": "analysis/gameplay/native-auto-doubles-01/result.json",
+    "passed": true,
+    "scope": "Own release continued from native menu snapshot; actual menu input and original AI rallies; own trainer flags selected in private RAM.",
+    "selected_team": 2,
+    "point_before": "0000",
+    "point_after": "0001",
+    "binding": "Continued earlier own-release menu snapshot with identical trainer-hook bytes; not an entire final-disk playthrough"
+  },
+  "doubles_progress": {
+    "receipt": "analysis/gameplay/native-auto-doubles-progress-01/result.json",
+    "passed": true,
+    "first_raster_phase_hits": 99,
+    "second_raster_phase_hits": 100,
+    "scope": "Continue the naturally scored doubles state, without game-code/register/score edits; two-second PAL progress sample."
+  },
+  "disk_audit": {
+    "path": "build/release-v01/disk-audit.json",
+    "sha256": "076996c58efe705d095a4d98c50c9fba9bbbc030d1e94304e0c6324ef9cc30f6"
+  },
+  "physical_hardware_tested": false,
+  "complete_match_or_tournament_tested": false,
+  "source_permission": "research/BASE_SELECTION_20261025.md",
+  "RADWAR_removal_from_verified_protected_original_demonstrated": false,
+  "limits": [
+    "No full match/tournament qualification or device-specific hardware certification.",
+    "NTSC relative SID modulation and gameplay SFX pitch are not claimed identical to PAL; PAL-N is not separately corrected.",
+    "Unspecified historical V2 fixes were not invented or claimed."
+  ]
+}

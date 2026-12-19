@@ -1,0 +1,51 @@
+{
+  "input": "DOWN DOWN FIRE selects training; DOWN FIRE selects doubles; for each player DOWN FIRE chooses COMPUTER then FIRE chooses the default character; FIRE best-of-three, FIRE first court.",
+  "players": 4,
+  "chosen_player_or_team": 2,
+  "scope": "Own release continued from native menu snapshot; actual menu input and original AI rallies; own trainer flags selected in private RAM.",
+  "before_init": {
+    "PC": 44256,
+    "A": 0,
+    "X": 0,
+    "Y": 0,
+    "SP": 231,
+    "00": 47,
+    "01": 53,
+    "FL": 35,
+    "LIN": 19,
+    "CYC": 28
+  },
+  "mode": "040000000000240008",
+  "sets_to_win": 1,
+  "speed_resource_zero": true,
+  "natural_point_entry": {
+    "PC": 45492,
+    "A": 0,
+    "X": 0,
+    "Y": 15,
+    "SP": 229,
+    "00": 47,
+    "01": 53,
+    "FL": 34,
+    "LIN": 38,
+    "CYC": 18
+  },
+  "actual_physical_winner": 0,
+  "trainer_point": {
+    "chosen_player_or_team": 2,
+    "player1_physical_side": 1,
+    "server_at_game_start": 1,
+    "expected_point_index": 1,
+    "before": "0000",
+    "after": "0001"
+  },
+  "passed": true,
+  "closure": {
+    "owned_pid": 26192,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  }
+}

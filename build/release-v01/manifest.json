@@ -1,0 +1,350 @@
+{
+  "version": "v01",
+  "base": "original_candidates\\pal_ocean_c64games\\unmodified\\Adidas_Championship_Tie-Break.g64",
+  "base_sha256": "164ae4e6d2fa0d216275dd50a44f498db2bea4e368ecbf047f7e4982bd037d26",
+  "base_was_explicitly_authorized": true,
+  "intact_RADWAR_removal_demonstrated": false,
+  "core_original_sha256": "29e1f443b51dcd7e4f599645138060923e9f80113b979dfdb9c9bd834fbab6f4",
+  "packer": "build\\loader\\dali-krill-v194.exe",
+  "packer_sha256": "806c91365072942ca64b90c8450312241b854c31486cb7308822bc2d0c43fa08",
+  "loader_manifest": {
+    "status": "Eight native VICE cases passed: six fastloader, two KERNAL fallback; no physical hardware certification",
+    "qualification": {
+      "release_ready": false,
+      "scope": "Tool compilation is not game/hardware qualification",
+      "native_probe": "C:\\C64\\Source\\Crack_Tie_Break\\build\\loader\\probe-native\\result.json",
+      "native_vice_matrix_passed": true,
+      "physical_hardware_tested": false,
+      "proof_hashes_match": true,
+      "proof_sha256": "f7c3188b795774fa1dcda332dc15ea50814150ed2c25da3ecd9c733bbd683ab3",
+      "native_vice_cases_passed": 8,
+      "case_names": [
+        "ntsc-8",
+        "ntsc-9",
+        "ntsc-fallback",
+        "ntsc-multi",
+        "pal-8",
+        "pal-9",
+        "pal-fallback",
+        "pal-multi"
+      ],
+      "payload_bytes_per_raw_and_dali_phase": 50416,
+      "game_qualification": false
+    },
+    "loader": "Krill repository v194 plus author drive fixes 2024-08-05 and 2024-11-13",
+    "local_compatibility_fix": "C64 KERNAL fallback restores saved STATUS after CLOSE/CLALL/CLRCH, as C16 already did upstream",
+    "configuration_sha256": "8c57b970fd2492929290000dbf9b8f2748d161ad4ae9fa0b96d6d2962891706b",
+    "archive_sha256": "c273980bb81eb5b16e6163869cec147fc76e27bdba6d03e8a3438b8251aa00f1",
+    "tool_versions": {
+      "ca65": "ca65 V2.19 - Git 5725066",
+      "ld65": "ld65 V2.19 - Git 5725066"
+    },
+    "tool_sha256": {
+      "ca65": "da72a6309891cd08dfde4e6e9684dc62f3a58d237812393c026c62cb27d984fe",
+      "ld65": "fdc0958724f11f886a3058f3227d21880fe8bb00f27d82007219f4ee1939e17e"
+    },
+    "api": {
+      "install": 4096,
+      "loadraw": 1024,
+      "loadcompd": 1044,
+      "uninstall": 1624,
+      "loader_zp_first": 224,
+      "loader_zp_last": 242
+    },
+    "resident_range": [
+      1024,
+      1908
+    ],
+    "install_range": [
+      4096,
+      11151
+    ],
+    "features": {
+      "dali": true,
+      "pal_ntsc": true,
+      "kernal_fallback": true,
+      "normal_cbm_dos_files": true,
+      "multiple_connected_drives": true,
+      "selected_device_before_install": "$BA (KERNAL FA)",
+      "uninstall_before_kernal_saves": true
+    },
+    "outputs": {
+      "install-c64.prg": {
+        "sha256": "719f6c4d483578589d7af75ea34a8b5db1f6d9e2604adf562c5424c9938b9eab",
+        "size": 7058
+      },
+      "loader-c64.prg": {
+        "sha256": "61c8a9211d90e8787409036c473adabdd7114c1f01b59d7d658a67836ebfff0d",
+        "size": 887
+      },
+      "loadersymbols.inc": {
+        "sha256": "4c374708b81c1fdb6aa8432e9c3f789c62a6cc58939bf8551286c010fe391395",
+        "size": 172
+      }
+    },
+    "matching_packer": {
+      "path": "C:\\C64\\Source\\Crack_Tie_Break\\build\\loader\\dali-krill-v194.exe",
+      "sha256": "806c91365072942ca64b90c8450312241b854c31486cb7308822bc2d0c43fa08",
+      "source": "Pristine Dali v0.3 and Salvador 1.3.0 bundled in Krill v194",
+      "source_sha256": "30c576a7136a5f4bc4eded092776482056259564e2254b8dfdd6cf1197386660",
+      "format": "in-place, PRG packed-load LE16 + target BE16 + Dali v0.3 stream",
+      "clang_sha256": "150118ed9467cb536e4f1e95d313fcc41e7e9afd7e26109e82c9d9f1c531c851",
+      "acme_sha256": "10ba0a336aa00023a0a75025e24a7db04dc04cddee1e853bdad99246e635b8cd",
+      "host_portability_shim": "C:\\C64\\Source\\Crack_Tie_Break\\build\\loader\\dali-work\\windows-tempfile.h"
+    },
+    "patch_preconditions": {
+      "author_drive_fixes": [
+        {
+          "source": "loader/src/drives/drivecode1541.s",
+          "before": "TEMP                   = LINKSECTOR41",
+          "after": "TEMP                   = .lobyte(checksum + 1)",
+          "required_occurrences": 1
+        },
+        {
+          "source": "loader/src/drives/drivecode1541.s",
+          "before": "beq nostepwait; stepping to adjacent track:",
+          "after": "beq initlinktb; stepping to adjacent track:",
+          "required_occurrences": 1
+        }
+      ],
+      "local_c64_eof_fix": {
+        "source": "loader/src/resident.s",
+        "before": "    .if PLATFORM = diskio::platform::COMMODORE_16\n            sta STATUS; the CLRCH call above sets STATUS ($90)\n    .endif; PLATFORM = diskio::platform::COMMODORE_16",
+        "after": "    ; Local C64 fallback EOF fix: preserve status across CLALL/CLRCH,\n    ; including VICE virtual-device traps. Existing C16 behavior is retained.\n    .if (PLATFORM = diskio::platform::COMMODORE_16) | (PLATFORM = diskio::platform::COMMODORE_64)\n            sta STATUS\n    .endif",
+        "required_occurrences": 1,
+        "resident_bytes_added": 2
+      }
+    }
+  },
+  "patches": {
+    "gamep": [
+      {
+        "address": 34160,
+        "address_hex": "8570",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking LOAD SETLFS device"
+      },
+      {
+        "address": 34235,
+        "address_hex": "85bb",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking scratch OPEN SETLFS device"
+      },
+      {
+        "address": 34261,
+        "address_hex": "85d5",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking SAVE SETLFS device"
+      },
+      {
+        "address": 35979,
+        "address_hex": "8c8b",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament LOAD SETLFS device"
+      },
+      {
+        "address": 36060,
+        "address_hex": "8cdc",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament scratch OPEN SETLFS device"
+      },
+      {
+        "address": 36086,
+        "address_hex": "8cf6",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament SAVE SETLFS device"
+      },
+      {
+        "address": 45492,
+        "address_hex": "b1b4",
+        "old_hex": "ad8fb1",
+        "new_hex": "200009",
+        "description": "Every point is awarded to chosen player/team; original normal/tiebreak and court-side remapping remain active."
+      },
+      {
+        "address": 45745,
+        "address_hex": "b2b1",
+        "old_hex": "ee06b3",
+        "new_hex": "201409",
+        "description": "At each completed set, swap its two game totals if necessary so chosen player/team wins that set; then original set recount and match result run."
+      },
+      {
+        "address": 44256,
+        "address_hex": "ace0",
+        "old_hex": "2095b1",
+        "new_hex": "205409",
+        "description": "After original match initialization, optionally set $4b to 1..3 completed sets required to win; 0 keeps original mode's default."
+      }
+    ],
+    "titlep": [],
+    "gamen": [
+      {
+        "address": 34160,
+        "address_hex": "8570",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking LOAD SETLFS device"
+      },
+      {
+        "address": 34235,
+        "address_hex": "85bb",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking scratch OPEN SETLFS device"
+      },
+      {
+        "address": 34261,
+        "address_hex": "85d5",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "World ranking SAVE SETLFS device"
+      },
+      {
+        "address": 35979,
+        "address_hex": "8c8b",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament LOAD SETLFS device"
+      },
+      {
+        "address": 36060,
+        "address_hex": "8cdc",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament scratch OPEN SETLFS device"
+      },
+      {
+        "address": 36086,
+        "address_hex": "8cf6",
+        "old_hex": "a208",
+        "new_hex": "a6ba",
+        "description": "Tournament SAVE SETLFS device"
+      },
+      {
+        "address": 45492,
+        "address_hex": "b1b4",
+        "old_hex": "ad8fb1",
+        "new_hex": "200009",
+        "description": "Every point is awarded to chosen player/team; original normal/tiebreak and court-side remapping remain active."
+      },
+      {
+        "address": 45745,
+        "address_hex": "b2b1",
+        "old_hex": "ee06b3",
+        "new_hex": "201409",
+        "description": "At each completed set, swap its two game totals if necessary so chosen player/team wins that set; then original set recount and match result run."
+      },
+      {
+        "address": 44256,
+        "address_hex": "ace0",
+        "old_hex": "2095b1",
+        "new_hex": "205409",
+        "description": "After original match initialization, optionally set $4b to 1..3 completed sets required to win; 0 keeps original mode's default."
+      },
+      {
+        "address": 38760,
+        "address_hex": "9768",
+        "old_hex": "20032a20d1c4ee0e9b",
+        "new_hex": "2093094c7197eaeaea",
+        "description": "PAL-rate menu music, RNG and frame counter; keyboard/raster remain physical-field paced"
+      },
+      {
+        "address": 39519,
+        "address_hex": "9a5f",
+        "old_hex": "ee0d9bee0e9b",
+        "new_hex": "20a209eaeaea",
+        "description": "PAL-rate gameplay frame and animation counters, preserving both raster phases"
+      },
+      {
+        "address": 10969,
+        "address_hex": "2ad9",
+        "old_hex": "1601270139014b015f0174018a01a101ba01d401f0010e022d024e0271029602be02e702140342037403a903e0031b045a049c04e2042d057b05cf0527068506e8065107c1073708b4083809c409590af70a9e0b4e0c0a0dd00da20e810f6d10671170128913b214ed153b179d18141aa01b451d031fdb20cf22e12412275329db2b762e3a31273441378a3a053eb5419d45c149244ec952b657ed5c73626a68826e14750a7c6a833b8b8293489c93a56bafdab9e7c49cd004dd28ea14f8",
+        "new_hex": "0c011c012e013f01520166017c019201aa01c301de01fb01190238025a027e02a402cc02f702230354038703bc03f40331047104b404fc0448059905ed054806a7060c077807ea076208e2086809f809900a310bdb0b900c4e0d190ef00ed30fc410c311d212f0131f156116b6171f199d1a321ce01da71f88218723a325cf27402ac22c6c2f3e323b356538bf3b4d3f10430d47474bc04f7f548559d75e9664756aca707e77997e21861a8e8e96829ffda80ab3b0bdf7c8ead493e1fcee",
+        "description": "NTSC base SID note frequencies scaled by PAL/NTSC clock ratio"
+      }
+    ],
+    "titlen": [
+      {
+        "address": 32985,
+        "address_hex": "80d9",
+        "old_hex": "1601270139014b015f0174018a01a101ba01d401f0010e022d024e0271029602be02e702140342037403a903e0031b045a049c04e2042d057b05cf0527068506e8065107c1073708b4083809c409590af70a9e0b4e0c0a0dd00da20e810f6d10671170128913b214ed153b179d18141aa01b451d031fdb20cf22e12412275329db2b762e3a31273441378a3a053eb5419d45c149244ec952b657ed5c73626a68826e14750a7c6a833b8b8293489c93a56bafdab9e7c49cd004dd28ea14f8",
+        "new_hex": "0c011c012e013f01520166017c019201aa01c301de01fb01190238025a027e02a402cc02f702230354038703bc03f40331047104b404fc0448059905ed054806a7060c077807ea076208e2086809f809900a310bdb0b900c4e0d190ef00ed30fc410c311d212f0131f156116b6171f199d1a321ce01da71f88218723a325cf27402ac22c6c2f3e323b356538bf3b4d3f10430d47474bc04f7f548559d75e9664756aca707e77997e21861a8e8e96829ffda80ab3b0bdf7c8ead493e1fcee",
+        "description": "NTSC base SID note frequencies scaled by PAL/NTSC clock ratio"
+      }
+    ]
+  },
+  "files": [
+    {
+      "name": "TIE BREAK",
+      "source": "build\\release-v01\\boot.prg",
+      "bytes": 11454,
+      "sha256": "5c8c881c13e0b4d5f991b0271b07daf68a388c70684c2f2b6332699be8311f69"
+    },
+    {
+      "name": "GAMEP",
+      "source": "build\\release-v01\\gamep.dali",
+      "bytes": 21684,
+      "sha256": "94ee0f838aa6c487e8bc3b35c3979e9482a8536bf72ae2bd57f52776af0b15dc"
+    },
+    {
+      "name": "TITLEP",
+      "source": "build\\release-v01\\titlep.dali",
+      "bytes": 8121,
+      "sha256": "e00e750c74f95542b233f8206047b70f504e2e4c1d1248cd9bd68ba6215f4dde"
+    },
+    {
+      "name": "GAMEN",
+      "source": "build\\release-v01\\gamen.dali",
+      "bytes": 21684,
+      "sha256": "95f4054d4ead35d402cbcb08ae0c5bec05fc63f736121fa81a5ad6f10ec42406"
+    },
+    {
+      "name": "TITLEN",
+      "source": "build\\release-v01\\titlen.dali",
+      "bytes": 8121,
+      "sha256": "35288d11206f324a78c5aade3c453bdcd871237cedbf241a838cc6c29cd170d1"
+    },
+    {
+      "name": "A",
+      "source": "build\\release-v01\\extracted-original-files\\04-A.prg",
+      "bytes": 168,
+      "sha256": "d39ebb0a6cb62724ae8a2a8174c23213e16a05a5c48436a3fc30b4f9e9e380c0"
+    },
+    {
+      "name": "W",
+      "source": "build\\release-v01\\extracted-original-files\\05-W.prg",
+      "bytes": 259,
+      "sha256": "c491bda0a7aa5f0db508f95b7f32b4aa8c214eba29660027498f262e60463d0c"
+    },
+    {
+      "name": "B",
+      "source": "build\\release-v01\\extracted-original-files\\06-B.prg",
+      "bytes": 168,
+      "sha256": "dd74b1d014c008be3c1d2a8d34b944341f9dbf1246c2e31797e7860ed8de6541"
+    },
+    {
+      "name": "C",
+      "source": "build\\release-v01\\extracted-original-files\\07-C.prg",
+      "bytes": 168,
+      "sha256": "3dfa8f1187e863f8a70aa44b513ee8bf19036bd9c0fa77fe1e8a879dfae3e1fe"
+    }
+  ],
+  "disk": {
+    "path": "build\\release-v01\\TieBreak-OurVersion-v01.d64",
+    "bytes": 174848,
+    "sha256": "3bff4b2d48c949ffccf0e9f36fba20734044c78c668a0339fb9d8bb1e40d43ae"
+  },
+  "qualification": "build complete; consult native qualification report before release",
+  "limits": [
+    "No physical hardware certification.",
+    "NTSC base note tables and update rates are corrected; relative SID modulation and SFX pitch are not claimed identical to PAL.",
+    "PAL-N timing is not separately corrected.",
+    "Safe trainer sets-to-win range is 1..3, matching original five-set storage."
+  ]
+}

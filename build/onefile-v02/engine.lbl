@@ -1,0 +1,16 @@
+al 009684 .engine_copy_page
+al 009692 .engine_copy_tail
+al 009676 .title_tick_end
+al 009660 .title_old_tick
+al 009673 .title_tick
+al 009A5F .final_image
+al 009882 .runtime_image
+al 0095BF .title_wait
+al 009625 .title_irq
+al 0096A0 .title_phase_hi
+al 00969F .title_phase_lo
+al 00969E .title_key
+al 0096A1 .ntsc_notes
+al 00967C .engine_copy
+al 00975F .decoder_image
+al 009500 .engine_start

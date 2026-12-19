@@ -1,0 +1,13 @@
+{
+  "origin": 2304,
+  "bytes": 104,
+  "end_exclusive": 2408,
+  "sha256": "f2b921fc4f9ea01905b7e9a9df5fe04ee6c6aaade71338299ae0f9df808113d1",
+  "labels": {
+    "hook_match": 2388,
+    "hook_point": 2304,
+    "hook_set": 2324,
+    "trainer_hooks_end": 2408,
+    "trainer_side": 2407
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "url": "https://web.archive.org/cdx/search/cdx?url=preservation64.de%2Fimages%2F8%2F82%2FStarbyte_Tie_Break_s0.g64&output=json&filter=statuscode%3A200&collapse=digest",
+    "status": 200,
+    "response": "[]\n"
+  },
+  {
+    "url": "https://web.archive.org/cdx/search/cdx?url=preservation64.de%2Fimages%2Ff%2Ff4%2FStarbyte_TieBreak_CZ_s0.g64&output=json&filter=statuscode%3A200&collapse=digest",
+    "status": 200,
+    "response": "[]\n"
+  },
+  {
+    "url": "https://web.archive.org/cdx/search/cdx?url=preservation64.de%2Fimages%2F0%2F0d%2FTieBreak_s0.g64&output=json&filter=statuscode%3A200&collapse=digest",
+    "status": 200,
+    "response": "[]"
+  }
+]

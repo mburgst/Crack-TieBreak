@@ -1,0 +1,27 @@
+{
+  "input": "DOWN DOWN FIRE, DOWN FIRE, 14 FIRE pulses; original menus select doubles, four computers, default players/rackets, best-of-three, first court.",
+  "scope": "Rendered native doubles setup and synthetic scoring fixture; no full-match claim.",
+  "before_init": {
+    "PC": 38731,
+    "A": 31,
+    "X": 35,
+    "Y": 0,
+    "SP": 248,
+    "00": 47,
+    "01": 53,
+    "FL": 39,
+    "LIN": 0,
+    "CYC": 14
+  },
+  "mode": "04ffffffff00000000",
+  "closure": {
+    "owned_pid": 36816,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  },
+  "passed": false,
+  "qualification": "Incomplete attempt, not counted as gameplay pass. See ../FINDINGS.md for input corrections and successful natural doubles evidence."
+}

@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "buffer": [
+    1959,
+    2215
+  ],
+  "selected_device": 2800,
+  "result": 2808,
+  "segments": [
+    {
+      "segment": "SAVECOMMON",
+      "address": 2496,
+      "file": "save-common.bin",
+      "bytes": 285,
+      "sha256": "2d20614fc35fa3e1ed686d6bb1e9016f05e1a8c3c613cb0086c64221d553e584"
+    },
+    {
+      "segment": "RANKLOAD",
+      "address": 34135,
+      "file": "save-rank-load.bin",
+      "bytes": 70,
+      "sha256": "c4039b3e74f830b1826b715c7fb7fc5e086c4dd4824c233dd64aa0c40a3835b2"
+    },
+    {
+      "segment": "TOURLOAD",
+      "address": 35948,
+      "file": "save-tour-load.bin",
+      "bytes": 62,
+      "sha256": "d8be67e97984fded010a646d8e889583c9e5b72cf1596348a0caf7f983ba225c"
+    },
+    {
+      "segment": "DOSSTATUS",
+      "address": 2216,
+      "file": "save-dos-status.bin",
+      "bytes": 87,
+      "sha256": "273feaaae9f9582e03bf1bb208ff4b491934b2c35a93c44d58a017667b9a95ab"
+    }
+  ],
+  "symbols": {
+    "save_dos_end": 2303,
+    "@error": 2282,
+    "tour_load_end": 36010,
+    "@bad": 2773,
+    "@done": 34202,
+    "io_tour_load": 35948,
+    "rank_load_end": 34205,
+    "io_rank_load": 34135,
+    "save_common_end": 2781,
+    "@size": 2748,
+    "@single": 2744,
+    "io_validate_tour": 2719,
+    "io_dos_status": 2216,
+    "io_save_status": 2716,
+    "io_resume_guard": 2705,
+    "@copy": 2681,
+    "io_commit": 2669,
+    "@eof": 2645,
+    "io_extra": 2779,
+    "@last": 2623,
+    "io_limit": 2778,
+    "io_status": 2780,
+    "@byte": 2593,
+    "io_target": 2776,
+    "@close": 2657,
+    "io_read": 2550,
+    "io_end": 2511,
+    "io_begin": 2496
+  }
+}

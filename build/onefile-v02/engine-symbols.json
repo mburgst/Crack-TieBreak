@@ -1,0 +1,18 @@
+{
+  "engine_copy_page": 38532,
+  "engine_copy_tail": 38546,
+  "title_tick_end": 38518,
+  "title_old_tick": 38496,
+  "title_tick": 38515,
+  "final_image": 39519,
+  "runtime_image": 39042,
+  "title_wait": 38335,
+  "title_irq": 38437,
+  "title_phase_hi": 38560,
+  "title_phase_lo": 38559,
+  "title_key": 38558,
+  "ntsc_notes": 38561,
+  "engine_copy": 38524,
+  "decoder_image": 38751,
+  "engine_start": 38144
+}

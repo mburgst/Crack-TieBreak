@@ -1,0 +1,2 @@
+MEMORY { RAM: start=$07ff, size=$4801, file=%O; }
+SEGMENTS { CODE: load=RAM; }

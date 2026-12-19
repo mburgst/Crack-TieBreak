@@ -1,0 +1,263 @@
+{
+  "date": "2026-10-25",
+  "scope": "Redistribution notices for ca65/ld65 and the exact Krill-bundled Dali/Salvador tool build",
+  "pristine_vendor_files_modified": false,
+  "external_cc65_fetch_needed": false,
+  "tools": [
+    {
+      "path": "tools\\vendor\\cc65-snapshot-20261024\\upstream\\bin\\ca65.exe",
+      "bytes": 706860,
+      "sha256": "da72a6309891cd08dfde4e6e9684dc62f3a58d237812393c026c62cb27d984fe",
+      "role": "Unmodified Windows assembler",
+      "acquisition_url": "https://sourceforge.net/projects/cc65/files/cc65-snapshot-win32.zip/download"
+    },
+    {
+      "path": "tools\\vendor\\cc65-snapshot-20261024\\upstream\\bin\\ld65.exe",
+      "bytes": 567936,
+      "sha256": "fdc0958724f11f886a3058f3227d21880fe8bb00f27d82007219f4ee1939e17e",
+      "role": "Unmodified Windows linker",
+      "acquisition_url": "https://sourceforge.net/projects/cc65/files/cc65-snapshot-win32.zip/download"
+    },
+    {
+      "path": "build\\loader\\dali-krill-v194.exe",
+      "bytes": 294400,
+      "sha256": "806c91365072942ca64b90c8450312241b854c31486cb7308822bc2d0c43fa08",
+      "role": "Locally rebuilt matching Dali v0.3 / Salvador; Windows temp-file shim",
+      "acquisition_url": "https://csdb.dk/getinternalfile.php/238373/loader-v194.zip"
+    },
+    {
+      "path": "tools\\vendor\\krill-v194\\loader-v194.zip",
+      "bytes": 2027215,
+      "sha256": "c273980bb81eb5b16e6163869cec147fc76e27bdba6d03e8a3438b8251aa00f1",
+      "role": "Unmodified original Krill source/tool archive; embedded third-party notices retained",
+      "acquisition_url": "https://csdb.dk/getinternalfile.php/238373/loader-v194.zip"
+    },
+    {
+      "path": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\dali\\dali.c",
+      "bytes": 26579,
+      "sha256": "30c576a7136a5f4bc4eded092776482056259564e2254b8dfdd6cf1197386660",
+      "role": "Dali wrapper source identity"
+    },
+    {
+      "path": "build\\loader\\dali-work\\dali.c",
+      "bytes": 26579,
+      "sha256": "30c576a7136a5f4bc4eded092776482056259564e2254b8dfdd6cf1197386660",
+      "role": "Dali wrapper source identity"
+    }
+  ],
+  "notices": [
+    {
+      "file": "cc65/ca65-COPYRIGHT.html",
+      "bytes": 1095,
+      "sha256": "cdb3682208eaa41ebe62b3c7dfbc292a526aaf74704b5979a736303e6ebed93f",
+      "source": "tools\\vendor\\cc65-snapshot-20261024\\upstream\\html\\ca65.html",
+      "source_bytes": 241416,
+      "source_sha256": "21561139c77b29a0e2701a534b6783749f2466191b5f678b0d14f26aa69cb32a",
+      "method": "Byte-exact UTF-8 HTML section, including original numbered-list structure",
+      "source_url": "https://cc65.github.io/doc/ca65.html#s18",
+      "source_lines": [
+        6941,
+        6968
+      ]
+    },
+    {
+      "file": "cc65/ca65-COPYRIGHT.txt",
+      "bytes": 978,
+      "sha256": "b4bac67777ba229aee51afb5356de63796dfbeb2d631edf143ba7f31b1be6d16",
+      "source": "tools\\vendor\\cc65-snapshot-20261024\\upstream\\html\\ca65.html",
+      "source_bytes": 241416,
+      "source_sha256": "21561139c77b29a0e2701a534b6783749f2466191b5f678b0d14f26aa69cb32a",
+      "method": "Complete copyright/license section extracted as plain text without changing its terms",
+      "source_url": "https://cc65.github.io/doc/ca65.html#s18",
+      "source_lines": [
+        6941,
+        6968
+      ]
+    },
+    {
+      "file": "cc65/ld65-COPYRIGHT.html",
+      "bytes": 1092,
+      "sha256": "50f40d6329c2ca4dcd9b7cd02d2460eae56f811547288ac37ef365002e951a40",
+      "source": "tools\\vendor\\cc65-snapshot-20261024\\upstream\\html\\ld65.html",
+      "source_bytes": 64296,
+      "source_sha256": "f3ac06980fdbb274289364394eb4f7b9eb18f7f76a9ec6276e96e8b54637773a",
+      "method": "Byte-exact UTF-8 HTML section, including original numbered-list structure",
+      "source_url": "https://cc65.github.io/doc/ld65.html#s8",
+      "source_lines": [
+        1552,
+        1579
+      ]
+    },
+    {
+      "file": "cc65/ld65-COPYRIGHT.txt",
+      "bytes": 977,
+      "sha256": "b7d311eeda495e68acb03e87da4d268ab198c3184bbe84e555cae6a1e2a5aba1",
+      "source": "tools\\vendor\\cc65-snapshot-20261024\\upstream\\html\\ld65.html",
+      "source_bytes": 64296,
+      "source_sha256": "f3ac06980fdbb274289364394eb4f7b9eb18f7f76a9ec6276e96e8b54637773a",
+      "method": "Complete copyright/license section extracted as plain text without changing its terms",
+      "source_url": "https://cc65.github.io/doc/ld65.html#s8",
+      "source_lines": [
+        1552,
+        1579
+      ]
+    },
+    {
+      "file": "cc65/PROVENANCE.md",
+      "bytes": 887,
+      "sha256": "806a4d23817efbeac036df4f6a806bf14b0f8a2d5ddeefbf1305ffedea573962",
+      "source": "tools\\vendor\\cc65-snapshot-20261024\\PROVENANCE.md",
+      "source_bytes": 887,
+      "source_sha256": "806a4d23817efbeac036df4f6a806bf14b0f8a2d5ddeefbf1305ffedea573962",
+      "method": "byte-identical copy",
+      "source_url": null,
+      "source_lines": null
+    },
+    {
+      "file": "Krill-v194-README.txt",
+      "bytes": 24380,
+      "sha256": "6e04f79e91809fcef55e5862d74071e2ffc9054102324dcf26c1a636b6ad4a7d",
+      "source": "tools\\vendor\\krill-v194\\upstream\\loader\\README",
+      "source_bytes": 24380,
+      "source_sha256": "6e04f79e91809fcef55e5862d74071e2ffc9054102324dcf26c1a636b6ad4a7d",
+      "method": "byte-identical copy",
+      "source_url": "https://csdb.dk/getinternalfile.php/238373/loader-v194.zip",
+      "source_lines": null
+    },
+    {
+      "file": "Dali-v0.3-C-source-header.txt",
+      "bytes": 284,
+      "sha256": "8da4d191d16fc95a8a057268c9de9d56820f0dd908476b2827988ffa55ea09b3",
+      "source": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\dali\\dali.c",
+      "source_bytes": 26579,
+      "source_sha256": "30c576a7136a5f4bc4eded092776482056259564e2254b8dfdd6cf1197386660",
+      "method": "Exact first 14 source lines; diagnostic provenance, not a claimed license header",
+      "source_url": null,
+      "source_lines": [
+        1,
+        14
+      ]
+    },
+    {
+      "file": "Dali-v0.3-SFX-LICENSE.txt",
+      "bytes": 1527,
+      "sha256": "2be8a9deb0e8b16e6160fe389ef8c940a0f8026d23cb476c90aa05dc543b40fd",
+      "source": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\dali\\sfx.asm",
+      "source_bytes": 9616,
+      "source_sha256": "600186b225a335bb656b704d7cd9e04f0474512b1599a4224a478dcc877c7fc1",
+      "method": "Exact initial semicolon-comment copyright/license block",
+      "source_url": null,
+      "source_lines": [
+        1,
+        25
+      ]
+    },
+    {
+      "file": "salvador/LICENSE",
+      "bytes": 213,
+      "sha256": "c24fe6b7157ec9f3a18a7280d89efa83f08db07df527eedcaabd7c4b3a02166b",
+      "source": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\dali\\salvador\\LICENSE",
+      "source_bytes": 213,
+      "source_sha256": "c24fe6b7157ec9f3a18a7280d89efa83f08db07df527eedcaabd7c4b3a02166b",
+      "method": "byte-identical copy",
+      "source_url": null,
+      "source_lines": null
+    },
+    {
+      "file": "salvador/LICENSE.zlib.md",
+      "bytes": 862,
+      "sha256": "1b1cfdab5da93c376de8ab3cab9dd87f40967d3096a037a7a0ed409928bd4b17",
+      "source": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\dali\\salvador\\LICENSE.zlib.md",
+      "source_bytes": 862,
+      "source_sha256": "1b1cfdab5da93c376de8ab3cab9dd87f40967d3096a037a7a0ed409928bd4b17",
+      "method": "byte-identical copy",
+      "source_url": null,
+      "source_lines": null
+    },
+    {
+      "file": "salvador/LICENSE.cc0.md",
+      "bytes": 6966,
+      "sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c",
+      "source": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\dali\\salvador\\LICENSE.cc0.md",
+      "source_bytes": 6966,
+      "source_sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c",
+      "method": "byte-identical copy",
+      "source_url": null,
+      "source_lines": null
+    },
+    {
+      "file": "libdivsufsort/LICENSE",
+      "bytes": 1097,
+      "sha256": "29f948fde0da0929ee6ed6bf82a96114b992d54a5d906c77a42473df520da764",
+      "source": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\dali\\salvador\\src\\libdivsufsort\\LICENSE",
+      "source_bytes": 1097,
+      "source_sha256": "29f948fde0da0929ee6ed6bf82a96114b992d54a5d906c77a42473df520da764",
+      "method": "byte-identical copy",
+      "source_url": null,
+      "source_lines": null
+    },
+    {
+      "file": "libdivsufsort/COPYRIGHT-header.txt",
+      "bytes": 1183,
+      "sha256": "399c6f95031b29f358532696a37d3df7407a032e46ba18d895fc976fdb1aeb0b",
+      "source": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\dali\\salvador\\src\\libdivsufsort\\lib\\divsufsort.c",
+      "source_bytes": 12368,
+      "source_sha256": "7df2d478b5da5b772798ebbe4c5abeb0dcf210d8ff8274f8b4ab266641150ab9",
+      "method": "Exact initial comment with 2003-2008 copyright and full MIT terms",
+      "source_url": null,
+      "source_lines": [
+        1,
+        25
+      ]
+    },
+    {
+      "file": "salvador/matchfinder-COPYRIGHT-header.txt",
+      "bytes": 924,
+      "sha256": "d79652b6557b9f09e2fe620197a177a82daa8e6cc22d28eb8e3ab00fd90b48da",
+      "source": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\dali\\salvador\\src\\matchfinder.c",
+      "source_bytes": 14264,
+      "source_sha256": "fbf74ffc19ca08af73eaffe36770e1cbd84410ffaa4ff56deea2a8b8f989258b",
+      "method": "Exact initial comment identifying Emmanuel Marty / Eric Biggers CC0 dedication",
+      "source_url": null,
+      "source_lines": [
+        1,
+        20
+      ]
+    },
+    {
+      "file": "Dali-Windows-portability-shim.h",
+      "bytes": 352,
+      "sha256": "b7542827c93dfc96abf9fbc52d705a073d65b4e514ae5ed3ed9d0f919e994a78",
+      "source": "build\\loader\\dali-work\\windows-tempfile.h",
+      "source_bytes": 352,
+      "source_sha256": "b7542827c93dfc96abf9fbc52d705a073d65b4e514ae5ed3ed9d0f919e994a78",
+      "method": "Byte-identical local shim; explicitly marked local, not upstream",
+      "source_url": null,
+      "source_lines": null
+    },
+    {
+      "file": "Bitfire-LICENSE.txt",
+      "bytes": 1523,
+      "sha256": "19d5945fc19ea0f3c33e6863b3842f1460f6d0bf97c349b4145ac84992e510e5",
+      "source_url": "https://github.com/bboxy/bitfire/blob/master/LICENSE",
+      "method": "Verbatim text extraction from official rendered license page"
+    },
+    {
+      "file": "official-bitfire-web-receipts.json",
+      "bytes": 25040,
+      "sha256": "d601dc14d8891e221b49e72e6c526b6ac76aa0c68be1737ff29d4c88ff5c0e95",
+      "source_url": "https://github.com/bboxy/bitfire/blob/master/LICENSE",
+      "method": "Preserved web-tool receipt"
+    }
+  ],
+  "findings": {
+    "ca65_ld65": "Their bundled HTML copyright sections explicitly permit binary/source redistribution under the retained zlib-style terms.",
+    "krill": "Retain full README, attribution Loader by Krill, and mark local modifications; third-party tools retain their own licenses.",
+    "dali_wrapper": "Bundled dali.c has no license header; official Bitfire project LICENSE supplies the author BSD-3-Clause notice. The official project README explicitly places its Dali wrapper under packer/dali.",
+    "dali_embedded_sfx": "The actual bundled SFX assembly has a Tobias Bindhammer 2021 BSD-style notice, copied verbatim.",
+    "salvador": "Zlib terms except matchfinder.c CC0, with full included license texts retained.",
+    "libdivsufsort": "MIT notice retained, plus compiled-source copyright header covering 2003-2008.",
+    "local_dali_build": "No codec source edits: use matching Dali v0.3. A locally marked, force-included Windows temporary-file shim supplies host portability.",
+    "limitations": "The Bitfire notice is copied from its official current license page; the raw-link request was unavailable and not retried. It is not represented as a license header present in Krill's bundled dali.c."
+  }
+}

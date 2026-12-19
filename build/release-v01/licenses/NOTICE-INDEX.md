@@ -1,0 +1,14 @@
+# Bundled build-tool notices
+
+Loader by Krill. Dali by Tobias Bindhammer (Bitbreaker); Salvador by Emmanuel Marty; libdivsufsort by Yuta Mori. ca65 and ld65 are cc65 tools by Ullrich von Bassewitz and contributors. These tools are third-party work.
+
+- `cc65/ca65-COPYRIGHT.html` and `cc65/ld65-COPYRIGHT.html` preserve the complete notice sections from the manuals bundled with the actual Windows compiler snapshot. Plain-text copies accompany them. Those sections explicitly cover use and redistribution of the binaries and sources. Keep the notices, do not misrepresent authorship, and plainly mark altered source versions. `cc65/PROVENANCE.md` identifies the preserved snapshot and the executable hashes.
+- `Krill-v194-README.txt` is the unmodified upstream README, including its license and attribution requirement. The local loader uses the author's two documented drive corrections. Krill's README expressly leaves third-party tools under their own licenses.
+- `Bitfire-LICENSE.txt` is the BSD-3-Clause notice from the official Bitfire project, whose README describes Dali as its wrapper in `packer/dali`. It was extracted verbatim from the publicly readable official license page on 25 October 2026. The web-tool receipt records the URL and unavailable raw-link fetch. This is an upstream project notice, not a header invented for Krill's copy of `dali.c`.
+- `Dali-v0.3-SFX-LICENSE.txt` is the exact BSD-style initial comment in the actual bundled SFX assembler source. Its copyright, terms and disclaimer are retained. `Dali-v0.3-C-source-header.txt` records that this exact C wrapper starts with includes and has no standalone license header; its first comment only concerns buffer size.
+- `salvador/LICENSE`, `salvador/LICENSE.zlib.md` and `salvador/LICENSE.cc0.md` retain the bundled licensing texts. The general Salvador code uses Zlib terms, while `matchfinder.c` uses CC0; its author/dedication header is retained separately. The original LICENSE refers to an uppercase `LICENSE.CC0.md`, while the actual supplied filename is lowercase `LICENSE.cc0.md`.
+- `libdivsufsort/LICENSE` retains the MIT notice. `libdivsufsort/COPYRIGHT-header.txt` also preserves the actual compiled source's copyright range, 2003–2008, and complete permission/disclaimer text.
+
+The bundled matching Dali executable is locally rebuilt from the Krill v194 Dali v0.3/Salvador sources. The C wrapper is unchanged; the locally marked `Dali-Windows-portability-shim.h` supplies Windows temporary-file handling and is force-included during the host build. It does not change the codec. Preserve this distinction when identifying the rebuilt executable.
+
+`manifest.json` binds the copied notices and exact tools to SHA256 hashes, local source paths and acquisition URLs. The full original Krill ZIP is unchanged and retains its own embedded notices for other bundled components. This index concerns the named build tools; it does not assign a new license to the game.

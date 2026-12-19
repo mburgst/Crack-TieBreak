@@ -1,0 +1,428 @@
+0400 4c7505   JMP $0575
+0403 4c3904   JMP $0439
+0406 4c0f04   JMP $040f
+0409 4c5f06   JMP $065f
+040c 4c3004   JMP $0430
+040f 08       PHP
+0410 78       SEI
+0411 a200     LDX #$00
+0413 8e0edc   STX $dc0e
+0416 e8       INX
+0417 8e12d0   STX $d012
+041a 8e1ad0   STX $d01a
+041d a99b     LDA #$9b
+041f 8d11d0   STA $d011
+0422 ad0d04   LDA $040d
+0425 8d1403   STA $0314
+0428 ad0e04   LDA $040e
+042b 8d1503   STA $0315
+042e 28       PLP
+042f 60       RTS
+0430 203904   JSR $0439
+0433 0e19d0   ASL $d019
+0436 4c31ea   JMP $ea31
+0439 a5f8     LDA $f8
+043b 48       PHA
+043c a5f9     LDA $f9
+043e 48       PHA
+043f a5fa     LDA $fa
+0441 48       PHA
+0442 a5fb     LDA $fb
+0444 48       PHA
+0445 a202     LDX #$02
+0447 8e5a06   STX $065a
+044a ae5a06   LDX $065a
+044d bd5b06   LDA $065b,X
+0450 8d5e06   STA $065e
+0453 bd5406   LDA $0654,X
+0456 85f8     STA $f8
+0458 bd5706   LDA $0657,X
+045b 85f9     STA $f9
+045d c9ff     CMP #$ff
+045f d003     BNE $0464
+0461 4c5b05   JMP $055b
+0464 bd5106   LDA $0651,X
+0467 3028     BMI $0491
+0469 de5106   DEC $0651,X
+046c 1023     BPL $0491
+046e a00e     LDY #$0e
+0470 b1f8     LDA ($f8),Y
+0472 1007     BPL $047b
+0474 a005     LDY #$05
+0476 b1f8     LDA ($f8),Y
+0478 9d5106   STA $0651,X
+047b bd4206   LDA $0642,X
+047e 4901     EOR #$01
+0480 9d4206   STA $0642,X
+0483 18       CLC
+0484 6903     ADC #$03
+0486 a8       TAY
+0487 b1f8     LDA ($f8),Y
+0489 ac5e06   LDY $065e
+048c 29fe     AND #$fe
+048e 9904d4   STA $d404,Y
+0491 a00a     LDY #$0a
+0493 b1f8     LDA ($f8),Y
+0495 85fb     STA $fb
+0497 c8       INY
+0498 b1f8     LDA ($f8),Y
+049a 85fa     STA $fa
+049c ac5e06   LDY $065e
+049f bd4b06   LDA $064b,X
+04a2 101a     BPL $04be
+04a4 bd3c06   LDA $063c,X
+04a7 18       CLC
+04a8 65fa     ADC $fa
+04aa 9d3c06   STA $063c,X
+04ad 9900d4   STA $d400,Y
+04b0 bd3f06   LDA $063f,X
+04b3 65fb     ADC $fb
+04b5 9d3f06   STA $063f,X
+04b8 9901d4   STA $d401,Y
+04bb 4cd504   JMP $04d5
+04be bd3c06   LDA $063c,X
+04c1 38       SEC
+04c2 e5fa     SBC $fa
+04c4 9d3c06   STA $063c,X
+04c7 9900d4   STA $d400,Y
+04ca bd3f06   LDA $063f,X
+04cd e5fb     SBC $fb
+04cf 9d3f06   STA $063f,X
+04d2 9901d4   STA $d401,Y
+04d5 de4506   DEC $0645,X
+04d8 101c     BPL $04f6
+04da a007     LDY #$07
+04dc b1f8     LDA ($f8),Y
+04de bc4b06   LDY $064b,X
+04e1 1004     BPL $04e7
+04e3 4a       LSR A
+04e4 4a       LSR A
+04e5 4a       LSR A
+04e6 4a       LSR A
+04e7 290f     AND #$0f
+04e9 0a       ASL A
+04ea 0a       ASL A
+04eb 9d4506   STA $0645,X
+04ee bd4b06   LDA $064b,X
+04f1 49ea     EOR #$ea
+04f3 9d4b06   STA $064b,X
+04f6 a00c     LDY #$0c
+04f8 b1f8     LDA ($f8),Y
+04fa 85fb     STA $fb
+04fc c8       INY
+04fd b1f8     LDA ($f8),Y
+04ff 85fa     STA $fa
+0501 ac5e06   LDY $065e
+0504 bd4e06   LDA $064e,X
+0507 101a     BPL $0523
+0509 bd3606   LDA $0636,X
+050c 18       CLC
+050d 65fa     ADC $fa
+050f 9902d4   STA $d402,Y
+0512 9d3606   STA $0636,X
+0515 bd3906   LDA $0639,X
+0518 65fb     ADC $fb
+051a 9d3906   STA $0639,X
+051d 9903d4   STA $d403,Y
+0520 4c3a05   JMP $053a
+0523 bd3606   LDA $0636,X
+0526 38       SEC
+0527 e5fa     SBC $fa
+0529 9d3606   STA $0636,X
+052c 9902d4   STA $d402,Y
+052f bd3906   LDA $0639,X
+0532 e5fb     SBC $fb
+0534 9d3906   STA $0639,X
+0537 9903d4   STA $d403,Y
+053a de4806   DEC $0648,X
+053d 101c     BPL $055b
+053f a006     LDY #$06
+0541 b1f8     LDA ($f8),Y
+0543 bc4e06   LDY $064e,X
+0546 1004     BPL $054c
+0548 4a       LSR A
+0549 4a       LSR A
+054a 4a       LSR A
+054b 4a       LSR A
+054c 290f     AND #$0f
+054e 0a       ASL A
+054f 0a       ASL A
+0550 9d4806   STA $0648,X
+0553 bd4e06   LDA $064e,X
+0556 49ea     EOR #$ea
+0558 9d4e06   STA $064e,X
+055b ce5a06   DEC $065a
+055e 3003     BMI $0563
+0560 4c4a04   JMP $044a
+0563 a90f     LDA #$0f
+0565 8d18d4   STA $d418
+0568 68       PLA
+0569 85fb     STA $fb
+056b 68       PLA
+056c 85fa     STA $fa
+056e 68       PLA
+056f 85f9     STA $f9
+0571 68       PLA
+0572 85f8     STA $f8
+0574 60       RTS
+0575 a202     LDX #$02
+0577 8e3506   STX $0635
+057a a200     LDX #$00
+057c 86f8     STX $f8
+057e 86f9     STX $f9
+0580 c9ff     CMP #$ff
+0582 d003     BNE $0587
+0584 4c1e06   JMP $061e
+0587 0a       ASL A
+0588 26f9     ROL $f9
+058a 0a       ASL A
+058b 26f9     ROL $f9
+058d 0a       ASL A
+058e 26f9     ROL $f9
+0590 0a       ASL A
+0591 26f9     ROL $f9
+0593 85f8     STA $f8
+0595 a5f8     LDA $f8
+0597 18       CLC
+0598 6d0a04   ADC $040a
+059b 85f8     STA $f8
+059d a5f9     LDA $f9
+059f 6d0b04   ADC $040b
+05a2 85f9     STA $f9
+05a4 a00e     LDY #$0e
+05a6 b1f8     LDA ($f8),Y
+05a8 2903     AND #$03
+05aa aa       TAX
+05ab e003     CPX #$03
+05ad d002     BNE $05b1
+05af a202     LDX #$02
+05b1 a9ff     LDA #$ff
+05b3 9d5706   STA $0657,X
+05b6 a000     LDY #$00
+05b8 b1f8     LDA ($f8),Y
+05ba 48       PHA
+05bb c8       INY
+05bc b1f8     LDA ($f8),Y
+05be 48       PHA
+05bf c8       INY
+05c0 b1f8     LDA ($f8),Y
+05c2 48       PHA
+05c3 c8       INY
+05c4 b1f8     LDA ($f8),Y
+05c6 bc5b06   LDY $065b,X
+05c9 9904d4   STA $d404,Y
+05cc 68       PLA
+05cd 9d3906   STA $0639,X
+05d0 9d3606   STA $0636,X
+05d3 68       PLA
+05d4 9906d4   STA $d406,Y
+05d7 68       PLA
+05d8 9905d4   STA $d405,Y
+05db a008     LDY #$08
+05dd b1f8     LDA ($f8),Y
+05df 48       PHA
+05e0 c8       INY
+05e1 b1f8     LDA ($f8),Y
+05e3 bc5b06   LDY $065b,X
+05e6 9d3c06   STA $063c,X
+05e9 68       PLA
+05ea 9d3f06   STA $063f,X
+05ed a005     LDY #$05
+05ef b1f8     LDA ($f8),Y
+05f1 9d5106   STA $0651,X
+05f4 a900     LDA #$00
+05f6 9d4206   STA $0642,X
+05f9 9d4506   STA $0645,X
+05fc 9d4806   STA $0648,X
+05ff 9d4b06   STA $064b,X
+0602 9d4e06   STA $064e,X
+0605 a5f8     LDA $f8
+0607 9d5406   STA $0654,X
+060a a5f9     LDA $f9
+060c 9d5706   STA $0657,X
+060f a00f     LDY #$0f
+0611 b1f8     LDA ($f8),Y
+0613 3008     BMI $061d
+0615 ce3506   DEC $0635
+0618 3003     BMI $061d
+061a 4c7a05   JMP $057a
+061d 60       RTS
+061e a9ff     LDA #$ff
+0620 8d5706   STA $0657
+0623 8d5806   STA $0658
+0626 8d5906   STA $0659
+0629 a908     LDA #$08
+062b 8d04d4   STA $d404
+062e 8d0bd4   STA $d40b
+0631 8d12d4   STA $d412
+0634 60       RTS
+0635 02       ???
+0636 ff       ???
+0637 00       BRK
+0638 0f       ???
+0639 cf       ???
+063a 00       BRK
+063b 0f       ???
+063c 00       BRK
+063d 00       BRK
+063e 00       BRK
+063f 60       RTS
+0640 1030     BPL $0672
+0642 0101     ORA ($01,X)
+0644 0100     ORA ($00,X)
+0646 00       BRK
+0647 00       BRK
+0648 03       ???
+0649 00       BRK
+064a 00       BRK
+064b ea       NOP
+064c 00       BRK
+064d 00       BRK
+064e 00       BRK
+064f 00       BRK
+0650 00       BRK
+0651 ff       ???
+0652 ff       ???
+0653 ff       ???
+0654 9f       ???
+0655 7f       ???
+0656 5f       ???
+0657 ff       ???
+0658 ff       ???
+0659 ff       ???
+065a ff       ???
+065b 00       BRK
+065c 07       ???
+065d 0e000f   ASL $0f00
+0660 f8       SED
+0661 0f       ???
+0662 4141     EOR ($41,X)
+0664 0100     ORA ($00,X)
+0666 00       BRK
+0667 3000     BMI $0669
+0669 0100     ORA ($00,X)
+066b f000     BEQ $066d
+066d 02       ???
+066e ff       ???
+066f 0f       ???
+0670 f8       SED
+0671 3011     BMI $0684
+0673 1110     ORA ($10),Y
+0675 34       ???
+0676 11a0     ORA ($a0),Y
+0678 00       BRK
+0679 0600     ASL $00
+067b 00       BRK
+067c 00       BRK
+067d 01ff     ORA ($ff,X)
+067f 0f       ???
+0680 08       PHP
+0681 00       BRK
+0682 8181     STA ($81,X)
+0684 02       ???
+0685 00       BRK
+0686 00       BRK
+0687 1000     BPL $0689
+0689 3000     BMI $068b
+068b 00       BRK
+068c 00       BRK
+068d 01ff     ORA ($ff,X)
+068f 9f       ???
+0690 cc0081   CPY $8100
+0693 810e     STA ($0e,X)
+0695 00       BRK
+0696 00       BRK
+0697 32       ???
+0698 00       BRK
+0699 00       BRK
+069a 00       BRK
+069b f000     BEQ $069d
+069d 00       BRK
+069e f003     BEQ $06a3
+06a0 00       BRK
+06a1 ff       ???
+06a2 8109     STA ($09,X)
+06a4 01ff     ORA ($ff,X)
+06a6 00       BRK
+06a7 60       RTS
+06a8 00       BRK
+06a9 00       BRK
+06aa 00       BRK
+06ab f000     BEQ $06ad
+06ad 00       BRK
+06ae ff       ???
+06af 00       BRK
+06b0 a8       TAY
+06b1 00       BRK
+06b2 1111     ORA ($11),Y
+06b4 08       PHP
+06b5 00       BRK
+06b6 00       BRK
+06b7 5100     EOR ($00),Y
+06b9 1000     BPL $06bb
+06bb ff       ???
+06bc 00       BRK
+06bd 01ff     ORA ($ff,X)
+06bf 08       PHP
+06c0 08       PHP
+06c1 00       BRK
+06c2 1181     ORA ($81),Y
+06c4 00       BRK
+06c5 00       BRK
+06c6 e3       ???
+06c7 a000     LDY #$00
+06c9 00       BRK
+06ca 00       BRK
+06cb 00       BRK
+06cc 00       BRK
+06cd 02       ???
+06ce ff       ???
+06cf 00       BRK
+06d0 00       BRK
+06d1 00       BRK
+06d2 00       BRK
+06d3 00       BRK
+06d4 00       BRK
+06d5 00       BRK
+06d6 00       BRK
+06d7 00       BRK
+06d8 00       BRK
+06d9 00       BRK
+06da 00       BRK
+06db 00       BRK
+06dc 00       BRK
+06dd 00       BRK
+06de 00       BRK
+06df 00       BRK
+06e0 00       BRK
+06e1 00       BRK
+06e2 00       BRK
+06e3 00       BRK
+06e4 00       BRK
+06e5 00       BRK
+06e6 00       BRK
+06e7 00       BRK
+06e8 00       BRK
+06e9 00       BRK
+06ea 00       BRK
+06eb 00       BRK
+06ec 00       BRK
+06ed 00       BRK
+06ee 00       BRK
+06ef 00       BRK
+06f0 00       BRK
+06f1 00       BRK
+06f2 00       BRK
+06f3 00       BRK
+06f4 00       BRK
+06f5 00       BRK
+06f6 00       BRK
+06f7 00       BRK
+06f8 00       BRK
+06f9 00       BRK
+06fa 00       BRK
+06fb 00       BRK
+06fc 00       BRK
+06fd 00       BRK
+06fe 00       BRK
+06ff 00       BRK

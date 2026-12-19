@@ -1,0 +1,8 @@
+al 000780 .final_copy_page
+al 00078E .final_copy_tail
+al 000743 .final_patch_byte
+al 00079A .final_ntsc_patches
+al 00072B .final_patch_next
+al 000751 .final_enter
+al 000778 .final_copy
+al 000700 .final_start

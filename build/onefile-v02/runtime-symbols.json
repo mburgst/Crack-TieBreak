@@ -1,0 +1,13 @@
+{
+  "ntsc_game_tick": 2466,
+  "ntsc_menu_tick": 2451,
+  "old_ntsc_tick": 2433,
+  "ntsc_accept_tick": 2408,
+  "trainer_hooks_end": 2408,
+  "@done": 2378,
+  "hook_match": 2388,
+  "trainer_side": 2407,
+  "hook_set": 2324,
+  "@original": 2319,
+  "hook_point": 2304
+}

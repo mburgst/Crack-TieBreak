@@ -1,0 +1,14 @@
+#include <errno.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include "sfx_small.h"
+#include "sfx_fast.h"
+
+#define BUFFER_SIZE 65536  /* must be > MAX_OFFSET */
+#define INITIAL_OFFSET 1
+
+#define FALSE 0
+#define TRUE 1
+#define DALI_BITS_LEFT 0
+#define DALI_ELIAS_LE 1

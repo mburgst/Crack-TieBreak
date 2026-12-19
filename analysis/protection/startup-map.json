@@ -1,0 +1,123 @@
+{
+  "inputs": [
+    {
+      "filename": "00-TIE-BREAK.prg",
+      "load": "$0801",
+      "end_exclusive": "$1069",
+      "bytes": 2154,
+      "sha256": "d914c65ecab2e196d7bcb1092b33dd6c062f33667aeafd764ab0772b56d92310"
+    },
+    {
+      "filename": "02-GA.prg",
+      "load": "$0b00",
+      "end_exclusive": "$7000",
+      "bytes": 25858,
+      "sha256": "4b770e41804038485fd5358dabb253d2237b858f8165745af3a5c5ae23b84686"
+    },
+    {
+      "filename": "03-GB.prg",
+      "load": "$7000",
+      "end_exclusive": "$cff0",
+      "bytes": 24562,
+      "sha256": "ec994918b46b137d49dcdca827d5f459e03d5eb06af076cf1c4945f7230a3d1f"
+    }
+  ],
+  "core_start": "$0b00",
+  "core_end_exclusive": "$cff0",
+  "core_bytes": 50416,
+  "core_sha256": "29e1f443b51dcd7e4f599645138060923e9f80113b979dfdb9c9bd834fbab6f4",
+  "bootstrap_loader_source": "$0b49-$0f48",
+  "bootstrap_loader_relocated": "$0500-$08ff",
+  "bootstrap_load_vector_install": "$0330/$0331 = $0519",
+  "drive_upload_c64_source": "$06f7-$08f6",
+  "drive_upload_destination": "$0400-$05ff",
+  "drive_upload_sha256": "49b9b81cd3b96c5df2c82d6d043bd610d8e900d8d688555272d0c012f71dd7b9",
+  "post_title_transfer": "GA -> $0b00; GB -> $7000; JMP $801e",
+  "core_init": [
+    "$801e SEI; clears stack page $0100-$01ff; SP=$ff",
+    "$802c sets $01=$36; $8030 blanks display via $c531",
+    "$8038 CLALL; $803b IOINIT; $803e RESTOR",
+    "$8046-$8053 masks and acknowledges both CIA interrupt sources",
+    "$8056 sets $9d=0",
+    "$805a-$806f copies own music driver $4000-$42ff -> $0400-$06ff",
+    "$8071-$8078 sets RAM NMI vector to $80b3 (RTI)",
+    "$807b sets $01=$35; $807f calls music/raster IRQ setup $9706",
+    "$9706 calls music init $2a00, IRQ=$974b, frame counter=$9b0e=0",
+    "$8082 menu loop sets VIC bank/screen and enters ordinary menu routines"
+  ],
+  "evidence_limits": [
+    "Static mappings alone do not prove absence of all delayed checks.",
+    "A complete native boot/gameplay/save-load trace remains necessary.",
+    "The RADWAR metadata describes an independent physical Ocean disk.",
+    "TIMEX historical reports are not automatically applicable to this image."
+  ],
+  "g64_sha256": "164ae4e6d2fa0d216275dd50a44f498db2bea4e368ecbf047f7e4982bd037d26",
+  "tracks36_42": [
+    {
+      "track": 36,
+      "bytes": 6250,
+      "sha256": "03f688348ca339f89b13c28580c43f10b8240e3d0e9212b8a1bb7ff069c412cb",
+      "byte_counts": {
+        "$55": 6249,
+        "$ff": 1
+      }
+    },
+    {
+      "track": 37,
+      "bytes": 6250,
+      "sha256": "03f688348ca339f89b13c28580c43f10b8240e3d0e9212b8a1bb7ff069c412cb",
+      "byte_counts": {
+        "$55": 6249,
+        "$ff": 1
+      }
+    },
+    {
+      "track": 38,
+      "bytes": 6250,
+      "sha256": "03f688348ca339f89b13c28580c43f10b8240e3d0e9212b8a1bb7ff069c412cb",
+      "byte_counts": {
+        "$55": 6249,
+        "$ff": 1
+      }
+    },
+    {
+      "track": 39,
+      "bytes": 6250,
+      "sha256": "03f688348ca339f89b13c28580c43f10b8240e3d0e9212b8a1bb7ff069c412cb",
+      "byte_counts": {
+        "$55": 6249,
+        "$ff": 1
+      }
+    },
+    {
+      "track": 40,
+      "bytes": 6250,
+      "sha256": "03f688348ca339f89b13c28580c43f10b8240e3d0e9212b8a1bb7ff069c412cb",
+      "byte_counts": {
+        "$55": 6249,
+        "$ff": 1
+      }
+    },
+    {
+      "track": 41,
+      "bytes": 6250,
+      "sha256": "03f688348ca339f89b13c28580c43f10b8240e3d0e9212b8a1bb7ff069c412cb",
+      "byte_counts": {
+        "$55": 6249,
+        "$ff": 1
+      }
+    },
+    {
+      "track": 42,
+      "bytes": 6250,
+      "sha256": "03f688348ca339f89b13c28580c43f10b8240e3d0e9212b8a1bb7ff069c412cb",
+      "byte_counts": {
+        "$55": 6249,
+        "$ff": 1
+      }
+    }
+  ],
+  "source_qualification": "Not established as an intact protected RADWAR original: track36 has 6249 $55 bytes and one $ff, identical to tracks37-42, whereas independent physical Ocean catalogue specifies a signature on track36. This does not prove a crack; a different retail master or incomplete preservation remains possible.",
+  "native_handoff_core_sha256": "29e1f443b51dcd7e4f599645138060923e9f80113b979dfdb9c9bd834fbab6f4",
+  "native_handoff_core_exact_original_files": true
+}

@@ -1,0 +1,3104 @@
+{
+  "audit": "Independent CBM DOS release disk audit",
+  "status": "pass",
+  "scope": "Structural DOS copyability and byte identity; not boot, physical hardware, or intact RADWAR removal certification",
+  "original_images_modified": false,
+  "manifest": "build\\release-v01\\manifest.json",
+  "manifest_sha256": "eb077c5d7bd80b6a5b1045ef4669deb54a8fee27e99bf2a2b34d55f38ff9ab9b",
+  "source": {
+    "path": "original_candidates\\pal_ocean_c64games\\unmodified\\Adidas_Championship_Tie-Break.g64",
+    "bytes": 333744,
+    "sha256": "164ae4e6d2fa0d216275dd50a44f498db2bea4e368ecbf047f7e4982bd037d26",
+    "pinned_hash_matches": true,
+    "gcr_decode_receipt_sha256": "aa23457269183a598b519c4104f2e52ab7015308732a17bb8b8815b6c3556a39",
+    "all_eight_original_files_preserved": true,
+    "files": [
+      {
+        "name": "TIE-BREAK",
+        "bytes": 2154,
+        "sha256": "d914c65ecab2e196d7bcb1092b33dd6c062f33667aeafd764ab0772b56d92310",
+        "independent_chain_matches_gcr_receipt": true,
+        "retained_original_and_release_copy_unchanged": true
+      },
+      {
+        "name": "TD",
+        "bytes": 17618,
+        "sha256": "68cde9f1cd28b82fa09c03e60e2fd300f7216bf1ef8581ffbf6ad382ff098e49",
+        "independent_chain_matches_gcr_receipt": true,
+        "retained_original_and_release_copy_unchanged": true
+      },
+      {
+        "name": "GA",
+        "bytes": 25858,
+        "sha256": "4b770e41804038485fd5358dabb253d2237b858f8165745af3a5c5ae23b84686",
+        "independent_chain_matches_gcr_receipt": true,
+        "retained_original_and_release_copy_unchanged": true
+      },
+      {
+        "name": "GB",
+        "bytes": 24562,
+        "sha256": "ec994918b46b137d49dcdca827d5f459e03d5eb06af076cf1c4945f7230a3d1f",
+        "independent_chain_matches_gcr_receipt": true,
+        "retained_original_and_release_copy_unchanged": true
+      },
+      {
+        "name": "A",
+        "bytes": 168,
+        "sha256": "d39ebb0a6cb62724ae8a2a8174c23213e16a05a5c48436a3fc30b4f9e9e380c0",
+        "independent_chain_matches_gcr_receipt": true,
+        "retained_original_and_release_copy_unchanged": true
+      },
+      {
+        "name": "W",
+        "bytes": 259,
+        "sha256": "c491bda0a7aa5f0db508f95b7f32b4aa8c214eba29660027498f262e60463d0c",
+        "independent_chain_matches_gcr_receipt": true,
+        "retained_original_and_release_copy_unchanged": true
+      },
+      {
+        "name": "B",
+        "bytes": 168,
+        "sha256": "dd74b1d014c008be3c1d2a8d34b944341f9dbf1246c2e31797e7860ed8de6541",
+        "independent_chain_matches_gcr_receipt": true,
+        "retained_original_and_release_copy_unchanged": true
+      },
+      {
+        "name": "C",
+        "bytes": 168,
+        "sha256": "3dfa8f1187e863f8a70aa44b513ee8bf19036bd9c0fa77fe1e8a879dfae3e1fe",
+        "independent_chain_matches_gcr_receipt": true,
+        "retained_original_and_release_copy_unchanged": true
+      }
+    ]
+  },
+  "krill_filename_hashes": {
+    "source": "tools\\vendor\\krill-v194\\upstream\\loader\\tools\\cc1541\\cc1541.c",
+    "source_sha256": "3c67280378b2edab87ebcb8911d0204c16d2ce4914f9d7887674c759e9ac241f",
+    "algorithm_lines": [
+      364,
+      388
+    ],
+    "algorithm_text_sha256": "af3a29ff234d42c401c8be4d6f77ce81e1a3b7fc969b5807f0559d0c69930588",
+    "source_collision_checker_lines": [
+      1320,
+      1389
+    ],
+    "active_filename_maxlength": 16,
+    "hashing_raw_directory_petscii": true,
+    "collisions": [],
+    "files": [
+      {
+        "name": "TIE BREAK",
+        "hash_hex": "6a74"
+      },
+      {
+        "name": "GAMEP",
+        "hash_hex": "7b72"
+      },
+      {
+        "name": "TITLEP",
+        "hash_hex": "81db"
+      },
+      {
+        "name": "GAMEN",
+        "hash_hex": "7170"
+      },
+      {
+        "name": "TITLEN",
+        "hash_hex": "75d9"
+      },
+      {
+        "name": "A",
+        "hash_hex": "4443"
+      },
+      {
+        "name": "W",
+        "hash_hex": "5a59"
+      },
+      {
+        "name": "B",
+        "hash_hex": "4544"
+      },
+      {
+        "name": "C",
+        "hash_hex": "4645"
+      }
+    ]
+  },
+  "in_memory_corruption_checks": [
+    {
+      "case": "BAM free count mismatch",
+      "rejected": true,
+      "reason": "BAM free count mismatch: BAM count differs from bitmap on track 1"
+    },
+    {
+      "case": "False directory block count",
+      "rejected": true,
+      "reason": "False directory block count: false directory block count for TIE BREAK"
+    },
+    {
+      "case": "Invalid file end byte count",
+      "rejected": true,
+      "reason": "Invalid file end byte count: invalid final-sector count for TIE BREAK"
+    },
+    {
+      "case": "Directory terminator is not 00 FF",
+      "rejected": true,
+      "reason": "Directory terminator is not 00 FF: last directory link must be 00 FF"
+    },
+    {
+      "case": "Two files share a sector chain",
+      "rejected": true,
+      "reason": "Two files share a sector chain: sector overlap/loop at (17, 0) for file GAMEP, already file TIE BREAK"
+    },
+    {
+      "case": "File track outside 35-track geometry",
+      "rejected": true,
+      "reason": "File track outside 35-track geometry: track out of range: 36"
+    }
+  ],
+  "release": {
+    "bytes": 174848,
+    "sha256": "3bff4b2d48c949ffccf0e9f36fba20734044c78c668a0339fb9d8bb1e40d43ae",
+    "tracks": 35,
+    "sectors": 683,
+    "disk_name": "TIE BREAK OURS",
+    "disk_id_hex": "3236",
+    "dos_type_hex": "3241",
+    "directory_chain": [
+      [
+        18,
+        1
+      ],
+      [
+        18,
+        4
+      ]
+    ],
+    "directory_final_link": [
+      0,
+      255
+    ],
+    "data_blocks": 287,
+    "allocated_blocks_including_directory_and_bam": 290,
+    "free_blocks_including_directory_track": 393,
+    "free_blocks_directory_listing_excludes_track18": 377,
+    "orphan_allocations": [],
+    "bam_checked": true,
+    "bam": [
+      {
+        "track": 1,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 2,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 3,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 4,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 5,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 6,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 7,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 8,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 9,
+        "sectors": 21,
+        "stored_free": 21,
+        "bitmap_free": 21,
+        "bitmap_hex": "ffff1f"
+      },
+      {
+        "track": 10,
+        "sectors": 21,
+        "stored_free": 4,
+        "bitmap_free": 4,
+        "bitmap_hex": "041208"
+      },
+      {
+        "track": 11,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 12,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 13,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 14,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 15,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 16,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 17,
+        "sectors": 21,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 18,
+        "sectors": 19,
+        "stored_free": 16,
+        "bitmap_free": 16,
+        "bitmap_hex": "ecff07"
+      },
+      {
+        "track": 19,
+        "sectors": 19,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 20,
+        "sectors": 19,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 21,
+        "sectors": 19,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 22,
+        "sectors": 19,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 23,
+        "sectors": 19,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 24,
+        "sectors": 19,
+        "stored_free": 0,
+        "bitmap_free": 0,
+        "bitmap_hex": "000000"
+      },
+      {
+        "track": 25,
+        "sectors": 18,
+        "stored_free": 9,
+        "bitmap_free": 9,
+        "bitmap_hex": "c0d303"
+      },
+      {
+        "track": 26,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 27,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 28,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 29,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 30,
+        "sectors": 18,
+        "stored_free": 18,
+        "bitmap_free": 18,
+        "bitmap_hex": "ffff03"
+      },
+      {
+        "track": 31,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      },
+      {
+        "track": 32,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      },
+      {
+        "track": 33,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      },
+      {
+        "track": 34,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      },
+      {
+        "track": 35,
+        "sectors": 17,
+        "stored_free": 17,
+        "bitmap_free": 17,
+        "bitmap_hex": "ffff01"
+      }
+    ],
+    "files": [
+      {
+        "name": "TIE BREAK",
+        "name_petscii_hex": "54494520425245414ba0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          0
+        ],
+        "directory_blocks": 46,
+        "chain": [
+          [
+            17,
+            0
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            15,
+            15
+          ]
+        ],
+        "last_link": [
+          0,
+          25
+        ],
+        "final_payload_bytes": 24,
+        "bytes": 11454,
+        "sha256": "5c8c881c13e0b4d5f991b0271b07daf68a388c70684c2f2b6332699be8311f69",
+        "matches_manifest_and_source": true,
+        "krill_filename_hash_hex": "6a74",
+        "independent_extraction": "analysis\\release-disk\\release\\00-TIE_BREAK.prg"
+      },
+      {
+        "name": "GAMEP",
+        "name_petscii_hex": "47414d4550a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          1
+        ],
+        "directory_blocks": 86,
+        "chain": [
+          [
+            19,
+            0
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            21,
+            0
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            4
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            5
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            23,
+            14
+          ]
+        ],
+        "last_link": [
+          0,
+          95
+        ],
+        "final_payload_bytes": 94,
+        "bytes": 21684,
+        "sha256": "94ee0f838aa6c487e8bc3b35c3979e9482a8536bf72ae2bd57f52776af0b15dc",
+        "matches_manifest_and_source": true,
+        "krill_filename_hash_hex": "7b72",
+        "independent_extraction": "analysis\\release-disk\\release\\01-GAMEP.prg"
+      },
+      {
+        "name": "TITLEP",
+        "name_petscii_hex": "5449544c4550a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          2
+        ],
+        "directory_blocks": 32,
+        "chain": [
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            14,
+            20
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            14,
+            16
+          ]
+        ],
+        "last_link": [
+          0,
+          248
+        ],
+        "final_payload_bytes": 247,
+        "bytes": 8121,
+        "sha256": "e00e750c74f95542b233f8206047b70f504e2e4c1d1248cd9bd68ba6215f4dde",
+        "matches_manifest_and_source": true,
+        "krill_filename_hash_hex": "81db",
+        "independent_extraction": "analysis\\release-disk\\release\\02-TITLEP.prg"
+      },
+      {
+        "name": "GAMEN",
+        "name_petscii_hex": "47414d454ea0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          3
+        ],
+        "directory_blocks": 86,
+        "chain": [
+          [
+            14,
+            2
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            10,
+            14
+          ]
+        ],
+        "last_link": [
+          0,
+          95
+        ],
+        "final_payload_bytes": 94,
+        "bytes": 21684,
+        "sha256": "95f4054d4ead35d402cbcb08ae0c5bec05fc63f736121fa81a5ad6f10ec42406",
+        "matches_manifest_and_source": true,
+        "krill_filename_hash_hex": "7170",
+        "independent_extraction": "analysis\\release-disk\\release\\03-GAMEN.prg"
+      },
+      {
+        "name": "TITLEN",
+        "name_petscii_hex": "5449544c454ea0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          4
+        ],
+        "directory_blocks": 32,
+        "chain": [
+          [
+            23,
+            5
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            23,
+            6
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            24,
+            3
+          ],
+          [
+            24,
+            13
+          ],
+          [
+            24,
+            4
+          ],
+          [
+            24,
+            14
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            24,
+            16
+          ],
+          [
+            24,
+            7
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            24,
+            8
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            24,
+            9
+          ],
+          [
+            25,
+            0
+          ],
+          [
+            25,
+            10
+          ],
+          [
+            25,
+            1
+          ],
+          [
+            25,
+            11
+          ]
+        ],
+        "last_link": [
+          0,
+          248
+        ],
+        "final_payload_bytes": 247,
+        "bytes": 8121,
+        "sha256": "35288d11206f324a78c5aade3c453bdcd871237cedbf241a838cc6c29cd170d1",
+        "matches_manifest_and_source": true,
+        "krill_filename_hash_hex": "75d9",
+        "independent_extraction": "analysis\\release-disk\\release\\04-TITLEN.prg"
+      },
+      {
+        "name": "A",
+        "name_petscii_hex": "41a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          5
+        ],
+        "directory_blocks": 1,
+        "chain": [
+          [
+            25,
+            2
+          ]
+        ],
+        "last_link": [
+          0,
+          169
+        ],
+        "final_payload_bytes": 168,
+        "bytes": 168,
+        "sha256": "d39ebb0a6cb62724ae8a2a8174c23213e16a05a5c48436a3fc30b4f9e9e380c0",
+        "matches_manifest_and_source": true,
+        "krill_filename_hash_hex": "4443",
+        "independent_extraction": "analysis\\release-disk\\release\\05-A.prg"
+      },
+      {
+        "name": "W",
+        "name_petscii_hex": "57a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          6
+        ],
+        "directory_blocks": 2,
+        "chain": [
+          [
+            25,
+            3
+          ],
+          [
+            25,
+            13
+          ]
+        ],
+        "last_link": [
+          0,
+          6
+        ],
+        "final_payload_bytes": 5,
+        "bytes": 259,
+        "sha256": "c491bda0a7aa5f0db508f95b7f32b4aa8c214eba29660027498f262e60463d0c",
+        "matches_manifest_and_source": true,
+        "krill_filename_hash_hex": "5a59",
+        "independent_extraction": "analysis\\release-disk\\release\\06-W.prg"
+      },
+      {
+        "name": "B",
+        "name_petscii_hex": "42a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          7
+        ],
+        "directory_blocks": 1,
+        "chain": [
+          [
+            25,
+            4
+          ]
+        ],
+        "last_link": [
+          0,
+          169
+        ],
+        "final_payload_bytes": 168,
+        "bytes": 168,
+        "sha256": "dd74b1d014c008be3c1d2a8d34b944341f9dbf1246c2e31797e7860ed8de6541",
+        "matches_manifest_and_source": true,
+        "krill_filename_hash_hex": "4544",
+        "independent_extraction": "analysis\\release-disk\\release\\07-B.prg"
+      },
+      {
+        "name": "C",
+        "name_petscii_hex": "43a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          4,
+          0
+        ],
+        "directory_blocks": 1,
+        "chain": [
+          [
+            25,
+            5
+          ]
+        ],
+        "last_link": [
+          0,
+          169
+        ],
+        "final_payload_bytes": 168,
+        "bytes": 168,
+        "sha256": "3dfa8f1187e863f8a70aa44b513ee8bf19036bd9c0fa77fe1e8a879dfae3e1fe",
+        "matches_manifest_and_source": true,
+        "krill_filename_hash_hex": "4645",
+        "independent_extraction": "analysis\\release-disk\\release\\08-C.prg"
+      }
+    ]
+  },
+  "original_independent_extraction": {
+    "directory_chain": [
+      [
+        18,
+        1
+      ]
+    ],
+    "files": [
+      {
+        "name": "TIE-BREAK",
+        "name_petscii_hex": "5449452d425245414ba0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          0
+        ],
+        "directory_blocks": 9,
+        "chain": [
+          [
+            17,
+            0
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            17,
+            2
+          ],
+          [
+            17,
+            13
+          ],
+          [
+            17,
+            3
+          ],
+          [
+            17,
+            14
+          ],
+          [
+            17,
+            4
+          ]
+        ],
+        "last_link": [
+          0,
+          123
+        ],
+        "final_payload_bytes": 122,
+        "bytes": 2154,
+        "sha256": "d914c65ecab2e196d7bcb1092b33dd6c062f33667aeafd764ab0772b56d92310",
+        "independent_extraction": "analysis\\release-disk\\original\\00-TIE-BREAK.prg"
+      },
+      {
+        "name": "TD",
+        "name_petscii_hex": "5444a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          1
+        ],
+        "directory_blocks": 70,
+        "chain": [
+          [
+            17,
+            5
+          ],
+          [
+            17,
+            16
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            17,
+            17
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            17,
+            19
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            17,
+            20
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            17,
+            15
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            16,
+            15
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            16,
+            18
+          ],
+          [
+            16,
+            8
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            16,
+            9
+          ],
+          [
+            16,
+            20
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            16,
+            0
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            16,
+            1
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            16,
+            2
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            16,
+            3
+          ],
+          [
+            16,
+            14
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            15,
+            14
+          ],
+          [
+            15,
+            4
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            15,
+            5
+          ],
+          [
+            15,
+            16
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            15,
+            17
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            15,
+            19
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            15,
+            20
+          ],
+          [
+            15,
+            10
+          ],
+          [
+            15,
+            0
+          ],
+          [
+            15,
+            11
+          ],
+          [
+            15,
+            1
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            15,
+            2
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            14,
+            2
+          ],
+          [
+            14,
+            13
+          ],
+          [
+            14,
+            3
+          ],
+          [
+            14,
+            14
+          ],
+          [
+            14,
+            4
+          ],
+          [
+            14,
+            15
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            14,
+            16
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            14,
+            17
+          ],
+          [
+            14,
+            7
+          ],
+          [
+            14,
+            18
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            14,
+            19
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            14,
+            20
+          ]
+        ],
+        "last_link": [
+          0,
+          93
+        ],
+        "final_payload_bytes": 92,
+        "bytes": 17618,
+        "sha256": "68cde9f1cd28b82fa09c03e60e2fd300f7216bf1ef8581ffbf6ad382ff098e49",
+        "independent_extraction": "analysis\\release-disk\\original\\01-TD.prg"
+      },
+      {
+        "name": "GA",
+        "name_petscii_hex": "4741a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          2
+        ],
+        "directory_blocks": 102,
+        "chain": [
+          [
+            19,
+            0
+          ],
+          [
+            19,
+            10
+          ],
+          [
+            19,
+            1
+          ],
+          [
+            19,
+            11
+          ],
+          [
+            19,
+            2
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            19,
+            4
+          ],
+          [
+            19,
+            14
+          ],
+          [
+            19,
+            5
+          ],
+          [
+            19,
+            15
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            19,
+            7
+          ],
+          [
+            19,
+            17
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            19,
+            18
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            20,
+            10
+          ],
+          [
+            20,
+            1
+          ],
+          [
+            20,
+            11
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            20,
+            13
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            20,
+            5
+          ],
+          [
+            20,
+            15
+          ],
+          [
+            20,
+            6
+          ],
+          [
+            20,
+            16
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            20,
+            17
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            20,
+            18
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            21,
+            0
+          ],
+          [
+            21,
+            10
+          ],
+          [
+            21,
+            1
+          ],
+          [
+            21,
+            11
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            21,
+            12
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            21,
+            13
+          ],
+          [
+            21,
+            4
+          ],
+          [
+            21,
+            14
+          ],
+          [
+            21,
+            5
+          ],
+          [
+            21,
+            15
+          ],
+          [
+            21,
+            6
+          ],
+          [
+            21,
+            16
+          ],
+          [
+            21,
+            7
+          ],
+          [
+            21,
+            17
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            21,
+            18
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            22,
+            0
+          ],
+          [
+            22,
+            10
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            22,
+            2
+          ],
+          [
+            22,
+            12
+          ],
+          [
+            22,
+            3
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            22,
+            4
+          ],
+          [
+            22,
+            14
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            22,
+            15
+          ],
+          [
+            22,
+            6
+          ],
+          [
+            22,
+            16
+          ],
+          [
+            22,
+            7
+          ],
+          [
+            22,
+            17
+          ],
+          [
+            22,
+            8
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            22,
+            9
+          ],
+          [
+            23,
+            0
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            23,
+            11
+          ],
+          [
+            23,
+            2
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            23,
+            3
+          ],
+          [
+            23,
+            13
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            23,
+            14
+          ],
+          [
+            23,
+            5
+          ],
+          [
+            23,
+            15
+          ],
+          [
+            23,
+            6
+          ],
+          [
+            23,
+            16
+          ],
+          [
+            23,
+            7
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            23,
+            8
+          ],
+          [
+            23,
+            18
+          ],
+          [
+            23,
+            9
+          ],
+          [
+            24,
+            0
+          ],
+          [
+            24,
+            10
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            24,
+            2
+          ],
+          [
+            24,
+            12
+          ],
+          [
+            24,
+            3
+          ]
+        ],
+        "last_link": [
+          0,
+          205
+        ],
+        "final_payload_bytes": 204,
+        "bytes": 25858,
+        "sha256": "4b770e41804038485fd5358dabb253d2237b858f8165745af3a5c5ae23b84686",
+        "independent_extraction": "analysis\\release-disk\\original\\02-GA.prg"
+      },
+      {
+        "name": "GB",
+        "name_petscii_hex": "4742a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          3
+        ],
+        "directory_blocks": 97,
+        "chain": [
+          [
+            14,
+            0
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            14,
+            1
+          ],
+          [
+            14,
+            12
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            13,
+            0
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            13,
+            1
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            13,
+            3
+          ],
+          [
+            13,
+            14
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            13,
+            15
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            13,
+            16
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            13,
+            18
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            13,
+            19
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            12,
+            0
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            12,
+            3
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            4
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            12,
+            5
+          ],
+          [
+            12,
+            16
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            12,
+            17
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            12,
+            18
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            12,
+            19
+          ],
+          [
+            12,
+            9
+          ],
+          [
+            12,
+            20
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            11,
+            0
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            11,
+            4
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            11,
+            16
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            11,
+            17
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            11,
+            18
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            11,
+            19
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            11,
+            20
+          ],
+          [
+            11,
+            10
+          ],
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            2
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            10,
+            3
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            10,
+            16
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            10,
+            7
+          ],
+          [
+            10,
+            18
+          ],
+          [
+            10,
+            8
+          ],
+          [
+            10,
+            19
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            10,
+            10
+          ],
+          [
+            9,
+            0
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            9,
+            2
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            9,
+            14
+          ]
+        ],
+        "last_link": [
+          0,
+          179
+        ],
+        "final_payload_bytes": 178,
+        "bytes": 24562,
+        "sha256": "ec994918b46b137d49dcdca827d5f459e03d5eb06af076cf1c4945f7230a3d1f",
+        "independent_extraction": "analysis\\release-disk\\original\\03-GB.prg"
+      },
+      {
+        "name": "A",
+        "name_petscii_hex": "41a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          4
+        ],
+        "directory_blocks": 1,
+        "chain": [
+          [
+            24,
+            4
+          ]
+        ],
+        "last_link": [
+          0,
+          169
+        ],
+        "final_payload_bytes": 168,
+        "bytes": 168,
+        "sha256": "d39ebb0a6cb62724ae8a2a8174c23213e16a05a5c48436a3fc30b4f9e9e380c0",
+        "independent_extraction": "analysis\\release-disk\\original\\04-A.prg"
+      },
+      {
+        "name": "W",
+        "name_petscii_hex": "57a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          5
+        ],
+        "directory_blocks": 2,
+        "chain": [
+          [
+            24,
+            5
+          ],
+          [
+            24,
+            13
+          ]
+        ],
+        "last_link": [
+          0,
+          6
+        ],
+        "final_payload_bytes": 5,
+        "bytes": 259,
+        "sha256": "c491bda0a7aa5f0db508f95b7f32b4aa8c214eba29660027498f262e60463d0c",
+        "independent_extraction": "analysis\\release-disk\\original\\05-W.prg"
+      },
+      {
+        "name": "B",
+        "name_petscii_hex": "42a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          6
+        ],
+        "directory_blocks": 1,
+        "chain": [
+          [
+            24,
+            6
+          ]
+        ],
+        "last_link": [
+          0,
+          169
+        ],
+        "final_payload_bytes": 168,
+        "bytes": 168,
+        "sha256": "dd74b1d014c008be3c1d2a8d34b944341f9dbf1246c2e31797e7860ed8de6541",
+        "independent_extraction": "analysis\\release-disk\\original\\06-B.prg"
+      },
+      {
+        "name": "C",
+        "name_petscii_hex": "43a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+        "type_hex": "0x82",
+        "directory_position": [
+          18,
+          1,
+          7
+        ],
+        "directory_blocks": 1,
+        "chain": [
+          [
+            24,
+            7
+          ]
+        ],
+        "last_link": [
+          0,
+          169
+        ],
+        "final_payload_bytes": 168,
+        "bytes": 168,
+        "sha256": "3dfa8f1187e863f8a70aa44b513ee8bf19036bd9c0fa77fe1e8a879dfae3e1fe",
+        "independent_extraction": "analysis\\release-disk\\original\\07-C.prg"
+      }
+    ]
+  },
+  "all_read_inputs_unchanged_during_audit": true
+}

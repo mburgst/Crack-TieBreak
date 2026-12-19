@@ -1,0 +1,9 @@
+ntsc_game_tick = $09a2
+ntsc_menu_tick = $0993
+old_ntsc_tick = $0981
+ntsc_accept_tick = $0968
+trainer_hooks_end = $0968
+hook_match = $0954
+trainer_side = $0967
+hook_set = $0914
+hook_point = $0900

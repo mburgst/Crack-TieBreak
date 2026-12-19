@@ -1,0 +1,328 @@
+{
+  "method": "Native PAL VICE restores original native menu snapshot; own hooks and synthetic scoring fixtures only in private RAM. No source disk or snapshot is written.",
+  "routine_cases": [
+    {
+      "kind": "point",
+      "tie": 0,
+      "side": 0,
+      "server": 0,
+      "chosen": 1,
+      "point_counters": "0100",
+      "expected": "0100",
+      "registers": {
+        "PC": 767,
+        "A": 21,
+        "X": 0,
+        "Y": 1,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 116,
+        "LIN": 2,
+        "CYC": 17
+      }
+    },
+    {
+      "kind": "point",
+      "tie": 0,
+      "side": 1,
+      "server": 0,
+      "chosen": 1,
+      "point_counters": "0001",
+      "expected": "0001",
+      "registers": {
+        "PC": 767,
+        "A": 21,
+        "X": 1,
+        "Y": 1,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 116,
+        "LIN": 2,
+        "CYC": 18
+      }
+    },
+    {
+      "kind": "point",
+      "tie": 0,
+      "side": 1,
+      "server": 1,
+      "chosen": 2,
+      "point_counters": "0001",
+      "expected": "0001",
+      "registers": {
+        "PC": 767,
+        "A": 21,
+        "X": 1,
+        "Y": 1,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 116,
+        "LIN": 2,
+        "CYC": 18
+      }
+    },
+    {
+      "kind": "point",
+      "tie": 1,
+      "side": 0,
+      "server": 1,
+      "chosen": 1,
+      "point_counters": "0100",
+      "expected": "0100",
+      "registers": {
+        "PC": 767,
+        "A": 1,
+        "X": 0,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 52,
+        "LIN": 2,
+        "CYC": 36
+      }
+    },
+    {
+      "kind": "point",
+      "tie": 1,
+      "side": 1,
+      "server": 1,
+      "chosen": 2,
+      "point_counters": "0001",
+      "expected": "0001",
+      "registers": {
+        "PC": 767,
+        "A": 1,
+        "X": 1,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 52,
+        "LIN": 2,
+        "CYC": 37
+      }
+    },
+    {
+      "kind": "set",
+      "slot": 1,
+      "chosen": 1,
+      "actual_game_winner": 2,
+      "game_totals": "0604",
+      "expected": "0604",
+      "sets_won": "0100",
+      "registers": {
+        "PC": 767,
+        "A": 0,
+        "X": 2,
+        "Y": 2,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 180,
+        "LIN": 5,
+        "CYC": 55
+      }
+    },
+    {
+      "kind": "set",
+      "slot": 1,
+      "chosen": 2,
+      "actual_game_winner": 1,
+      "game_totals": "0406",
+      "expected": "0406",
+      "sets_won": "0001",
+      "registers": {
+        "PC": 767,
+        "A": 1,
+        "X": 2,
+        "Y": 2,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 180,
+        "LIN": 5,
+        "CYC": 50
+      }
+    },
+    {
+      "kind": "set",
+      "slot": 3,
+      "chosen": 1,
+      "actual_game_winner": 2,
+      "game_totals": "0604",
+      "expected": "0604",
+      "sets_won": "0201",
+      "registers": {
+        "PC": 767,
+        "A": 0,
+        "X": 4,
+        "Y": 6,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 55,
+        "LIN": 7,
+        "CYC": 21
+      }
+    },
+    {
+      "kind": "set",
+      "slot": 5,
+      "chosen": 2,
+      "actual_game_winner": 1,
+      "game_totals": "0406",
+      "expected": "0406",
+      "sets_won": "0203",
+      "registers": {
+        "PC": 767,
+        "A": 0,
+        "X": 6,
+        "Y": 10,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 55,
+        "LIN": 8,
+        "CYC": 32
+      }
+    },
+    {
+      "kind": "match_length",
+      "option": 0,
+      "sets_to_win": 2,
+      "expected": 2,
+      "registers": {
+        "PC": 767,
+        "A": 0,
+        "X": 255,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 245,
+        "LIN": 3,
+        "CYC": 29
+      }
+    },
+    {
+      "kind": "match_length",
+      "option": 1,
+      "sets_to_win": 1,
+      "expected": 1,
+      "registers": {
+        "PC": 767,
+        "A": 0,
+        "X": 255,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 245,
+        "LIN": 3,
+        "CYC": 35
+      }
+    },
+    {
+      "kind": "match_length",
+      "option": 2,
+      "sets_to_win": 2,
+      "expected": 2,
+      "registers": {
+        "PC": 767,
+        "A": 0,
+        "X": 255,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 245,
+        "LIN": 3,
+        "CYC": 35
+      }
+    },
+    {
+      "kind": "match_length",
+      "option": 3,
+      "sets_to_win": 3,
+      "expected": 3,
+      "registers": {
+        "PC": 767,
+        "A": 0,
+        "X": 255,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 245,
+        "LIN": 3,
+        "CYC": 35
+      }
+    },
+    {
+      "kind": "match_length",
+      "option": 4,
+      "sets_to_win": 2,
+      "expected": 2,
+      "registers": {
+        "PC": 767,
+        "A": 0,
+        "X": 255,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 245,
+        "LIN": 3,
+        "CYC": 33
+      }
+    },
+    {
+      "kind": "match_length",
+      "option": 6,
+      "sets_to_win": 2,
+      "expected": 2,
+      "registers": {
+        "PC": 767,
+        "A": 0,
+        "X": 255,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 245,
+        "LIN": 3,
+        "CYC": 33
+      }
+    }
+  ],
+  "passed": true,
+  "closure": {
+    "owned_pid": 33340,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  },
+  "original_snapshot_unchanged": true,
+  "scope": "15 synthetic native scoring fixtures pass. Later legacy joystick helper attempt did not qualify navigation or gameplay; its images are excluded.",
+  "unqualified_input_attempt": {
+    "input": "Joystick port 1: DOWN, DOWN, FIRE; original code only",
+    "registers": {
+      "PC": 10156,
+      "A": 31,
+      "X": 0,
+      "Y": 0,
+      "SP": 253,
+      "00": 47,
+      "01": 53,
+      "FL": 97,
+      "LIN": 289,
+      "CYC": 47
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "project_archive": "TieBreak-OurVersion-v01-project.zip",
+  "project_archive_sha256": "c4c395b6c0cfc253d70ba9ef9ac07eddea274a25c00d4171bfc8032f1847eb35",
+  "rebuild_directory": "C:\\C64\\Source\\Crack_Tie_Break\\build\\package-rebuild-check-01\\TieBreak-OurVersion-v01-project",
+  "rebuilt_disk_sha256": "3bff4b2d48c949ffccf0e9f36fba20734044c78c668a0339fb9d8bb1e40d43ae",
+  "release_disk_sha256": "3bff4b2d48c949ffccf0e9f36fba20734044c78c668a0339fb9d8bb1e40d43ae",
+  "byte_identical": true,
+  "independent_rebuilt_disk_audit_passed": true,
+  "scene_reference_payloads_included": false
+}

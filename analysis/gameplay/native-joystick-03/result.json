@@ -1,0 +1,231 @@
+{
+  "snapshot": "C:\\C64\\Source\\Crack_Tie_Break\\analysis\\native\\our-v01-pal8-02\\game-menu.vsf",
+  "protocol_primary": "https://raw.githubusercontent.com/VICE-Team/svn-mirror/main/vice/src/monitor/monitor_binary.c",
+  "steps": [
+    {
+      "label": "before",
+      "registers": {
+        "PC": 38731,
+        "A": 31,
+        "X": 0,
+        "Y": 10,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 37,
+        "LIN": 0,
+        "CYC": 14
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "0008000000002400080000"
+    },
+    {
+      "label": "step-01",
+      "registers": {
+        "PC": 38731,
+        "A": 31,
+        "X": 0,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 103,
+        "LIN": 0,
+        "CYC": 15
+      },
+      "selection": "01",
+      "joypins": "7f1f",
+      "mode": "0008000000002400080000"
+    },
+    {
+      "label": "step-02",
+      "registers": {
+        "PC": 38731,
+        "A": 1,
+        "X": 0,
+        "Y": 0,
+        "SP": 250,
+        "00": 47,
+        "01": 53,
+        "FL": 101,
+        "LIN": 0,
+        "CYC": 14
+      },
+      "selection": "02",
+      "joypins": "7f1f",
+      "mode": "0008000000002400080000"
+    },
+    {
+      "label": "step-03",
+      "registers": {
+        "PC": 38731,
+        "A": 31,
+        "X": 5,
+        "Y": 0,
+        "SP": 246,
+        "00": 47,
+        "01": 53,
+        "FL": 101,
+        "LIN": 0,
+        "CYC": 17
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "0008000000002400080000"
+    },
+    {
+      "label": "step-04",
+      "registers": {
+        "PC": 38731,
+        "A": 31,
+        "X": 3,
+        "Y": 0,
+        "SP": 248,
+        "00": 47,
+        "01": 53,
+        "FL": 101,
+        "LIN": 0,
+        "CYC": 15
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "0208000000002400080000"
+    },
+    {
+      "label": "step-05",
+      "registers": {
+        "PC": 38731,
+        "A": 31,
+        "X": 5,
+        "Y": 0,
+        "SP": 248,
+        "00": 47,
+        "01": 53,
+        "FL": 103,
+        "LIN": 0,
+        "CYC": 15
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "02ff000000002400080000"
+    },
+    {
+      "label": "step-06",
+      "registers": {
+        "PC": 38731,
+        "A": 31,
+        "X": 35,
+        "Y": 0,
+        "SP": 248,
+        "00": 47,
+        "01": 53,
+        "FL": 39,
+        "LIN": 0,
+        "CYC": 16
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "02ff000000002400080000"
+    },
+    {
+      "label": "step-07",
+      "registers": {
+        "PC": 38731,
+        "A": 31,
+        "X": 3,
+        "Y": 0,
+        "SP": 248,
+        "00": 47,
+        "01": 53,
+        "FL": 101,
+        "LIN": 0,
+        "CYC": 14
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "02ff000000002400080000"
+    },
+    {
+      "label": "step-08",
+      "registers": {
+        "PC": 10151,
+        "A": 1,
+        "X": 5,
+        "Y": 0,
+        "SP": 251,
+        "00": 47,
+        "01": 53,
+        "FL": 97,
+        "LIN": 0,
+        "CYC": 7
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "02ffff0000002400080000"
+    },
+    {
+      "label": "step-09",
+      "registers": {
+        "PC": 38731,
+        "A": 1,
+        "X": 35,
+        "Y": 0,
+        "SP": 248,
+        "00": 47,
+        "01": 53,
+        "FL": 37,
+        "LIN": 0,
+        "CYC": 14
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "02ffff0000000000080000"
+    },
+    {
+      "label": "step-10",
+      "registers": {
+        "PC": 10125,
+        "A": 31,
+        "X": 0,
+        "Y": 0,
+        "SP": 251,
+        "00": 47,
+        "01": 53,
+        "FL": 99,
+        "LIN": 0,
+        "CYC": 8
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "02ffff0000000000080000"
+    },
+    {
+      "label": "step-11",
+      "registers": {
+        "PC": 10125,
+        "A": 31,
+        "X": 31,
+        "Y": 0,
+        "SP": 249,
+        "00": 47,
+        "01": 53,
+        "FL": 35,
+        "LIN": 0,
+        "CYC": 7
+      },
+      "selection": "00",
+      "joypins": "7f1f",
+      "mode": "02ffff0000000000080002"
+    }
+  ],
+  "method": "JoyPort1Device=37 I/O simulation; $a2 zero-based port0, active-low pins. +warp launch for rendered frames.",
+  "closure": {
+    "owned_pid": 12612,
+    "quit_attempted": true,
+    "kill_used": false,
+    "returncode": 0,
+    "process_closed": true,
+    "quit_acknowledged": true
+  }
+}

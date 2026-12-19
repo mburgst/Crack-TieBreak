@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-25",
+  "notice_files": 17,
+  "all_notice_hashes_match": true,
+  "pristine_modified": false,
+  "compiler_notices_from_bundled_html": true,
+  "actual_bitfire_notice_url": "https://github.com/bboxy/bitfire/blob/master/LICENSE",
+  "checks": [
+    {
+      "file": "cc65/ca65-COPYRIGHT.html",
+      "matches": true
+    },
+    {
+      "file": "cc65/ca65-COPYRIGHT.txt",
+      "matches": true
+    },
+    {
+      "file": "cc65/ld65-COPYRIGHT.html",
+      "matches": true
+    },
+    {
+      "file": "cc65/ld65-COPYRIGHT.txt",
+      "matches": true
+    },
+    {
+      "file": "cc65/PROVENANCE.md",
+      "matches": true
+    },
+    {
+      "file": "Krill-v194-README.txt",
+      "matches": true
+    },
+    {
+      "file": "Dali-v0.3-C-source-header.txt",
+      "matches": true
+    },
+    {
+      "file": "Dali-v0.3-SFX-LICENSE.txt",
+      "matches": true
+    },
+    {
+      "file": "salvador/LICENSE",
+      "matches": true
+    },
+    {
+      "file": "salvador/LICENSE.zlib.md",
+      "matches": true
+    },
+    {
+      "file": "salvador/LICENSE.cc0.md",
+      "matches": true
+    },
+    {
+      "file": "libdivsufsort/LICENSE",
+      "matches": true
+    },
+    {
+      "file": "libdivsufsort/COPYRIGHT-header.txt",
+      "matches": true
+    },
+    {
+      "file": "salvador/matchfinder-COPYRIGHT-header.txt",
+      "matches": true
+    },
+    {
+      "file": "Dali-Windows-portability-shim.h",
+      "matches": true
+    },
+    {
+      "file": "Bitfire-LICENSE.txt",
+      "matches": true
+    },
+    {
+      "file": "official-bitfire-web-receipts.json",
+      "matches": true
+    }
+  ]
+}

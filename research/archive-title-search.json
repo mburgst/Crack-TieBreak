@@ -1,0 +1,106 @@
+{
+  "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Tie+Break%22+OR+Tiebreak+OR+%22Tie-Break%22%29+AND+mediatype%3Asoftware&fl%5B%5D=identifier&fl%5B%5D=title&rows=100&output=json",
+  "query": "title:(\"Tie Break\" OR Tiebreak OR \"Tie-Break\") AND mediatype:software",
+  "response": {
+    "numFound": 24,
+    "start": 0,
+    "docs": [
+      {
+        "identifier": "Tie-Break_1990-04-08_Starbyte_DE_en_cr_Milkyway_Sick_Messiahs_a2",
+        "title": "Tie Break (1990 04 08)(Starbyte)(DE)(en)[cr Milkyway & Sick Messiahs][a2]"
+      },
+      {
+        "identifier": "adidas-championship-tie-break_202205",
+        "title": "Adidas Championship Tie Break"
+      },
+      {
+        "identifier": "zx_Adidas_Championship_Tie_Break_1990_Ocean",
+        "title": "Adidas Championship Tie-Break"
+      },
+      {
+        "identifier": "zx_Adidas_Championship_Tie_Break_1990_Ocean_a",
+        "title": "Adidas Championship Tie-Break [a]"
+      },
+      {
+        "identifier": "msdos_Tie_Break_Tenis_98_1998",
+        "title": "Tie Break Tenis 98"
+      },
+      {
+        "identifier": "zx_Adidas_Championship_Tie_Break_1990_Ocean_a2",
+        "title": "Adidas Championship Tie-Break [a2]"
+      },
+      {
+        "identifier": "Tie_Break_1990_Starbyte_Software_cr_MHI",
+        "title": "Tie Break (1990)(Starbyte Software)[cr MHI]"
+      },
+      {
+        "identifier": "Tie_Break_Tennis_98_1998_PT",
+        "title": "Tie Break Tennis 98 (1998) (PT)"
+      },
+      {
+        "identifier": "Tie_Break_1985_Sprites_fr",
+        "title": "Tie Break (1985)(Sprites)(fr)"
+      },
+      {
+        "identifier": "Tie_Break_Zak_2_1990_Paramount",
+        "title": "Tie Break Zak 2 (1990)(Paramount)"
+      },
+      {
+        "identifier": "Tie_Break_Zak_1_1990_Paramount",
+        "title": "Tie Break Zak 1 (1990)(Paramount)"
+      },
+      {
+        "identifier": "uta_Adidas_Championship_Tie_Break_1990_Ocean_Software_Ltd_2244",
+        "title": "Adidas Championship Tie Break (1990 Ocean Software Ltd) [2244]"
+      },
+      {
+        "identifier": "msdos_Tie_Break_1991",
+        "title": "Tie Break"
+      },
+      {
+        "identifier": "Tie-Break_1990-04-08_Starbyte_DE_en_cr_Milkyway_Sick_Messiahs",
+        "title": "Tie Break (1990 04 08)(Starbyte)(DE)(en)[cr Milkyway & Sick Messiahs]"
+      },
+      {
+        "identifier": "Tie-Break_1990-04-08_Starbyte_DE_en_cr_Milkyway_Sick_Messiahs_h_SCX",
+        "title": "Tie Break (1990 04 08)(Starbyte)(DE)(en)[cr Milkyway & Sick Messiahs][h SCX]"
+      },
+      {
+        "identifier": "Tie-Break_1990-04-08_Starbyte_DE_en_cr_Milkyway_Sick_Messiahs_h_TFS",
+        "title": "Tie Break (1990 04 08)(Starbyte)(DE)(en)[cr Milkyway & Sick Messiahs][h TFS]"
+      },
+      {
+        "identifier": "d64_adidas_Championship_Tie_Break_1990_Starbyte_Software",
+        "title": "adidas Championship Tie Break"
+      },
+      {
+        "identifier": "d64_Tie_Break_1990_Starbyte_Software",
+        "title": "Tie Break"
+      },
+      {
+        "identifier": "Tie-Break_1990-04-08_Starbyte_DE_en_cr_Milkyway_Sick_Messiahs_h_Eroll_F",
+        "title": "Tie Break (1990 04 08)(Starbyte)(DE)(en)[cr Milkyway & Sick Messiahs][h Eroll F]"
+      },
+      {
+        "identifier": "Adidas_Championship_Tie-Break_1990_Ocean_Software_cr_XOR_t_XOR",
+        "title": "Adidas Championship Tie Break (1990)(Ocean Software)[cr XOR][t XOR]"
+      },
+      {
+        "identifier": "tie-break_1990",
+        "title": "Tie-break"
+      },
+      {
+        "identifier": "Tie-Break_1990-04-08_Starbyte_DE_en_cr_Milkyway_Sick_Messiahs_JVA",
+        "title": "Tie Break (1990 04 08)(Starbyte)(DE)(en)[cr Milkyway & Sick Messiahs JVA]"
+      },
+      {
+        "identifier": "tie-break-1995",
+        "title": "Tie Break (1991) PC Game"
+      },
+      {
+        "identifier": "tiebreak",
+        "title": "Tie Break (redump)"
+      }
+    ]
+  }
+}

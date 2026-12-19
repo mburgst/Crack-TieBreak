@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "project_archive_sha256": "77e57bf30c77d1d47e1d19cf73c7a8a13fa115f20b5290a7b2074ff585f7c723",
+  "project_archive": "release\\onefile-v02\\TieBreak-OurVersion-v02-onefile-project.zip",
+  "extracted_project": "build\\onefile-package-rebuild-02\\TieBreak-OurVersion-v02-onefile-project",
+  "artifacts": [
+    {
+      "filename": "TieBreak-OurVersion-v02-onefile.prg",
+      "sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+      "byte_identical": true
+    },
+    {
+      "filename": "TieBreak-OurVersion-v02-onefile.d64",
+      "sha256": "0a0cbf034a78b481554faa1d95507a7bcf37c0a68960227a96977c044502f268",
+      "byte_identical": true
+    }
+  ],
+  "independent_rebuilt_disk_audit_passed": true,
+  "commands": [
+    {
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tools/build_onefile.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"prg\": {\n    \"path\": \"build\\\\onefile-v02\\\\TieBreak-OurVersion-v02-onefile.prg\",\n    \"bytes\": 38049,\n    \"sha256\": \"7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678\",\n    \"load_address\": 2049,\n    \"end_exclusive\": 40096\n  },\n  \"sizes\": {\n    \"CORE_PACKED_ADDRESS\": 31508,\n    \"CORE_PACKED_BYTES\": 21724,\n    \"TITLE_PACKED_BYTES\": 8123,\n    \"TITLE_BACKGROUND\": 0,\n    \"DECODER_BYTES\": 291,\n    \"RUNTIME_BYTES\": 477,\n    \"DALI_MEMORY_UNPACK\": 1024,\n    \"DALI_MEMORY_UNPACK_INPLACE\": 1028,\n    \"FINAL_BYTES\": 511,\n    \"ENGINE_BYTES\": 1886\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Programme\\Python\\Python39\\python.exe",
+        "tests/audit_onefile.py"
+      ],
+      "returncode": 0,
+      "stdout": "{\n  \"passed\": true,\n  \"prg_sha256\": \"7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678\",\n  \"one_program_only\": true,\n  \"directory_name\": \"TIE BREAK\",\n  \"byte_exact_extraction\": true\n}\n",
+      "stderr": ""
+    }
+  ]
+}

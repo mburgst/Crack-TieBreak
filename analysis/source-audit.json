@@ -1,0 +1,146 @@
+{
+  "qualification": "user_authorized_unqualified_PAL_base_selected",
+  "this_audit_does_not_authenticate_the_PAL_candidate": true,
+  "inputs": {
+    "ntsc_g64": {
+      "path": "original_candidates/cpp_digitek_original/tie_break[digitek_1990](!).g64",
+      "bytes": 278234,
+      "sha256": "ebec61d6128c313a62a13d2751f01a44d420053de0a64dd631195ae8a8b90743",
+      "unchanged": true
+    },
+    "ntsc_nbz": {
+      "path": "original_candidates/cpp_digitek_original/tie_break[digitek_1990](!).nbz",
+      "bytes": 53507,
+      "sha256": "c61614fb3359d1337ea996f4ef71c7c6f69ff45ba26d104e7d34969086744874",
+      "unchanged": true
+    },
+    "pal_candidate": {
+      "path": "original_candidates/pal_ocean_c64games/unmodified/Adidas_Championship_Tie-Break.g64",
+      "bytes": 333744,
+      "sha256": "164ae4e6d2fa0d216275dd50a44f498db2bea4e368ecbf047f7e4982bd037d26",
+      "unchanged": true
+    },
+    "pal_nib_candidate": {
+      "path": "original_candidates/nib_scenebase_sb169138/sb169138.nib",
+      "bytes": 336128,
+      "sha256": "15fa4a3b6d9654b130eb05f376c8f1186d81dd4bdb1b51ed2eb21b85dd53fec2",
+      "unchanged": true
+    }
+  },
+  "native_sessions": [
+    {
+      "receipt": "analysis\\native\\digitek-ntsc-01\\boot.json",
+      "closure": {
+        "owned_pid": 56724,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 4294967295,
+        "process_closed": true,
+        "quit_error": "ConnectionResetError(10054, 'Eine vorhandene Verbindung wurde vom Remotehost geschlossen', None, 10054, None)"
+      },
+      "original_unchanged": true,
+      "successful_process_closure": false,
+      "game_or_protection_qualification_claim": false
+    },
+    {
+      "receipt": "analysis\\native\\digitek-ntsc-02\\boot.json",
+      "closure": {
+        "owned_pid": 25868,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      },
+      "original_unchanged": true,
+      "successful_process_closure": true,
+      "game_or_protection_qualification_claim": false
+    },
+    {
+      "receipt": "analysis\\native\\digitek-original-d64-01\\boot.json",
+      "closure": {
+        "owned_pid": 13432,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      },
+      "original_unchanged": true,
+      "successful_process_closure": true,
+      "game_or_protection_qualification_claim": false
+    },
+    {
+      "receipt": "analysis\\native\\pal-ocean-original-01\\boot.json",
+      "closure": {
+        "owned_pid": 58112,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      },
+      "original_unchanged": true,
+      "successful_process_closure": true,
+      "game_or_protection_qualification_claim": false
+    },
+    {
+      "receipt": "analysis\\native\\pal-ocean-original-02\\boot.json",
+      "closure": {
+        "owned_pid": 72640,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      },
+      "original_unchanged": true,
+      "successful_process_closure": true,
+      "game_or_protection_qualification_claim": false
+    },
+    {
+      "receipt": "analysis\\native\\pal-handoff-01\\capture.json",
+      "closure": {
+        "owned_pid": 58196,
+        "quit_attempted": true,
+        "kill_used": false,
+        "returncode": 0,
+        "process_closed": true,
+        "quit_acknowledged": true
+      },
+      "original_unchanged": true,
+      "successful_process_closure": true,
+      "game_or_protection_qualification_claim": false
+    }
+  ],
+  "cpp-digitek": {
+    "valid_standard_sectors": 683,
+    "extracted_files": 8,
+    "decoder_report": "analysis\\disk\\cpp-digitek\\decode-report.json",
+    "independent_check": "analysis\\disk\\cpp-digitek\\independent-extraction-check.json"
+  },
+  "pal-ocean": {
+    "valid_standard_sectors": 683,
+    "extracted_files": 8,
+    "decoder_report": "analysis\\disk\\pal-ocean\\decode-report.json",
+    "independent_check": "analysis\\disk\\pal-ocean\\independent-extraction-check.json"
+  },
+  "scenebase-sb169138": {
+    "valid_standard_sectors": 683,
+    "extracted_files": 12,
+    "verbatim_raw_track_samples": 41,
+    "main_program_files_equal_previous_candidate": true,
+    "decoder_report": "analysis\\disk\\scenebase-sb169138\\decode-report.json",
+    "independent_check": "analysis\\disk\\scenebase-sb169138\\independent-extraction-check.json",
+    "qualification": "not_qualified_for_intact_original_protection",
+    "native_playback_qualified": false
+  },
+  "pal_track_36": {
+    "bytes": 6250,
+    "histogram": {
+      "55": 6249,
+      "ff": 1
+    },
+    "decision": "documented_RADWAR_signature_not_demonstrated"
+  }
+}

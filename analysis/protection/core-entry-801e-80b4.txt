@@ -1,0 +1,65 @@
+801e 78       SEI
+801f a200     LDX #$00
+8021 a900     LDA #$00
+8023 9d0001   STA $0100,X
+8026 ca       DEX
+8027 d0fa     BNE $8023
+8029 a2ff     LDX #$ff
+802b 9a       TXS
+802c a936     LDA #$36
+802e 8501     STA $01
+8030 2031c5   JSR $c531
+8033 a900     LDA #$00
+8035 8d20d0   STA $d020
+8038 20e7ff   JSR $ffe7
+803b 2084ff   JSR $ff84
+803e 208aff   JSR $ff8a
+8041 78       SEI
+8042 a936     LDA #$36
+8044 8501     STA $01
+8046 a91f     LDA #$1f
+8048 8d0ddc   STA $dc0d
+804b ad0ddc   LDA $dc0d
+804e a91f     LDA #$1f
+8050 8d0ddd   STA $dd0d
+8053 ad0ddd   LDA $dd0d
+8056 a900     LDA #$00
+8058 859d     STA $9d
+805a a200     LDX #$00
+805c bd0040   LDA $4000,X
+805f 9d0004   STA $0400,X
+8062 bd0041   LDA $4100,X
+8065 9d0005   STA $0500,X
+8068 bd0042   LDA $4200,X
+806b 9d0006   STA $0600,X
+806e e8       INX
+806f d0eb     BNE $805c
+8071 a9b3     LDA #$b3
+8073 8dfaff   STA $fffa
+8076 a980     LDA #$80
+8078 8dfbff   STA $fffb
+807b a935     LDA #$35
+807d 8501     STA $01
+807f 200697   JSR $9706
+8082 20e496   JSR $96e4
+8085 a970     LDA #$70
+8087 85cc     STA $cc
+8089 a98e     LDA #$8e
+808b 85cd     STA $cd
+808d 208e26   JSR $268e
+8090 a9c0     LDA #$c0
+8092 85cc     STA $cc
+8094 a98e     LDA #$8e
+8096 85cd     STA $cd
+8098 203a27   JSR $273a
+809b d006     BNE $80a3
+809d 20b580   JSR $80b5
+80a0 4c8280   JMP $8082
+80a3 c901     CMP #$01
+80a5 d006     BNE $80ad
+80a7 20f885   JSR $85f8
+80aa 4c8280   JMP $8082
+80ad 20458d   JSR $8d45
+80b0 4c8280   JMP $8082
+80b3 40       RTI
+80b4 00       BRK

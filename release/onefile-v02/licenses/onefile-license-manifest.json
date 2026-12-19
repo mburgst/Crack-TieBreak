@@ -1,0 +1,118 @@
+{
+  "date": "2026-10-26",
+  "scope": "Unchanged v01 tool notices plus the v02 memory decoder",
+  "upstream_notices_preserved": true,
+  "legacy_manifest_sha256": "19587f600dadd9f2d6b775cd82d5c84c003d5cebc77c9d81d540d2f63c09702c",
+  "notices": [
+    {
+      "file": "Bitfire-LICENSE.txt",
+      "bytes": 1523,
+      "sha256": "19d5945fc19ea0f3c33e6863b3842f1460f6d0bf97c349b4145ac84992e510e5"
+    },
+    {
+      "file": "cc65/ca65-COPYRIGHT.html",
+      "bytes": 1095,
+      "sha256": "cdb3682208eaa41ebe62b3c7dfbc292a526aaf74704b5979a736303e6ebed93f"
+    },
+    {
+      "file": "cc65/ca65-COPYRIGHT.txt",
+      "bytes": 978,
+      "sha256": "b4bac67777ba229aee51afb5356de63796dfbeb2d631edf143ba7f31b1be6d16"
+    },
+    {
+      "file": "cc65/ld65-COPYRIGHT.html",
+      "bytes": 1092,
+      "sha256": "50f40d6329c2ca4dcd9b7cd02d2460eae56f811547288ac37ef365002e951a40"
+    },
+    {
+      "file": "cc65/ld65-COPYRIGHT.txt",
+      "bytes": 977,
+      "sha256": "b7d311eeda495e68acb03e87da4d268ab198c3184bbe84e555cae6a1e2a5aba1"
+    },
+    {
+      "file": "cc65/PROVENANCE.md",
+      "bytes": 887,
+      "sha256": "806a4d23817efbeac036df4f6a806bf14b0f8a2d5ddeefbf1305ffedea573962"
+    },
+    {
+      "file": "collect_local_notices.py",
+      "bytes": 7129,
+      "sha256": "bdbb6120a51a59cadb755377a45d80b6dfd94a79fcc509903decfbd4a900251f"
+    },
+    {
+      "file": "Dali-v0.3-C-source-header.txt",
+      "bytes": 284,
+      "sha256": "8da4d191d16fc95a8a057268c9de9d56820f0dd908476b2827988ffa55ea09b3"
+    },
+    {
+      "file": "Dali-v0.3-SFX-LICENSE.txt",
+      "bytes": 1527,
+      "sha256": "2be8a9deb0e8b16e6160fe389ef8c940a0f8026d23cb476c90aa05dc543b40fd"
+    },
+    {
+      "file": "Dali-Windows-portability-shim.h",
+      "bytes": 352,
+      "sha256": "b7542827c93dfc96abf9fbc52d705a073d65b4e514ae5ed3ed9d0f919e994a78"
+    },
+    {
+      "file": "Krill-v194-README.txt",
+      "bytes": 24380,
+      "sha256": "6e04f79e91809fcef55e5862d74071e2ffc9054102324dcf26c1a636b6ad4a7d"
+    },
+    {
+      "file": "libdivsufsort/COPYRIGHT-header.txt",
+      "bytes": 1183,
+      "sha256": "399c6f95031b29f358532696a37d3df7407a032e46ba18d895fc976fdb1aeb0b"
+    },
+    {
+      "file": "libdivsufsort/LICENSE",
+      "bytes": 1097,
+      "sha256": "29f948fde0da0929ee6ed6bf82a96114b992d54a5d906c77a42473df520da764"
+    },
+    {
+      "file": "manifest.json",
+      "bytes": 12082,
+      "sha256": "19587f600dadd9f2d6b775cd82d5c84c003d5cebc77c9d81d540d2f63c09702c"
+    },
+    {
+      "file": "NOTICE-INDEX.md",
+      "bytes": 2953,
+      "sha256": "794b2ca6f75c899f1c8cbcfb1a9b5b27ee9f76711259246a8211043e2356a043"
+    },
+    {
+      "file": "official-bitfire-web-receipts.json",
+      "bytes": 25040,
+      "sha256": "d601dc14d8891e221b49e72e6c526b6ac76aa0c68be1737ff29d4c88ff5c0e95"
+    },
+    {
+      "file": "salvador/LICENSE",
+      "bytes": 213,
+      "sha256": "c24fe6b7157ec9f3a18a7280d89efa83f08db07df527eedcaabd7c4b3a02166b"
+    },
+    {
+      "file": "salvador/LICENSE.cc0.md",
+      "bytes": 6966,
+      "sha256": "8e2c443dd9aea6fcd6c293dbf66935bd5ef502fc0ca9b466c773cf9316d5e04c"
+    },
+    {
+      "file": "salvador/LICENSE.zlib.md",
+      "bytes": 862,
+      "sha256": "1b1cfdab5da93c376de8ab3cab9dd87f40967d3096a037a7a0ed409928bd4b17"
+    },
+    {
+      "file": "salvador/matchfinder-COPYRIGHT-header.txt",
+      "bytes": 924,
+      "sha256": "d79652b6557b9f09e2fe620197a177a82daa8e6cc22d28eb8e3ab00fd90b48da"
+    },
+    {
+      "file": "validation.json",
+      "bytes": 1674,
+      "sha256": "c97b383932ed2b5f3c8f384054642a2b143bb024254bb0761ef68b48b7c3e1da"
+    },
+    {
+      "file": "Dali-memory-decoder-source.inc",
+      "bytes": 6260,
+      "sha256": "8d2ff644f3b54386399bf23c2b665e7bb2df762614ddfae354aaef35ff0fa3cc"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "source": "analysis/native/pal-handoff-01/entry-ram.bin",
+  "core_range": [2816, 53232],
+  "core_sha256": "29e1f443b51dcd7e4f599645138060923e9f80113b979dfdb9c9bd834fbab6f4",
+  "implementation": "src/release/trainer_hooks.inc",
+  "hooks": [
+    {"address": 45492, "address_hex": "b1b4", "old_hex": "ad8fb1", "new": "JSR hook_point", "option_address": 2801, "meaning": "Every point is awarded to chosen player/team; original normal/tiebreak and court-side remapping remain active."},
+    {"address": 45745, "address_hex": "b2b1", "old_hex": "ee06b3", "new": "JSR hook_set", "option_address": 2802, "meaning": "At each completed set, swap its two game totals if necessary so chosen player/team wins that set; then original set recount and match result run."},
+    {"address": 44256, "address_hex": "ace0", "old_hex": "2095b1", "new": "JSR hook_match", "option_address": 2803, "meaning": "After original match initialization, optionally set $4b to 1..3 completed sets required to win; 0 keeps original mode's default."}
+  ],
+  "device_fixes": [
+    {"address": 34160, "address_hex": "8570", "old_hex": "a208", "new_hex": "a6ba", "purpose": "World ranking LOAD SETLFS device"},
+    {"address": 34235, "address_hex": "85bb", "old_hex": "a208", "new_hex": "a6ba", "purpose": "World ranking scratch OPEN SETLFS device"},
+    {"address": 34261, "address_hex": "85d5", "old_hex": "a208", "new_hex": "a6ba", "purpose": "World ranking SAVE SETLFS device"},
+    {"address": 35979, "address_hex": "8c8b", "old_hex": "a208", "new_hex": "a6ba", "purpose": "Tournament LOAD SETLFS device"},
+    {"address": 36060, "address_hex": "8cdc", "old_hex": "a208", "new_hex": "a6ba", "purpose": "Tournament scratch OPEN SETLFS device"},
+    {"address": 36086, "address_hex": "8cf6", "old_hex": "a208", "new_hex": "a6ba", "purpose": "Tournament SAVE SETLFS device"}
+  ],
+  "limits": [
+    "Player/team numbering follows the original match result arrays; doubles uses teams 1 and 2.",
+    "$4b is sets required to win, not total sets to play. The original ten-byte set-results table supports at most five played sets; first-to-3 is the largest safe option without extending storage and renderer.",
+    "The set trainer intentionally changes the completed set's game totals, rather than making a contradictory match result while displaying a lost set.",
+    "These are new patches derived from the accepted original core. No historical crack patch bytes or implementation were used."
+  ]
+}
