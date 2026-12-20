@@ -1,0 +1,70 @@
+{
+  "status": "built; native qualification separate",
+  "loader": "Krill r194 + author 2024 drive fixes + local C64 fallback EOF fix; raw load, KERNAL fallback, 1541-compatible native drive code, uninstall before game start",
+  "settings": {
+    "LOAD_COMPD_API": 0,
+    "LOAD_RAW_API": 1,
+    "UNINSTALL_API": 1,
+    "LOAD_VIA_KERNAL_FALLBACK": 1,
+    "NTSC_COMPATIBILITY": 1,
+    "ONLY_1541_AND_COMPATIBLE": 1,
+    "LOAD_TO_API": 0,
+    "END_ADDRESS_API": 0
+  },
+  "source_d64": "release/onefile-v02/TieBreak-OurVersion-v02-onefile.d64",
+  "source_d64_sha256": "0a0cbf034a78b481554faa1d95507a7bcf37c0a68960227a96977c044502f268",
+  "onefile_sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678",
+  "onefile_range": [
+    "$0801",
+    "$9c9f"
+  ],
+  "entry": "$1000",
+  "boot": {
+    "file": "fastboot.prg",
+    "bytes": 4223,
+    "blocks": 17,
+    "sha256": "f47bd0ffa16a7dc850744a853419917efcdf2c26f7517daa8dbfb9d6584b0560",
+    "segments": {
+      "DISKIO_ZP": [
+        "$00e0",
+        "$00e7"
+      ],
+      "LOADADDR": [
+        "$07ff",
+        "$0800"
+      ],
+      "STARTUP": [
+        "$0801",
+        "$0826"
+      ],
+      "DISKIO_INSTALL": [
+        "$08fe",
+        "$15d3"
+      ],
+      "DISKIO": [
+        "$bffe",
+        "$c220"
+      ],
+      "BOOTHI": [
+        "$c221",
+        "$c2a7"
+      ]
+    }
+  },
+  "d64": {
+    "file": "TieBreak-OurVersion-v02-fastboot.d64",
+    "sha256": "c6ef08c1b42dbf0f99805bad2db39e1c4f7cc0fa4bbb596898aaf59f4c5b5cb9",
+    "files": [
+      {
+        "name": "TIE BREAK",
+        "bytes": 4223,
+        "sha256": "f47bd0ffa16a7dc850744a853419917efcdf2c26f7517daa8dbfb9d6584b0560"
+      },
+      {
+        "name": "TIE BREAK 1FILE",
+        "bytes": 38049,
+        "sha256": "7d71a09a1ecc97225a36f414d9782c9780914839ad0d81070c8016fe60b45678"
+      }
+    ]
+  }
+}

@@ -16,6 +16,15 @@ The v02 successor is a single PRG containing the original title/music, complete 
 
 Build with `python tools/build_onefile.py`, then `python tests/audit_onefile.py`. No program, title, court or level loads occur after the initial PRG load. Persistent ranking/tournament operations remain available on writable storage; V at startup selects device 8-30.
 
+## Fast-boot disk (v02 onefile, Krill)
+
+Loading the 150-block onefile with the stock KERNAL takes about 96 seconds on a real 1541. The fast-boot disk keeps the identical onefile PRG and puts a small 17-block boot file in front: it installs Krill's loader (r194 with the author's drive fixes, 1541/1570/1571 native, NTSC-safe), loads the onefile raw, uninstalls the loader so the drive is back in ROM, and jumps to the game. Drives the loader cannot handle (1581, SD2IEC, virtual devices) fall back to the KERNAL automatically. All later ranking/tournament I/O is unchanged.
+
+- [Fast-boot D64](release/fastboot-v02/TieBreak-OurVersion-v02-fastboot.d64) (`LOAD"*",8` and `RUN`, any device 8-30)
+- [Checksums](release/fastboot-v02/SHA256SUMS.txt), [qualification](release/fastboot-v02/qualification.jsonl), [build manifest](release/fastboot-v02/build-manifest.json)
+
+Build with `python tools/build_fastboot.py` (needs cc65 and cc1541 3.0), check with `python tests/qualify_fastboot.py` (headless VICE). Measured in VICE true-drive emulation: game entry after about 25 seconds instead of 95.6 on PAL 1541, NTSC 1541, 1571 and device 9 with a second drive attached. C64 RAM at game entry is byte-identical to the stock-loaded onefile and the drive CPU is back in ROM. The virtual-device fallback reaches the game in 4.4 seconds. These are emulator checks, not physical-hardware certification.
+
 ## Earlier v01 disk release
 
 A copyable normal-DOS version is built in [release](release/README.md).
