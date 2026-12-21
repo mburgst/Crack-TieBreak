@@ -16,6 +16,16 @@ The v02 successor is a single PRG containing the original title/music, complete 
 
 Build with `python tools/build_onefile.py`, then `python tests/audit_onefile.py`. No program, title, court or level loads occur after the initial PRG load. Persistent ranking/tournament operations remain available on writable storage; V at startup selects device 8-30.
 
+## Onefile v03 (new trainer menu)
+
+v03 is v02 with only the startup menu exchanged for the shared [TrainerMenuKit](../TrainerMenuKit/README.md) menu: the screen is built once and afterwards only changed lines are redrawn, with a gliding selection bar, keyboard hotkeys and joystick control in port 1 or 2. Options, guide (D), play (P) and the save device (V, 8-30) are unchanged; the detected video system is shown as a read-only line. The game, title, guide and staging bytes are byte-identical to v02 (checked by the build).
+
+- [Onefile PRG](release/onefile-v03/TieBreak-OurVersion-v03-onefile.prg)
+- [One-program D64](release/onefile-v03/TieBreak-OurVersion-v03-onefile.d64)
+- [Checksums](release/onefile-v03/SHA256SUMS.txt)
+
+Build with `python tools/build_onefile_v03.py`, then `python tests/qualify_onefile_v03.py` (headless VICE on PAL, NTSC and old NTSC: menu values, hotkeys, joystick navigation, device 9, guide and back, game start with the chosen options). Booting the D64 with `LOAD"*",8,1` and from device 9 was also checked.
+
 ## Earlier v01 disk release
 
 A copyable normal-DOS version is built in [release](release/README.md).
