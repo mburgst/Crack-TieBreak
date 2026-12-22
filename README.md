@@ -18,7 +18,7 @@ Build with `python tools/build_onefile.py`, then `python tests/audit_onefile.py`
 
 ## Onefile v03 (new trainer menu)
 
-v03 is v02 with only the startup menu exchanged for the shared [TrainerMenuKit](../TrainerMenuKit/README.md) menu: the screen is built once and afterwards only changed lines are redrawn, with a gliding selection bar, keyboard hotkeys and joystick control in port 1 or 2. Options, guide (D), play (P) and the save device (V, 8-30) are unchanged; the detected video system is shown as a read-only line. The game, title, guide and staging bytes are byte-identical to v02 (checked by the build).
+v03 is v02 with only the startup menu exchanged for the shared [TrainerMenuKit](https://github.com/mburgst/TrainerMenuKit) menu: the screen is built once and afterwards only changed lines are redrawn, with a gliding selection bar, keyboard hotkeys and joystick control in port 1 or 2. Options, guide (D), play (P) and the save device (V, 8-30) are unchanged; the detected video system is shown as a read-only line. The game, title, guide and staging bytes are byte-identical to v02 (checked by the build).
 
 - [Onefile PRG](release/onefile-v03/TieBreak-OurVersion-v03-onefile.prg)
 - [One-program D64](release/onefile-v03/TieBreak-OurVersion-v03-onefile.d64)
