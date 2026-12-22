@@ -16,6 +16,31 @@ The v02 successor is a single PRG containing the original title/music, complete 
 
 Build with `python tools/build_onefile.py`, then `python tests/audit_onefile.py`. No program, title, court or level loads occur after the initial PRG load. Persistent ranking/tournament operations remain available on writable storage; V at startup selects device 8-30.
 
+## Onefile v04 (trainer keys during play)
+
+v04 is v03 plus two keys that work while a rally or serve is running:
+
+| Key | Effect |
+|-----|--------|
+| F1 | Never lose a point: off, team 1, team 2, off ... (the menu option, switched live) |
+| F3 | Win the current point at once, for the team chosen with F1, otherwise team 1 |
+
+The border flashes green for team 1, cyan for team 2, red for off and white for F3.
+F3 pressed before the serve waits until the serve is struck. The point then ends
+through the game's own rally-end code, so games, sets and serve changes are counted as usual.
+
+- [Onefile PRG](release/onefile-v04/TieBreak-OurVersion-v04-onefile.prg)
+- [One-program D64](release/onefile-v04/TieBreak-OurVersion-v04-onefile.d64)
+- [Checksums](release/onefile-v04/SHA256SUMS.txt)
+
+The key code occupies `$2902-$29A4`, unused padding in the game, and is called from the
+referee's Q-key poll at `$AFFA`. Source: `src/onefile/ingame_switches.s`, `launch_v04.s`.
+Build with `python tools/build_onefile_v04.py`; tests: `tests/qualify_onefile_v04.py`
+(menu and start), `tests/ingame_v04_cpu.py` (all stick positions on both ports) and
+`tests/ingame_v04.py pal|ntsc [singles]` (keys in natural rallies of computer players).
+Passed in hidden VICE on PAL (doubles and singles) and NTSC (doubles). Not tested: real
+hardware, a complete match with the keys, tournament mode, matches with human players.
+
 ## Onefile v03 (new trainer menu)
 
 v03 is v02 with only the startup menu exchanged for the shared [TrainerMenuKit](https://github.com/mburgst/TrainerMenuKit) menu: the screen is built once and afterwards only changed lines are redrawn, with a gliding selection bar, keyboard hotkeys and joystick control in port 1 or 2. Options, guide (D), play (P) and the save device (V, 8-30) are unchanged; the detected video system is shown as a read-only line. The game, title, guide and staging bytes are byte-identical to v02 (checked by the build).

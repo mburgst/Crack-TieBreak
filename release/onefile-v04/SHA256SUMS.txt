@@ -1,0 +1,3 @@
+36ac0d6909c053d0cfb1599f495b6c3bcb18b668774f9b7832428bed58f2c016 *TieBreak-OurVersion-v04-onefile.d64
+68ef20ab8d116d0e4cd2553450227d47b6ca3d0c038ef8f58e4aab2a09edc444 *TieBreak-OurVersion-v04-onefile.prg
+d41e9ac6ba678cac344ece65db04a1cde87727e3e53268e38639c21d90436d5a *menu-pal.png
