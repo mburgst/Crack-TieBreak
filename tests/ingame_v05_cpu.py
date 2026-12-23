@@ -1,4 +1,4 @@
-"""CPU fixture for the v04 rally keys: every stick position on both control ports.
+"""CPU fixture for the v05 rally keys: every stick position on both control ports.
 
 VICE's monitor cannot hold a port-1 stick during play without also pressing RUN/STOP, so the
 port-1 cases (fire shares the matrix line of F1) run here on the emitted code.
@@ -6,7 +6,7 @@ port-1 cases (fire shares the matrix line of F1) run here on the emitted code.
 from pathlib import Path
 import json
 from py65.devices.mpu6502 import MPU
-OUT = Path(__file__).resolve().parents[1]/'build/onefile-v04'
+OUT = Path(__file__).resolve().parents[1]/'build/onefile-v05'
 SYM = {k: int(v[1:], 16) for k, v in json.loads((OUT/'manifest.json').read_text())['ingame_symbols'].items()}
 CODE = (OUT/'ingame.bin').read_bytes()
 KEYS = {'F1': (0, 4), 'F3': (0, 5), '1': (7, 0), '2': (7, 3), 'Q': (7, 6)}

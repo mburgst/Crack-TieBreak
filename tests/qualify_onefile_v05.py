@@ -1,4 +1,4 @@
-"""Hidden-VICE qualification of the v04 onefile (TrainerMenuKit startup menu).
+"""Hidden-VICE qualification of the v05 onefile (TrainerMenuKit startup menu).
 
 Per machine (PAL, NTSC, old NTSC): menu with real CIA keys and joystick,
 screen writes only in the border, docs reader out and back, game start;
@@ -21,7 +21,7 @@ from keyboard_matrix import set_keys  # noqa: E402
 
 VICE = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\x64sc.exe')
 V02 = ROOT / 'build/onefile-v02'
-OUT = ROOT / 'build/onefile-v04'
+OUT = ROOT / 'build/onefile-v05'
 SYSTEM = {'pal': 0, 'ntsc': 1, 'ntscold': 2}
 
 
@@ -121,7 +121,20 @@ def run(machine, folder):
                   list(v.memory(0xaf0, 0xaf3)))
             for _ in range(3):
                 v.run_instructions(60000)
-            v.screenshot(folder / '03-docs.png')
+            pages = []
+            for n in range(1, 9):
+                pages.append(bytes(c & 127 for c in v.memory(0x400, 0x7e7)))
+                v.screenshot(folder / f'03-docs-{n}.png')
+                if n < 8:
+                    v.key_buffer(b'N')
+                    v.run_instructions(1)
+                    v.resume_until(s['docs_redraw'], timeout=30)
+                    v.resume_until(s['docs_poll'], timeout=30)
+                    for _ in range(3):
+                        v.run_instructions(60000)
+            check('guide: eight pages, title in row 2, rows 20-21 free, page n/8',
+                  all(p[80] == 48 + i and p[81] == 46 and not p[840:880].strip() and p[960:968] == bytes([16, 1, 7, 5, 32, 48 + i, 47, 56])
+                      and p[880] == 14 for i, p in enumerate(pages, 1)), [bytes(p[960:968]).hex() for p in pages[:1]])
             v.key_buffer(b'M')
             v.run_instructions(1)
             v.resume_until(ml['tm_frame'], timeout=30)
@@ -141,7 +154,7 @@ def run(machine, folder):
             keys = (OUT / 'ingame.bin').read_bytes()
             want = bytearray(want); want[0x2902-0xb00:0x2902-0xb00+len(keys)] = keys
             want[0xaffa-0xb00:0xb003-0xb00] = bytes([0x20, 2, 0x29] + [0xea]*6)
-            check('unpacked core exact except the two v04 changes', ram[0xb00:0xcff0] == want)
+            check('unpacked core exact except the two v05 changes', ram[0xb00:0xcff0] == want)
             check('option ABI $0AF1-$0AF3 = 2,1,2', ram[0xaf1:0xaf4] == bytes([2, 1, 2]), list(ram[0xaf1:0xaf4]))
             check('save device $BA = 9', ram[0xba] == 9, ram[0xba])
             hits = {f'{a:04x}': v.checkpoint_info(i)['hits'] for a, i in counts.items()}

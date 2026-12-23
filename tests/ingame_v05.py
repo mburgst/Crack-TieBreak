@@ -1,6 +1,6 @@
-"""Hidden-VICE test of the v04 rally keys in natural rallies of four computer players.
+"""Hidden-VICE test of the v05 rally keys in natural rallies of four computer players.
 
-python tests/ingame_v04.py pal|ntsc [singles]     (after qualify_onefile_v04.py, which leaves the game-menu snapshot)
+python tests/ingame_v05.py pal|ntsc [singles]     (after qualify_onefile_v05.py, which leaves the game-menu snapshot)
 The match is set up through the original menus with the joystick in port 1. Keys are real
 CIA matrix keys. Nothing in the game is poked except the options reset at the start.
 """
@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT.parent / 'TrainerMenuKit/tests'))
 from hidden_vice import HiddenViceBinary  # noqa: E402
 from keyboard_matrix import set_keys      # noqa: E402
 VICE = Path(r'C:\C64\Tools\GTK3VICE-3.10-win64\bin\x64sc.exe')
-OUT = ROOT / 'build/onefile-v04'
+OUT = ROOT / 'build/onefile-v05'
 SYM = {k: int(v[1:], 16) for k, v in json.loads((OUT/'manifest.json').read_text())['ingame_symbols'].items()}
 CODE = (OUT/'ingame.bin').read_bytes()
 POLL, SCORE = SYM['referee_keys'], 0xb1b4

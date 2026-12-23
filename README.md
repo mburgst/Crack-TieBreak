@@ -5,6 +5,8 @@ Commodore 64. The PAL Ocean original is rebuilt with Krill's loader and Dali, an
 independently written trainer menu, PAL/NTSC handling, an embedded game guide and
 working ranking/tournament saves on any drive number. The v02 release is a single PRG.
 
+![Trainer menu of the Tie Break crack with some options set](docs/trainer-menu.png)
+
 The v02 successor is a single PRG containing the original title/music, complete game, trainers, automatic PAL/NTSC handling and an embedded seven-page guide. Startup offers **P** to play and **D** to read; RETURN in the reader continues into the game without reloading. Rankings and tournament saves use ordinary files on the selected device, with bounded loads and drive-error reporting.
 
 - [Onefile PRG](release/onefile-v02/TieBreak-OurVersion-v02-onefile.prg)
@@ -15,6 +17,26 @@ The v02 successor is a single PRG containing the original title/music, complete 
 - [Onefile qualification](build/onefile-v02/qualification.json)
 
 Build with `python tools/build_onefile.py`, then `python tests/audit_onefile.py`. No program, title, court or level loads occur after the initial PRG load. Persistent ranking/tournament operations remain available on writable storage; V at startup selects device 8-30.
+
+## Onefile v05 (current version: updated guide)
+
+v05 is v04 with an updated playing guide. Menu key **D** opens eight pages: starting, game modes,
+strokes, tactics, scoring, saving, the trainer menu and the trainer keys. **M** returns to the menu
+with all choices kept, RETURN starts the game.
+
+- [Onefile PRG](release/onefile-v05/TieBreak-OurVersion-v05-onefile.prg)
+- [One-program D64](release/onefile-v05/TieBreak-OurVersion-v05-onefile.d64)
+- [Checksums](release/onefile-v05/SHA256SUMS.txt)
+
+Startup, menu glue, guide, launcher and trainer code are now KickAssembler sources
+(`src/onefile/*_v05.asm`, `ingame_switches.asm`, `docs_reader.asm`, `docs_pages.asm`,
+`src/release/trainer_hooks.asm`); before the text changes they gave exactly the v04 files.
+Build with `python tools/build_onefile_v05.py` (needs the v02 build, Java and KickAssembler 5;
+set `KICKASS` to the path of `KickAss.jar` if needed). Tests: `tests/qualify_onefile_v05.py`
+(menu, all guide pages, start), `tests/ingame_v05_cpu.py` (all stick positions on both ports) and
+`tests/ingame_v05.py pal|ntsc [singles]` (keys in natural rallies of computer players).
+Passed in hidden VICE on PAL (doubles and singles) and NTSC (doubles). Not tested: real
+hardware, a complete match with the keys, tournament mode, matches with human players.
 
 ## Onefile v04 (trainer keys during play)
 
@@ -34,12 +56,7 @@ through the game's own rally-end code, so games, sets and serve changes are coun
 - [Checksums](release/onefile-v04/SHA256SUMS.txt)
 
 The key code occupies `$2902-$29A4`, unused padding in the game, and is called from the
-referee's Q-key poll at `$AFFA`. Source: `src/onefile/ingame_switches.s`, `launch_v04.s`.
-Build with `python tools/build_onefile_v04.py`; tests: `tests/qualify_onefile_v04.py`
-(menu and start), `tests/ingame_v04_cpu.py` (all stick positions on both ports) and
-`tests/ingame_v04.py pal|ntsc [singles]` (keys in natural rallies of computer players).
-Passed in hidden VICE on PAL (doubles and singles) and NTSC (doubles). Not tested: real
-hardware, a complete match with the keys, tournament mode, matches with human players.
+referee's Q-key poll at `$AFFA`. The build script of v04 is in the Git history.
 
 ## Onefile v03 (new trainer menu)
 
