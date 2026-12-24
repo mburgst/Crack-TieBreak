@@ -1,0 +1,166 @@
+{
+  "machine": "pal",
+  "prg_sha256": "9ddfe3b4e5677e34c5c2618902b1cfad4948d2dc16ba9b077be4ec96711512bb",
+  "checks": [
+    {
+      "name": "menu shows detected system and device 8, options off",
+      "passed": true,
+      "detail": [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "name": "hotkeys 1,1,2,3,3 -> TEAM 2, TEAM 1, 2 sets",
+      "passed": true,
+      "detail": [
+        2,
+        1,
+        2,
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "name": "DOWN skips separator to SAVE DEVICE",
+      "passed": true,
+      "detail": 4
+    },
+    {
+      "name": "RIGHT/RIGHT/LEFT: device 9",
+      "passed": true,
+      "detail": [
+        2,
+        1,
+        2,
+        0,
+        9,
+        0
+      ]
+    },
+    {
+      "name": "DOWN skips the read-only VIDEO SYSTEM row",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "name": "menu stored options before docs",
+      "passed": true,
+      "detail": [
+        9,
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "guide: eight pages, title in row 2, rows 20-21 free, page n/8",
+      "passed": true,
+      "detail": [
+        "1001070520312f38"
+      ]
+    },
+    {
+      "name": "SPACE on page 8 wraps to page 1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CRSR left on page 1 wraps to page 8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "CRSR up goes back",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "joystick right: next page",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "joystick left: previous page",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fire returns to the menu",
+      "passed": true,
+      "detail": [
+        2,
+        1,
+        2,
+        0,
+        9,
+        0
+      ]
+    },
+    {
+      "name": "docs RETURN returns to the menu with values kept",
+      "passed": true,
+      "detail": [
+        2,
+        1,
+        2,
+        0,
+        9,
+        0
+      ]
+    },
+    {
+      "name": "packed core intact after menu",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unpacked core exact except the two v05 changes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "option ABI $0AF1-$0AF3 = 2,1,2",
+      "passed": true,
+      "detail": [
+        2,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "save device $BA = 9",
+      "passed": true,
+      "detail": 9
+    },
+    {
+      "name": "no disk API calls",
+      "passed": true,
+      "detail": {
+        "ffba": 0,
+        "ffbd": 0,
+        "ffc0": 0,
+        "ffd5": 0,
+        "ffd8": 0,
+        "ffb1": 0,
+        "ffb4": 0
+      }
+    },
+    {
+      "name": "original game menu runs at machine speed",
+      "passed": true,
+      "detail": 120
+    }
+  ],
+  "passed": true,
+  "latest_raster_after_screen_writes": [
+    299,
+    32,
+    33
+  ]
+}

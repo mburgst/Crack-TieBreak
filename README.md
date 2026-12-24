@@ -18,7 +18,27 @@ The v02 successor is a single PRG containing the original title/music, complete 
 
 Build with `python tools/build_onefile.py`, then `python tests/audit_onefile.py`. No program, title, court or level loads occur after the initial PRG load. Persistent ranking/tournament operations remain available on writable storage; V at startup selects device 8-30.
 
-## Onefile v05 (current version: updated guide)
+## Onefile v06 (current version: guide reader as in the other cracks)
+
+v06 is v05 with a new guide reader that works like the readers of the other cracks. SPACE,
+cursor right/down or joystick port 2 right/down turn to the next page, cursor left/up or
+joystick left/up go back, both ends wrap around. RETURN, D, M, RUN/STOP, left arrow or fire
+go back to the menu with all choices kept; P in the menu starts the game. Up to v05 RETURN in
+the reader started the game and the pages stopped at both ends. The first guide page
+describes the new keys. Game, trainers and saving are unchanged.
+
+- [Onefile PRG](release/onefile-v06/TieBreak-OurVersion-v06-onefile.prg)
+- [One-program D64](release/onefile-v06/TieBreak-OurVersion-v06-onefile.d64)
+- [Checksums](release/onefile-v06/SHA256SUMS.txt)
+
+Build with `python tools/build_onefile_v06.py`, test with `python tests/qualify_onefile_v06.py`
+(menu, all guide pages, wrap-around, cursor keys, joystick, fire and RETURN back to the menu,
+game start). Passed in hidden VICE on PAL, NTSC and old NTSC. Not tested: real hardware.
+
+Release folders v01 and v03 to v05 were removed from the repository on 2026-12-24; they are
+in the Git history. `release/onefile-v02` stays, every later onefile is built from it.
+
+## Onefile v05 (updated guide)
 
 v05 is v04 with an updated playing guide. Menu key **D** opens eight pages: starting, game modes,
 strokes, tactics, scoring, saving, the trainer menu and the trainer keys. **M** returns to the menu
