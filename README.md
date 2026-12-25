@@ -71,8 +71,10 @@ switch, every guide page with wrap-around and every way back, game start with th
 options, unpacked game byte-exact, no disk access during play, game speed per system.
 A CPU test runs the in-game keys with every joystick position on both ports and with the
 master switch off. Earlier versions also checked natural rallies with the keys, ranking
-and tournament saves and device 9. Not tested: real hardware, a complete match with the
-keys, matches between human players.
+and tournament saves and device 9. `tests/match_v07.py` plays a whole singles match
+against the computer on PAL and NTSC: with F3 team 1 wins all 48 points (6:0, 6:0) and the
+game returns to its menu. The program also loads and starts from VICE's bus-level file
+system device, an SD2IEC stand-in. Not tested: real hardware, matches between human players.
 
 A checklist for tests on real hardware (in German): [HARDWARE-TESTS.md](HARDWARE-TESTS.md).
 

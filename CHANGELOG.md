@@ -3,6 +3,13 @@
 Newest first. The release folders of v01 and v03 to v06 are in the Git history;
 `release/onefile-v02` stays because every later onefile is built from it.
 
+## Tests (2026-12-26, program unchanged)
+
+New `tests/match_v07.py`: a whole v07 singles match against the computer in hidden VICE.
+With "never lose a point" for team 1 and F3 on every rally, team 1 wins all 48 points
+(6:0, 6:0) and the game goes back to its menu. Passed on PAL and NTSC. The program also
+loads and starts from VICE's bus-level file system device (an SD2IEC stand-in).
+
 ## Onefile v07 (2026-12-25): one key scheme for all cracks
 
 - New master switch **T** (TRAINERS) at the top of the menu. Off, the default, is the
