@@ -74,6 +74,8 @@ master switch off. Earlier versions also checked natural rallies with the keys, 
 and tournament saves and device 9. Not tested: real hardware, a complete match with the
 keys, matches between human players.
 
+A checklist for tests on real hardware (in German): [HARDWARE-TESTS.md](HARDWARE-TESTS.md).
+
 ## Building
 
 ```powershell
