@@ -116,5 +116,4 @@ scratch, supply your own PAL Ocean G64 (SHA-256
 - Loader by Krill (r194).
 - Packer: Dali by Tobias Bindhammer (Bitbreaker), based on Salvador by Emmanuel Marty and ZX0 by Einar Saukas.
 
-Third-party notices are kept in `release/onefile-v02/licenses/`. This repository grants
-no license for the original game. It is a preservation and hobby project.
+Third-party notices are kept in `release/onefile-v02/licenses/`. Our own code (crack, loader glue, trainers, menu, guide, fixes, build and test tools) is under the MIT license, see [LICENSE](LICENSE). It does not cover the original game, its graphics, music and data, or the third-party tools, which keep their own rights. This is a preservation and hobby project.
