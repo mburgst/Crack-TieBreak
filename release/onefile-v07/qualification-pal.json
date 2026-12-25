@@ -1,9 +1,9 @@
 {
   "machine": "pal",
-  "prg_sha256": "9ddfe3b4e5677e34c5c2618902b1cfad4948d2dc16ba9b077be4ec96711512bb",
+  "prg_sha256": "ced17181694f4b041349b25f5f8ecb2675e61230d6ee7e546fce2591865b849c",
   "checks": [
     {
-      "name": "menu shows detected system and device 8, options off",
+      "name": "menu shows detected system and device 8, TRAINERS and options off",
       "passed": true,
       "detail": [
         0,
@@ -13,6 +13,23 @@
         8,
         0
       ]
+    },
+    {
+      "name": "options locked while TRAINERS is off",
+      "passed": true,
+      "detail": [
+        0,
+        0,
+        0,
+        0,
+        8,
+        0
+      ]
+    },
+    {
+      "name": "T switches TRAINERS on",
+      "passed": true,
+      "detail": null
     },
     {
       "name": "hotkeys 1,1,2,3,3 -> TEAM 2, TEAM 1, 2 sets",
@@ -29,7 +46,7 @@
     {
       "name": "DOWN skips separator to SAVE DEVICE",
       "passed": true,
-      "detail": 4
+      "detail": 6
     },
     {
       "name": "RIGHT/RIGHT/LEFT: device 9",
@@ -46,7 +63,7 @@
     {
       "name": "DOWN skips the read-only VIDEO SYSTEM row",
       "passed": true,
-      "detail": 10
+      "detail": 12
     },
     {
       "name": "menu stored options before docs",
@@ -120,9 +137,9 @@
       "detail": null
     },
     {
-      "name": "unpacked core exact except the two v05 changes",
+      "name": "unpacked core exact except the two v05 changes (v07 keys)",
       "passed": true,
-      "detail": null
+      "detail": []
     },
     {
       "name": "option ABI $0AF1-$0AF3 = 2,1,2",
@@ -137,6 +154,11 @@
       "name": "save device $BA = 9",
       "passed": true,
       "detail": 9
+    },
+    {
+      "name": "TRAINERS handed to the game ($0AF9 = 1)",
+      "passed": true,
+      "detail": 1
     },
     {
       "name": "no disk API calls",
@@ -159,8 +181,8 @@
   ],
   "passed": true,
   "latest_raster_after_screen_writes": [
-    299,
-    32,
-    33
+    300,
+    44,
+    45
   ]
 }
